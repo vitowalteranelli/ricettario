@@ -5435,6 +5435,7 @@
           title,
           category,
           subcategory: $('#recipe-subcategory').value.trim(),
+          ...(existing?.sourceClassification ? { sourceClassification: existing.sourceClassification } : {}),
           tags: $('#recipe-tags').value.split(',').map((tag) => tag.trim()).filter(Boolean),
           notes: $('#recipe-notes').value.split(/\r?\n/).map((note) => note.trim()).filter(Boolean),
           region: $('#recipe-region').value.trim() || null,

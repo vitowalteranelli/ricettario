@@ -7,8 +7,8 @@
       "id": "famiglia-anelli--dolci-salame-di-cioccolato",
       "sourceId": "famiglia-anelli",
       "title": "Salame di cioccolato",
-      "category": "Dolci",
-      "subcategory": "",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cioccolato",
       "tags": [],
       "notes": [
         "Tempo di lavorazione: 30 minuti, più il tempo necessario per tenere il dolce in frigorifero",
@@ -44,51 +44,18 @@
           ],
           "sections": []
         }
-      ]
-    },
-    {
-      "id": "famiglia-anelli--lievitati-pizza-e-focacce-panzerotti",
-      "sourceId": "famiglia-anelli",
-      "title": "Panzerotti",
-      "category": "Lievitati",
-      "subcategory": "Pizza e focacce",
-      "tags": [],
-      "notes": [],
-      "region": null,
-      "sourceRegion": null,
-      "regionSource": null,
-      "geographicReferences": [],
-      "sections": [
-        {
-          "title": "Ingredienti",
-          "type": "unordered",
-          "items": [
-            "1 kg FARINA",
-            "1 LIEVITO DI BIRRA",
-            "100 g OLIO D'OLIVA",
-            "1 cucchiaino SALE",
-            "1 cucchiaino ZUCCHERO",
-            "ACQUA CALDA"
-          ],
-          "sections": []
-        },
-        {
-          "title": "Procedimento",
-          "type": "ordered",
-          "items": [
-            "LIEVITAZIONE: 1 ORA,",
-            "POI FORMARE LE PALLINE"
-          ],
-          "sections": []
-        }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Dolci",
+        "subcategory": ""
+      }
     },
     {
       "id": "famiglia-anelli--liquori-ovos-vovos",
       "sourceId": "famiglia-anelli",
       "title": "Ovos Vovòs",
-      "category": "Liquori",
-      "subcategory": "",
+      "category": "Bevande e liquori",
+      "subcategory": "Liquori",
       "tags": [],
       "notes": [],
       "region": null,
@@ -119,13 +86,17 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": ""
+      }
     },
     {
       "id": "famiglia-anelli--bevande-liquori-liquore-di-limone",
       "sourceId": "famiglia-anelli",
       "title": "Liquore di limone",
-      "category": "Bevande",
+      "category": "Bevande e liquori",
       "subcategory": "Liquori",
       "tags": [
         "limone",
@@ -159,13 +130,17 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori"
+      }
     },
     {
       "id": "famiglia-anelli--liquidi-e-bevande-liquori-crema-al-cedro",
       "sourceId": "famiglia-anelli",
       "title": "Crema al cedro",
-      "category": "Liquidi e Bevande",
+      "category": "Bevande e liquori",
       "subcategory": "Liquori",
       "tags": [
         "cedro",
@@ -189,14 +164,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori"
+      }
     },
     {
       "id": "famiglia-anelli--dolci-e-desserts-liquori-e-creme-crema-limoni",
       "sourceId": "famiglia-anelli",
       "title": "Crema limoni",
-      "category": "Dolci e Desserts",
-      "subcategory": "Liquori e Creme",
+      "category": "Bevande e liquori",
+      "subcategory": "Liquori",
       "tags": [],
       "notes": [
         "Limoncello ADA: Limoni 8 Alcol 500ml - Latte intero 500 Panna 500 Zucchero 800 - Vaniglia 1 baccello"
@@ -216,13 +195,17 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori e Creme"
+      }
     },
     {
       "id": "famiglia-anelli--bevande-liquori-liquore-liquirizia-margherita",
       "sourceId": "famiglia-anelli",
       "title": "Liquore liquirizia (margherita)",
-      "category": "Bevande",
+      "category": "Bevande e liquori",
       "subcategory": "Liquori",
       "tags": [
         "liquore",
@@ -257,13 +240,17 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori"
+      }
     },
     {
       "id": "famiglia-anelli--bevande-liquori-liquore-anice",
       "sourceId": "famiglia-anelli",
       "title": "Liquore anice",
-      "category": "Bevande",
+      "category": "Bevande e liquori",
       "subcategory": "Liquori",
       "tags": [],
       "notes": [
@@ -294,14 +281,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori"
+      }
     },
     {
       "id": "famiglia-anelli--liquori-e-bevande-liquori-dolci-liquore-cioccolato",
       "sourceId": "famiglia-anelli",
       "title": "Liquore cioccolato",
-      "category": "Liquori e Bevande",
-      "subcategory": "Liquori dolci",
+      "category": "Bevande e liquori",
+      "subcategory": "Liquori",
       "tags": [],
       "notes": [
         "(barbone)",
@@ -334,16 +325,22 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori dolci"
+      }
     },
     {
       "id": "famiglia-anelli--bevande-liquori-liquore-caffe",
       "sourceId": "famiglia-anelli",
       "title": "Liquore caffè",
-      "category": "Bevande",
+      "category": "Bevande e liquori",
       "subcategory": "Liquori",
       "tags": [],
-      "notes": [],
+      "notes": [
+        "Il procedimento è stato integrato in revisione."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -353,19 +350,32 @@
           "title": "Ingredienti",
           "type": "unordered",
           "items": [
-            "caffè 450",
-            "zucchero 450",
-            "alcol 250"
+            "450 ml di caffè già preparato",
+            "450 g di zucchero",
+            "250 ml di alcol alimentare"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Sciogliere lo zucchero nel caffè caldo.",
+            "Lasciare raffreddare completamente, poi aggiungere l’alcol, mescolare e imbottigliare."
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Liquori",
+        "subcategory": "Liquori"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-focacce-focaccia-con-le-patate-mamma",
       "sourceId": "famiglia-anelli",
       "title": "Focaccia con le patate (mamma)",
-      "category": "Lievitati",
+      "category": "Pane e lievitati",
       "subcategory": "Focacce",
       "tags": [
         "focaccia",
@@ -388,7 +398,7 @@
             "olio un po'",
             "sale grosso 1 cucchiaino",
             "acqua tiepida",
-            "1/2 lievito"
+            "½ cubetto di lievito di birra fresco (12,5 g)"
           ],
           "sections": []
         },
@@ -403,16 +413,22 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Focacce"
+      }
     },
     {
       "id": "famiglia-anelli--pane-e-lievitati-calzone-zia-graziella",
       "sourceId": "famiglia-anelli",
       "title": "Calzone zia Graziella",
-      "category": "Pane e Lievitati",
-      "subcategory": "",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti per calzoni e panzerotti",
       "tags": [],
-      "notes": [],
+      "notes": [
+        "Il quaderno indica 1 ora di lievitazione. La lavorazione dell’impasto è stata integrata in revisione."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -427,28 +443,36 @@
             "Margarina 80 gr.",
             "Sale 20 gr. 1 cucchiaio",
             "Zucchero 1 cucchiaino",
-            "1 lievito di birra"
+            "1 cubetto da 25 g di lievito di birra fresco"
           ],
           "sections": []
         },
         {
           "title": "Preparazione",
-          "type": "text",
+          "type": "ordered",
           "items": [
-            "fare lievitare 1 h."
+            "Sciogliere il lievito e lo zucchero nell’acqua tiepida.",
+            "Unire la farina e impastare, poi incorporare la margarina morbida e il sale.",
+            "Coprire e lasciare lievitare per 1 ora."
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Pane e Lievitati",
+        "subcategory": ""
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-pizze-massa-pizza-rustica",
       "sourceId": "famiglia-anelli",
       "title": "Massa Pizza rustica",
-      "category": "Lievitati",
-      "subcategory": "Pizze",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti per pizza",
       "tags": [],
-      "notes": [],
+      "notes": [
+        "Il procedimento è stato integrato in revisione."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -461,13 +485,27 @@
             "500 g farina",
             "100 ml latte",
             "200 ml acqua tiepida",
-            "1 lievito",
-            "10 g zucchero 1 cucchiaino",
-            "20 g sale 2 cucchiaini"
+            "1 cubetto da 25 g di lievito di birra fresco",
+            "Zucchero: 10 g oppure 1 cucchiaino",
+            "Sale: 20 g oppure 2 cucchiaini"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Sciogliere il lievito e lo zucchero nell’acqua tiepida.",
+            "Unire la farina e il latte, impastare e aggiungere il sale per ultimo.",
+            "Coprire e lasciare lievitare fino al raddoppio."
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Pizze"
+      }
     },
     {
       "id": "famiglia-anelli--preparazioni-di-base-impasti-base-pasta-brise",
@@ -477,7 +515,7 @@
       "subcategory": "Impasti base",
       "tags": [],
       "notes": [
-        "15\" in frigo prima di stenderla."
+        "La tecnica di impasto è stata integrata in revisione per confronto con ricette pubblicate. Il riposo di 15 minuti è quello indicato nella ricetta di famiglia."
       ],
       "region": null,
       "sourceRegion": null,
@@ -489,20 +527,34 @@
           "type": "unordered",
           "items": [
             "500 gr farina",
-            "250 burro o margarina",
+            "250 g di burro o margarina",
             "2 pizzichi sale",
             "100-120 ml acqua ghiacciata"
           ],
           "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare farina, sale e burro o margarina freddi fino a ottenere un composto a briciole.",
+            "Aggiungere i 100–120 ml d’acqua ghiacciata poco per volta, fermandosi appena l’impasto si compatta.",
+            "Avvolgere l’impasto e lasciarlo riposare in frigorifero per 15 minuti prima di stenderlo."
+          ],
+          "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Preparazioni di base",
+        "subcategory": "Impasti base"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-panzerotti-panzerotti-massa",
       "sourceId": "famiglia-anelli",
       "title": "Panzerotti Massa",
-      "category": "Lievitati",
-      "subcategory": "Panzerotti",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti per calzoni e panzerotti",
       "tags": [
         "Panzerotti",
         "Ricetta manoscritta"
@@ -517,16 +569,31 @@
       "sections": [
         {
           "title": "Barbara",
-          "type": "unordered",
-          "items": [
-            "7:3 farina/semola",
-            "1 kg farina",
-            "1 lievito birra",
-            "100 gr olio",
-            "1 cucchiaino zucchero",
-            "Acqua calda - Fare lievitare 1 h. Poi formare palline."
-          ],
-          "sections": []
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg complessivo di farina e semola (700 g di farina e 300 g di semola)",
+                "1 cubetto da 25 g di lievito di birra fresco",
+                "100 g di olio d’oliva",
+                "1 cucchiaino di sale",
+                "1 cucchiaino di zucchero",
+                "acqua calda"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Procedimento",
+              "type": "ordered",
+              "items": [
+                "Lasciare lievitare per 1 ora, poi formare le palline."
+              ],
+              "sections": []
+            }
+          ]
         },
         {
           "title": "Zia Maria",
@@ -534,11 +601,11 @@
           "items": [
             "2 kg farina",
             "1 kg semola",
-            "1 lievito (su 1,5 kg)",
+            "1 cubetto da 25 g di lievito di birra fresco ogni 1,5 kg di farine",
             "sale",
             "acqua minerale effervescente",
-            "lievitazione 4 h.",
-            "2 lieviti -> lievitazione 2 h."
+            "Con 1 cubetto ogni 1,5 kg di farine, lasciare lievitare per 4 ore.",
+            "Per ridurre la lievitazione a 2 ore, usare 2 cubetti da 25 g di lievito di birra fresco ogni 1,5 kg di farine."
           ],
           "sections": []
         },
@@ -558,7 +625,7 @@
                 "10 zucchero",
                 "10 sale fino",
                 "1/2 busta patate disidratate",
-                "1 lievito birra"
+                "1 cubetto da 25 g di lievito di birra fresco"
               ],
               "sections": []
             },
@@ -576,14 +643,18 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Panzerotti"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-pizza-massa-per-pizza",
       "sourceId": "famiglia-anelli",
-      "title": "Massa per pizza",
-      "category": "Lievitati",
-      "subcategory": "Pizza",
+      "title": "Massa per pizza con riposo in frigorifero",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti per pizza",
       "tags": [],
       "notes": [
         "La pagina contiene due ricette distinte: 'Massa per pizze' (principale in alto) e 'Massa per pizze 2' (in basso). È stata estratta la ricetta principale in alto."
@@ -620,14 +691,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Pizza"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-pizza-massa-per-pizza-2",
       "sourceId": "famiglia-anelli",
-      "title": "Massa per pizza 2",
-      "category": "Lievitati",
-      "subcategory": "Pizza",
+      "title": "Massa per pizza a doppia lievitazione",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti per pizza",
       "tags": [],
       "notes": [],
       "region": null,
@@ -662,14 +737,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Pizza"
+      }
     },
     {
       "id": "famiglia-anelli--dolci-plumcake-plum-cake-alla-zucca",
       "sourceId": "famiglia-anelli",
       "title": "Plum Cake alla zucca",
-      "category": "Dolci",
-      "subcategory": "Plumcake",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
       "tags": [
         "zucca",
         "plumcake",
@@ -707,14 +786,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Dolci",
+        "subcategory": "Plumcake"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-e-sostituti-impasti-base-massa-per-calzone-senza-lievito",
       "sourceId": "famiglia-anelli",
       "title": "Massa per calzone senza lievito",
-      "category": "Lievitati e sostituti",
-      "subcategory": "Impasti base",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti per calzoni e panzerotti",
       "tags": [
         "senza lievito",
         "base"
@@ -745,16 +828,23 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati e sostituti",
+        "subcategory": "Impasti base"
+      }
     },
     {
       "id": "famiglia-anelli--focacce-calzone-cipolla-ripieno",
       "sourceId": "famiglia-anelli",
       "title": "Calzone cipolla ripieno",
-      "category": "Focacce",
-      "subcategory": "",
+      "category": "Preparazioni di base",
+      "subcategory": "Ripieni",
       "tags": [],
-      "notes": [],
+      "notes": [
+        "Il ripieno si può usare con diversi impasti per calzone, a scelta.",
+        "Il procedimento del ripieno è stato integrato in revisione per confronto con ricette pugliesi pubblicate."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -774,15 +864,29 @@
             "7 pomodori"
           ],
           "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Pulire e affettare gli sponsali. Stufarli in olio a fuoco dolce finché si ammorbidiscono.",
+            "Unire i pomodori a pezzi e far restringere il fondo.",
+            "Ammollare l’uvetta in acqua e strizzarla. Unirla agli sponsali con le olive denocciolate e le acciughe dissalate. Regolare di sale e pepe e lasciare raffreddare prima di farcire."
+          ],
+          "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Focacce",
+        "subcategory": ""
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-focaccia-focaccia",
       "sourceId": "famiglia-anelli",
       "title": "Focaccia",
-      "category": "Lievitati",
-      "subcategory": "Focaccia",
+      "category": "Pane e lievitati",
+      "subcategory": "Focacce",
       "tags": [
         "focaccia",
         "lievitati",
@@ -808,7 +912,7 @@
                 "20 ml olio oliva",
                 "10 gr zucchero",
                 "10 gr sale",
-                "1 cubetto lievito birra",
+                "1 cubetto da 25 g di lievito di birra fresco",
                 "50 gr patate disidratate",
                 "acqua calda q.b."
               ],
@@ -838,7 +942,7 @@
                 "- 300 acqua",
                 "- 2 cucchiai olio",
                 "- 1 cucchiaino sale",
-                "- 1/2 lievito"
+                "½ cubetto di lievito di birra fresco (12,5 g)"
               ],
               "sections": []
             }
@@ -857,7 +961,7 @@
                 "Semola 250 gr.",
                 "Patate lesse fredde 15 gr.",
                 "6 cucchiai olio",
-                "1 lievito birra e 4 gr lievito disidratato",
+                "1 cubetto da 25 g di lievito di birra fresco e 4 g di lievito disidratato",
                 "1 cucchiaino sale (15 gr)",
                 "1 cucchiaino raso zucchero",
                 "300 ml acqua tiepida, lievitare 1 h."
@@ -917,19 +1021,25 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Focaccia"
+      }
     },
     {
       "id": "famiglia-anelli--antipasti-lievitati-pettole",
       "sourceId": "famiglia-anelli",
       "title": "Pettole",
       "category": "Antipasti",
-      "subcategory": "Lievitati",
+      "subcategory": "Fritti",
       "tags": [
         "fritto",
         "tradizionale"
       ],
-      "notes": [],
+      "notes": [
+        "Il procedimento è stato integrato in revisione per confronto con le ricette della Regione Puglia e del Cucchiaio d’Argento."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -940,27 +1050,44 @@
           "type": "unordered",
           "items": [
             "Farina 400 gr.",
-            "320 acqua",
+            "320 ml d’acqua",
             "sale 10 gr.",
-            "lievito 3 gr. di birra disidratato"
+            "lievito 3 gr. di birra disidratato",
+            "olio per friggere"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare la farina con il lievito disidratato, aggiungere l’acqua tiepida e incorporare il sale. Lavorare fino a ottenere un impasto morbido e uniforme.",
+            "Coprire e lasciare lievitare fino al raddoppio.",
+            "Prelevare l’impasto a cucchiaiate, friggerlo in olio caldo fino a doratura e scolare su carta assorbente."
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Antipasti",
+        "subcategory": "Lievitati"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-salati-pan-brioches",
       "sourceId": "famiglia-anelli",
       "title": "Pan Brioches",
-      "category": "Lievitati",
-      "subcategory": "Salati",
+      "category": "Pane e lievitati",
+      "subcategory": "Brioche salate",
       "tags": [
         "pan brioches",
         "varianti",
         "rustico"
       ],
       "notes": [
-        "dose per 3 grandi."
+        "dose per 3 grandi.",
+        "La prima versione di Barbara riunisce due appunti dello stesso impasto, inclusa la ricetta di pagina 5 della seconda parte del ricettario salato. Anche la seconda versione di Barbara proviene da quella pagina.",
+        "Accanto alla lievitazione di 3 ore del secondo impasto il quaderno riporta un punto interrogativo. La formatura e la cottura sono state integrate in revisione prendendo come base il primo impasto."
       ],
       "region": null,
       "sourceRegion": null,
@@ -968,7 +1095,7 @@
       "geographicReferences": [],
       "sections": [
         {
-          "title": "Variante I",
+          "title": "Barbara (prima versione)",
           "type": "group",
           "items": [],
           "sections": [
@@ -980,7 +1107,7 @@
                 "150 gr. farina 00",
                 "250 ml latte",
                 "50 gr olio oliva",
-                "1 lievito",
+                "1 cubetto da 25 g di lievito di birra fresco",
                 "1 uovo",
                 "1 cucchiaio zucchero",
                 "1 cucchiaino sale",
@@ -992,7 +1119,7 @@
               "title": "Procedimento",
               "type": "ordered",
               "items": [
-                "impastare e fare lievitare q.b.",
+                "Impastare e fare lievitare per 1 ora.",
                 "stendere - farcire a piacere - arrotolare - spennellare con uovo",
                 "forno 180° 30'"
               ],
@@ -1013,6 +1140,37 @@
           ]
         },
         {
+          "title": "Barbara (seconda versione)",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 farina",
+                "180–200 acqua",
+                "25 zucchero",
+                "15 g di lievito di birra disidratato",
+                "2 uova",
+                "50 burro",
+                "10 sale",
+                "1 uovo per spennellare"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Impastare, coprire con pellicola trasparente e far lievitare per circa 3 ore.",
+                "Stendere l’impasto, farcirlo e arrotolarlo. Spennellare con uovo e cuocere in forno a 180 °C per circa 30 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
           "title": "Variante II",
           "type": "group",
           "items": [],
@@ -1026,7 +1184,7 @@
                 "3 cucchiai olio",
                 "3 cucchiai zucchero",
                 "1 patata lessa",
-                "1/2 lievito birra"
+                "½ cubetto di lievito di birra fresco (12,5 g)"
               ],
               "sections": []
             },
@@ -1059,7 +1217,7 @@
                 "3 cucchiai zucchero",
                 "1 uovo",
                 "1 bicchiere latte caldo",
-                "1 panetto lievito birra."
+                "1 cubetto da 25 g di lievito di birra fresco"
               ],
               "sections": []
             },
@@ -1074,16 +1232,22 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Salati"
+      }
     },
     {
       "id": "famiglia-anelli--panificati-pane-pane-altamura",
       "sourceId": "famiglia-anelli",
       "title": "Pane Altamura",
-      "category": "Panificati",
-      "subcategory": "Pane",
+      "category": "Pane e lievitati",
+      "subcategory": "Pane e panini",
       "tags": [],
-      "notes": [],
+      "notes": [
+        "Nella prima trascrizione il passaggio è «Poi lavorare di nuovo, sbatterlo incorda? toglianda?». La rilavorazione con pieghe è un’interpretazione pratica del possibile riferimento all’incordatura."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -1106,20 +1270,24 @@
           "items": [
             "Sciogliere lievito in acqua tiepida, aggiungere farina sale alla fine",
             "In forno spento con luce accesa per 3 h.",
-            "Poi lavorare di nuovo, sbatterlo incorda? toglianda?.",
+            "Dopo la prima lievitazione, rovesciare l’impasto sul piano leggermente spolverato di semola. Sollevarlo, sbatterlo sul piano e ripiegarlo su se stesso. Ripetere brevemente, finché riprende tensione e si lascia raccogliere in una pagnotta.",
             "carta forno semola sopra e sotto, dare forma al pane. Incisioni sopra. Rimettere in forno a lievitare per 90'",
             "Cuocere 220 per 10' poi a 200 per 25'"
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Panificati",
+        "subcategory": "Pane"
+      }
     },
     {
       "id": "famiglia-anelli--panificati-pane-pane-pugliese",
       "sourceId": "famiglia-anelli",
       "title": "Pane Pugliese",
-      "category": "Panificati",
-      "subcategory": "Pane",
+      "category": "Pane e lievitati",
+      "subcategory": "Pane e panini",
       "tags": [
         "Le Ricette Granoro",
         "Pane Pugliese",
@@ -1162,17 +1330,22 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Panificati",
+        "subcategory": "Pane"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-pizza-pizza-rustica",
       "sourceId": "famiglia-anelli",
       "title": "Pizza rustica",
-      "category": "Lievitati",
-      "subcategory": "Pizza",
+      "category": "Antipasti",
+      "subcategory": "Torte salate e rustici",
       "tags": [],
       "notes": [
-        "lievito istantaneo"
+        "lievito istantaneo",
+        "Il procedimento è stato integrato in revisione per confronto con ricette pubblicate. Temperatura e tempo di riferimento provengono dall’appunto di famiglia."
       ],
       "region": null,
       "sourceRegion": null,
@@ -1180,7 +1353,7 @@
       "geographicReferences": [],
       "sections": [
         {
-          "title": "Ingredienti e preparazione",
+          "title": "Ingredienti",
           "type": "unordered",
           "items": [
             "farina 180 gr.",
@@ -1189,19 +1362,33 @@
             "olio 100 gr.",
             "1 bustina lievito istantaneo per pizze",
             "300 gr. funghi misti saltati",
-            "prezzemolo scamorza",
-            "forno 180° 20'"
+            "prezzemolo",
+            "scamorza a cubetti"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Sbattere le uova, poi unire latte e olio. Incorporare la farina e il lievito istantaneo.",
+            "Aggiungere all’impasto i funghi saltati, la scamorza a cubetti e il prezzemolo. Versare in teglia.",
+            "Cuocere in forno preriscaldato a 180 °C per circa 20 minuti. Controllare la cottura al centro con uno stecchino e prolungarla se necessario."
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": "Pizza"
+      }
     },
     {
       "id": "famiglia-anelli--lievitati-plum-cake-salato-zucchine-prosciutto-cotto",
       "sourceId": "famiglia-anelli",
       "title": "Plum cake salato zucchine prosciutto cotto",
-      "category": "Lievitati",
-      "subcategory": "",
+      "category": "Antipasti",
+      "subcategory": "Torte salate e rustici",
       "tags": [],
       "notes": [],
       "region": null,
@@ -1238,14 +1425,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": ""
+      }
     },
     {
       "id": "famiglia-anelli--antipasti-rustici-plum-cake-salato-prosciutto-cotto-olive-e-scamorza",
       "sourceId": "famiglia-anelli",
       "title": "Plum cake salato Prosciutto cotto, olive e scamorza",
       "category": "Antipasti",
-      "subcategory": "Rustici",
+      "subcategory": "Torte salate e rustici",
       "tags": [
         "salato",
         "plumcake salato",
@@ -1282,14 +1473,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Antipasti",
+        "subcategory": "Rustici"
+      }
     },
     {
       "id": "famiglia-anelli--antipasti-torte-salate-torta-salata-yogurt-7-vasetti",
       "sourceId": "famiglia-anelli",
       "title": "Torta salata yogurt 7 vasetti",
       "category": "Antipasti",
-      "subcategory": "Torte salate",
+      "subcategory": "Torte salate e rustici",
       "tags": [
         "torta salata",
         "yogurt"
@@ -1335,14 +1530,18 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Antipasti",
+        "subcategory": "Torte salate"
+      }
     },
     {
       "id": "famiglia-anelli--torte-salate-torta-morbida-salata",
       "sourceId": "famiglia-anelli",
       "title": "Torta morbida salata",
-      "category": "Torte salate",
-      "subcategory": "",
+      "category": "Antipasti",
+      "subcategory": "Torte salate e rustici",
       "tags": [],
       "notes": [],
       "region": null,
@@ -1375,7 +1574,2542 @@
           ],
           "sections": []
         }
-      ]
+      ],
+      "sourceClassification": {
+        "category": "Torte salate",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--taralli-bolliti",
+      "sourceId": "famiglia-anelli",
+      "title": "Taralli bolliti",
+      "category": "Pane e lievitati",
+      "subcategory": "Taralli",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 1 del PDF.",
+        "Nella seconda variante, la colonna a matita indica una dose più grande per lo stesso procedimento. Le unità sono sottintese nel quaderno: grammi per farina, semola e sale, millilitri per olio e vino."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "600 g farina",
+                "200 ml vino bianco",
+                "130 ml olio",
+                "2 cucchiaini sale",
+                "semi di finocchio",
+                "1 cucchiaino di peperoncino",
+                "1 cucchiaino di cipolla glassata",
+                "basilico sminuzzato"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Impastare, far riposare 10 minuti e formare i taralli. Bollirli in acqua e sale, ritirarli quando vengono a galla e lasciarli asciugare su un canovaccio per almeno 5 ore.",
+                "Cuocere a 200 °C in forno ventilato per 20 minuti e lasciarli 10 minuti a forno spento."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Seconda variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti (dosi a penna)",
+              "type": "unordered",
+              "items": [
+                "210 g di farina",
+                "60 g di semola",
+                "65 ml di olio d’oliva",
+                "125 ml di vino bianco (forse un po’ meno)",
+                "5 g di sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti (dose più grande, a matita)",
+              "type": "unordered",
+              "items": [
+                "600 g di farina",
+                "150 g di semola",
+                "150 ml di olio d’oliva",
+                "300 ml di vino bianco",
+                "15 g di sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Amalgamare, far riposare 15 minuti e formare i taralli.",
+                "Bollire in acqua e sale e mettere su un canovaccio.",
+                "Disporre su carta da forno e infornare a 200 °C per 25–30 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceClassification": {
+        "category": "Panificati",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--focaccia-sami",
+      "sourceId": "famiglia-anelli",
+      "title": "Focaccia Sami",
+      "category": "Pane e lievitati",
+      "subcategory": "Focacce",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 2 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "½ kg di farina (250 semola e 250 farina)",
+            "300 ml d’acqua",
+            "25 g di lievito di birra fresco",
+            "15 g olio",
+            "15 g sale",
+            "un bel pizzico di zucchero",
+            "pomodorini",
+            "olive",
+            "origano",
+            "sale grosso",
+            "olio per la teglia"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Sciogliere il lievito in acqua calda con lo zucchero e far intiepidire. Unire farine, sale e acqua e impastare.",
+            "Aggiungere l’olio e impastare fino a ottenere una massa morbida ed elastica.",
+            "Far lievitare coperto al caldo per 2 ore oppure in una ciotola coperta con pellicola in frigo per una notte. Con più tempo si può usare meno lievito.",
+            "Distribuire in teglia con abbondante olio, pomodorini spezzati a mano, olive, origano e sale grosso. Spingere le olive nell’impasto.",
+            "Cuocere in forno statico a 250 °C per 25 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Focacce",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--panini-sami-tipo-sandwich",
+      "sourceId": "famiglia-anelli",
+      "title": "Panini Sami tipo sandwich",
+      "category": "Pane e lievitati",
+      "subcategory": "Pane e panini",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 3 del PDF.",
+        "Dosi di zucchero e seconda lievitazione verificate per confronto con ricette pubblicate."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "600 g di farina (metà 00 e metà Manitoba)",
+            "7 g lievito di birra disidratato",
+            "2 cucchiaini di zucchero",
+            "250 ml acqua",
+            "1 vasetto di yogurt bianco",
+            "100 ml olio di semi di girasole",
+            "40 g zucchero",
+            "1 cucchiaino di sale",
+            "1 tuorlo",
+            "semi di sesamo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare la farina, il lievito e i 2 cucchiaini di zucchero.",
+            "In un’altra ciotola mescolare acqua tiepida, yogurt a temperatura ambiente, olio, 40 g di zucchero e sale.",
+            "Incorporare le polveri poco per volta, prima con una forchetta e poi a mano. Impastare a lungo, coprire con pellicola e far lievitare per 2 ore o fino al raddoppio.",
+            "Dividere in 12 pezzi da circa 90 g, formare panini rotondi e disporli distanziati sulla placca. Far lievitare altri 20 minuti.",
+            "Spennellare con tuorlo e cospargere di sesamo. Cuocere per 25 minuti a 180 °C in forno statico o 170 °C ventilato."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Panificati",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--focaccia-mimmo",
+      "sourceId": "famiglia-anelli",
+      "title": "Focaccia Nino",
+      "category": "Pane e lievitati",
+      "subcategory": "Focacce",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 4 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 patata",
+                "18 g lievito di birra",
+                "500 g farina",
+                "375 ml d’acqua",
+                "1 cucchiaino sale",
+                "1 cucchiaino zucchero"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Far lievitare 30 minuti. Cuocere circa 20 minuti a 200 °C."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Seconda variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "100 g patata",
+                "12 g di lievito di birra fresco",
+                "600 g complessivi di farine (300 g di farina 00 e 300 g di semola)",
+                "10 g sale",
+                "1 cucchiaino zucchero",
+                "450 ml d’acqua",
+                "pomodori",
+                "olive",
+                "origano",
+                "sale fino",
+                "olio d’oliva"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mettere nel boccale patata a pezzi e lievito e lavorare 10 secondi a velocità 10. Raccogliere sul fondo.",
+                "Aggiungere farina, sale, zucchero e acqua. Lavorare 3 minuti a velocità Spiga e poi 3 minuti a velocità 6.",
+                "Lasciare lievitare nel boccale fino a quando deborda. Versare in due teglie, sistemare e guarnire.",
+                "Cuocere a 200 °C ventilato per 20 minuti o a 220 °C in forno normale per 30 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceClassification": {
+        "category": "Focacce",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pan-brioche-farcito-bimby",
+      "sourceId": "famiglia-anelli",
+      "title": "Pan brioche farcito Bimby",
+      "category": "Pane e lievitati",
+      "subcategory": "Brioche salate",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 5 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "50 olio",
+            "15 zucchero",
+            "200 latte",
+            "1 cubetto lievito",
+            "350 farina 00",
+            "10 g sale",
+            "100 prosciutto cotto",
+            "150 scamorza",
+            "1 tuorlo",
+            "semi di sesamo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mettere olio, latte, zucchero e lievito nel boccale per 10 secondi a velocità 4.",
+            "Aggiungere farina e sale, lavorare 50 secondi a velocità 6 e 1 minuto a velocità Spiga.",
+            "Stendere, farcire e arrotolare. Lasciare su carta da forno per 1 ora.",
+            "Spennellare con tuorlo sbattuto e semi di sesamo. Cuocere 30 minuti a 180 °C in forno statico preriscaldato."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Lievitati",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--calamarata",
+      "sourceId": "famiglia-anelli",
+      "title": "Calamarata",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 6 del PDF.",
+        "Il quaderno annota anche una versione alla siciliana con melanzane a dadini, olive nere e calamari o pesce spada."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "600 g calamari",
+            "500 g pomodorini",
+            "1 spicchio aglio",
+            "½ bicchiere di vino bianco",
+            "1 bicchiere passata di pomodoro",
+            "prezzemolo",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Scaldare l’olio con l’aglio, aggiungere i calamari e sfumare col vino bianco.",
+            "Unire pomodorini e passata, cuocere 20 minuti e condire con sale, pepe e prezzemolo."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pasta-al-salmone-fresco",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta al salmone fresco",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 6 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "farfalle",
+            "salmone fresco",
+            "olio",
+            "aglio",
+            "peperoncino",
+            "vino bianco",
+            "pomodori ciliegino",
+            "passata",
+            "prezzemolo",
+            "sale",
+            "scorza di limone"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Rosolare la lisca del salmone in padella con olio, aglio e peperoncino. Sfumare con vino bianco.",
+            "Togliere lisca e aglio, aggiungere pomodorini e passata e fare insaporire.",
+            "Aggiungere salmone a pezzi, prezzemolo e sale e cuocere 5 minuti.",
+            "Unire scorza di limone grattugiata, prezzemolo e farfalle cotte al dente."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pasta-asparagi-e-gamberetti",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta con crema di asparagi e gamberetti",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 6 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 pasta",
+            "300 asparagi",
+            "250 gamberetti",
+            "250 brodo di pesce",
+            "olio",
+            "sale",
+            "prezzemolo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tagliare gli asparagi a rondelle tenendo da parte le punte. Rosolare in padella con olio, unire un mestolo di brodo e cuocere 5 minuti.",
+            "Lessare la pasta. Frullare metà degli asparagi.",
+            "Aggiungere in padella i gamberetti e un mestolo di brodo per 5 minuti. Unire pasta, prezzemolo e punte di asparagi, mescolare e insaporire."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--cous-cous-al-pollo-piccante",
+      "sourceId": "famiglia-anelli",
+      "title": "Cous cous al pollo piccante",
+      "category": "Primi",
+      "subcategory": "Cous cous",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 7 del PDF.",
+        "Nel procedimento manoscritto la parola «brodo» è di lettura probabile. Il brodo non compare nell’elenco originale degli ingredienti. Tipo e quantità sono da confermare."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 cous cous",
+            "3 carote",
+            "1 melanzana",
+            "1 zucchina",
+            "1 scatola di ceci",
+            "1 cipolla piccola",
+            "1 spicchio aglio",
+            "1 cucchiaio passata di pomodoro",
+            "pomodorini",
+            "vino bianco",
+            "curry",
+            "cumino",
+            "paprika piccante",
+            "zafferano",
+            "olio d’oliva",
+            "pollo",
+            "brodo (tipo e quantità da confermare)"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Soffriggere le verdure a cubetti e i ceci in olio e sfumare con vino bianco. Aggiungere brodo, pomodoro e spezie e lasciare insaporire.",
+            "A parte cuocere il pollo a pezzi in padella con olio, vino, sale e curry. Preparare separatamente il cous cous."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--cous-cous-estivo",
+      "sourceId": "famiglia-anelli",
+      "title": "Cous cous estivo",
+      "category": "Primi",
+      "subcategory": "Cous cous",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 7 del PDF.",
+        "Il quaderno propone anche pollo e verdure grigliati, con una salsa frullata di basilico, prezzemolo, aglio, olio, succo di limone, sale e peperoncino."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 cous cous",
+            "500 petto di pollo",
+            "1 melanzana",
+            "1 zucchina",
+            "1 peperone",
+            "1 carota",
+            "1 cipolla",
+            "8 pomodori",
+            "curry",
+            "paprika",
+            "limone",
+            "sale",
+            "olio"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere il pollo a pezzi in olio con succo di limone, curry e paprika. Cuocere le verdure e unirle al pollo.",
+            "Condire il cous cous."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--cous-cous-al-curry",
+      "sourceId": "famiglia-anelli",
+      "title": "Cous cous al curry",
+      "category": "Primi",
+      "subcategory": "Cous cous",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 8 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 cous cous",
+            "1 zucchina",
+            "1 carota",
+            "1 cipolla rossa",
+            "curry",
+            "latte",
+            "1 dado da brodo",
+            "1 cucchiaino di farina",
+            "olio",
+            "sale",
+            "240 ml di acqua per l’idratazione",
+            "2 tazze d’acqua per la cottura in padella"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Idratare il cous cous in 240 ml di acqua calda salata per 5 minuti.",
+            "Per la salsa soffriggere la cipolla tritata in olio. Aggiungere poca acqua, una tazza di latte tiepido con il dado da brodo e il curry, e cuocere almeno 10 minuti.",
+            "Saltare in olio la carota e la zucchina tagliate a fili e salare. Unire il cous cous già idratato e una tazza d’acqua. Farla assorbire, aggiungere la seconda tazza e far assorbire anche quella.",
+            "Spegnere il fuoco e sgranare il cous cous. Frullare la salsa, unire il cucchiaino di farina e portare a bollore per addensarla. Servire con il cous cous."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--cous-cous-con-ratatouille-di-verdure",
+      "sourceId": "famiglia-anelli",
+      "title": "Cous cous con ratatouille di verdure",
+      "category": "Primi",
+      "subcategory": "Cous cous",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 8 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 cous cous",
+            "250 peperoni colorati",
+            "150 zucchina",
+            "150 melanzana",
+            "100 carota",
+            "1 costa di sedano",
+            "1 cipolla piccola",
+            "curry",
+            "olio",
+            "sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Soffriggere carota, sedano e cipolla tritati con il curry. Unire peperoni a cubetti, zucchina e melanzana a dadini e cuocere 10 minuti.",
+            "Versare 300 ml d’acqua, salare, bollire 3 minuti e aggiungere il cous cous. Spegnere, attendere 5 minuti, sgranare e servire con un filo d’olio."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--linguine-ai-pomodori-secchi",
+      "sourceId": "famiglia-anelli",
+      "title": "Linguine ai pomodori secchi",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 9 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 g linguine",
+            "100 g pomodori secchi (o sott’olio)",
+            "1 spicchio aglio",
+            "peperoncino",
+            "basilico",
+            "prezzemolo",
+            "origano",
+            "olio",
+            "sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mettere in padella olio, aglio e pomodori tritati. Cuocere a parte la pasta.",
+            "Unire al sugo basilico, origano, peperoncino e sale, poi la pasta cotta. Completare con prezzemolo fresco tritato."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--orzotto-al-radicchio",
+      "sourceId": "famiglia-anelli",
+      "title": "Orzotto al radicchio",
+      "category": "Primi",
+      "subcategory": "Risotti e orzotti",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 10 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 g orzo perlato",
+            "200 g radicchio rosso",
+            "1 scalogno",
+            "70 g burro",
+            "1 l brodo vegetale",
+            "1 bicchiere vino bianco",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Scaldare olio e scalogno tritato, unire l’orzo e tostarlo. Sfumare con vino bianco.",
+            "Aggiungere radicchio, sale e brodo, poi cuocere a fiamma media con coperchio per 20 minuti.",
+            "Mantecare con burro, lasciare riposare 5 minuti e spolverare di pepe nero."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--paella-valenciana",
+      "sourceId": "famiglia-anelli",
+      "title": "Paella valenciana",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 11 del PDF.",
+        "Per 6 persone. La varietà della seconda dose di fagioli è da confermare. Appunti generali: cuocere il riso in uno strato sottile e uniforme, senza lavarlo, con calore uniforme. Il quaderno indica 100 g di riso a persona, acqua circa tripla e aggiunta del riso al brodo bollente."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "600 g riso",
+            "320 g pollo",
+            "150 g coniglio",
+            "150 g di fagiolini verdi",
+            "50 g di fagioli di Lima",
+            "50 g di altri fagioli (varietà da confermare)",
+            "6 cucchiai olio",
+            "3 pomodori rossi",
+            "sale",
+            "1 insaporitore per paella",
+            "2,5 l d’acqua"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Rosolare pollo e coniglio nell’olio, aggiungere i fagioli e saltare 1 minuto.",
+            "Aggiungere pomodori grattugiati, insaporitore e 2,5 l d’acqua. Portare a bollore e cuocere 30 minuti per formare il brodo.",
+            "Unire sale e riso e cuocere a fuoco vivo finché il riso assorbe tutto il liquido (15–20 minuti)."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--paella-mista",
+      "sourceId": "famiglia-anelli",
+      "title": "Paella mista",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 12 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "600 riso",
+            "2 carciofi",
+            "1 peperone",
+            "2 calamari puliti",
+            "1 bustina di nero di seppia",
+            "4 agli teneri",
+            "2 l brodo di pesce",
+            "1 insaporitore",
+            "6 cucchiai olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Rosolare le verdure in olio e metterle da parte. Aggiungere i calamari, poi il riso e mescolare con l’olio.",
+            "Unire brodo di pesce, verdure, insaporitore e nero di seppia. Cuocere a fuoco vivo per 17–20 minuti fino ad assorbimento."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--paella-alle-verdure",
+      "sourceId": "famiglia-anelli",
+      "title": "Paella alle verdure",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 12 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "600 riso",
+            "150 agli teneri",
+            "150 fave",
+            "4 carciofi",
+            "150 calamari piccoli",
+            "2 pomodori rossi",
+            "1 cucchiaio paprika dolce",
+            "zafferano",
+            "1 insaporitore",
+            "2 l brodo di pesce",
+            "6 cucchiai olio",
+            "sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mettere in padella olio, agli, fave, carciofi e calamari tagliati.",
+            "A metà cottura aggiungere i pomodori grattugiati, riso, paprika, zafferano e insaporitore. Mescolare, aggiungere brodo e cuocere 17–20 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--paella-di-mare",
+      "sourceId": "famiglia-anelli",
+      "title": "Paella di mare",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 13 del PDF.",
+        "Lo zafferano si può aggiungere al brodo a fine cottura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "gamberoni o scampi",
+            "seppie",
+            "peperoni verdi",
+            "cipolla",
+            "passata di pomodoro",
+            "riso",
+            "vino",
+            "zafferano",
+            "limone",
+            "olio",
+            "alloro",
+            "aglio per il brodo",
+            "carota",
+            "prezzemolo",
+            "sale",
+            "ritagli di pesce",
+            "1,5 l acqua per il brodo",
+            "2 spicchi d’aglio per il soffritto",
+            "aromi"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Saltare i gamberoni in olio e ritirarli. Fare il brodo con teste e gusci, ritagli di pesce, acqua, alloro, aglio, cipolla, carota, prezzemolo e sale.",
+            "Nella prima padella soffriggere i peperoni verdi tagliati piccoli. Aggiungere nell’ordine cipolla, 2 spicchi d’aglio e seppie. Sfumare con il vino.",
+            "Unire il riso, poi la passata di pomodoro, gli aromi e il brodo. Cuocere per 20 minuti.",
+            "Completare con i gamberoni o scampi e fettine di limone."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--paella-perol-cordobes",
+      "sourceId": "famiglia-anelli",
+      "title": "Paella (Perol cordobés)",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 14 del PDF.",
+        "Piselli e favette sono annotati accanto a un punto interrogativo nel quaderno e sono riportati come facoltativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "aglio",
+            "pollo",
+            "maiale",
+            "peperoni",
+            "funghi",
+            "cipolla",
+            "asparagi",
+            "piselli (facoltativi)",
+            "favette (facoltative)",
+            "2–3 pomodori",
+            "vino bianco",
+            "colorante",
+            "paprika",
+            "riso",
+            "brodo",
+            "sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Soffriggere aglio, pollo e maiale a pezzi e ritirare la carne. Soffriggere le verdure, poi rimettere la carne.",
+            "Sfumare con vino bianco, aggiungere pomodori, colorante, paprika e riso. Coprire con il brodo (una tazza in più del numero di tazze di riso, secondo l’appunto).",
+            "Quando prende il bollore, cuocere 18 minuti a fuoco basso."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--salsa-verde",
+      "sourceId": "famiglia-anelli",
+      "title": "Salsa verde",
+      "category": "Salse e condimenti",
+      "subcategory": "Salse",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 14 del PDF.",
+        "Il quaderno elenca gli ingredienti sotto gli appunti sul churrasco cordobés. Il procedimento è stato integrato in revisione."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "olio",
+            "aglio",
+            "prezzemolo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tritare finemente l’aglio e il prezzemolo, poi mescolarli con l’olio fino a ottenere una salsa fluida."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Salse",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--salsa-aioli",
+      "sourceId": "famiglia-anelli",
+      "title": "Salsa aioli",
+      "category": "Salse e condimenti",
+      "subcategory": "Salse",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 14 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "½ spicchio d’aglio (lettura da confermare)",
+            "100 ml latte",
+            "200 ml olio di semi",
+            "prezzemolo",
+            "poco sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare con il mixer a immersione tenendolo fermo sul fondo all’inizio e poi alzandolo per montare la salsa."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Salse",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--carciofi-alla-montillana",
+      "sourceId": "famiglia-anelli",
+      "title": "Carciofi alla montillana",
+      "category": "Contorni",
+      "subcategory": "Ortaggi",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 14 del PDF.",
+        "A margine è annotato che all’inizio si può usare dado di carne."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "carciofi",
+            "limone",
+            "farina",
+            "olio",
+            "aglio",
+            "cipolla",
+            "2 cucchiai amido di mais",
+            "zafferano",
+            "vino bianco",
+            "brodo",
+            "prosciutto a cubetti",
+            "uovo sodo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Pulire e tagliare a metà i carciofi, mettendoli in acqua e limone. Sbollentare per 10 minuti in acqua con qualche cucchiaio di farina.",
+            "In padella usare olio, aglio e cipolla tritati finemente con amido di mais, zafferano, vino e brodo. A metà cottura unire i carciofi sbollentati.",
+            "A fine cottura aggiungere prosciutto a cubetti e uovo sodo."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Contorni",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--carrillada",
+      "sourceId": "famiglia-anelli",
+      "title": "Carrillada",
+      "category": "Secondi",
+      "subcategory": "Maiale",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 14 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "carne di maiale",
+            "cipolla",
+            "aglio",
+            "pomodoro",
+            "vino bianco, vino rosso o brandy",
+            "pepe",
+            "cannella",
+            "poco sale",
+            "acqua",
+            "paprika dolce"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Soffriggere la carne a pezzi e ritirarla. Nello stesso fondo cuocere cipolla, aglio e pomodoro, aggiungere acqua e frullare.",
+            "Rimettere la carne e aggiungere vino bianco, vino rosso o brandy, unire pepe, cannella, poco sale, acqua e paprika dolce. Cuocere a fuoco lento, aggiungendo acqua, per almeno 45 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pasta-lunga-con-asparagi-e-gamberetti",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta lunga con asparagi e gamberetti al vino bianco",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 15 del PDF.",
+        "A margine compare l’abbinamento salsiccia e asparagi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 pasta lunga",
+            "250 asparagi",
+            "250 gamberetti",
+            "1 spicchio d’aglio tritato",
+            "1 peperoncino",
+            "1 bicchiere di vino bianco",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Bollire gli asparagi puliti a pezzetti per 10 minuti e i gamberetti per 5 minuti. Cuocere la pasta al dente.",
+            "Scaldare in padella olio, peperoncino e aglio, poi aggiungere gli asparagi per 3 minuti, i gamberetti, il vino, sale e pepe.",
+            "Saltare la pasta lessata in padella."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pasta-funghi-e-salsiccia",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta funghi e salsiccia",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 15 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "450 g funghi",
+            "400 salsiccia",
+            "60 burro",
+            "1 spicchio d’aglio",
+            "1 bicchiere di vino bianco",
+            "olio",
+            "prezzemolo",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Rosolare in olio e aglio la salsiccia spellata e a pezzetti. Unire il vino bianco e i funghi.",
+            "Completare con prezzemolo e burro. Il quaderno cita anche panna tra parentesi."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--risotto-asparagi-e-fragole",
+      "sourceId": "famiglia-anelli",
+      "title": "Risotto asparagi e fragole",
+      "category": "Primi",
+      "subcategory": "Risotti e orzotti",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 16 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "150 riso",
+            "200 asparagi",
+            "8 fragole",
+            "1 l brodo",
+            "1 limone",
+            "olio",
+            "sale",
+            "pepe verde"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tostare il riso con olio e aggiungere gli asparagi a pezzi. Cuocere aggiungendo brodo.",
+            "Verso la fine unire fragole, scorza di limone e pepe verde."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--risotto-al-nero-di-seppia",
+      "sourceId": "famiglia-anelli",
+      "title": "Risotto al nero di seppia",
+      "category": "Primi",
+      "subcategory": "Risotti e orzotti",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 16 del PDF.",
+        "Per 4 persone. La dose di 2 bustine segue l’elenco degli ingredienti. Nel procedimento manoscritto compare anche l’indicazione di 1 bustina ogni 100 g di riso."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g riso",
+            "2–3 seppie",
+            "1 cipolla",
+            "2 bustine di nero di seppia",
+            "brodo di pesce",
+            "prezzemolo",
+            "olio",
+            "sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "In olio e cipolla cuocere a fuoco basso per 2 minuti la seppia a pezzi. Unire il riso, tostarlo e cuocerlo con brodo di pesce.",
+            "Aggiungere nero di seppia e prezzemolo."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--risotto-con-gamberi-e-seppie",
+      "sourceId": "famiglia-anelli",
+      "title": "Risotto con gamberi e seppie",
+      "category": "Primi",
+      "subcategory": "Risotti e orzotti",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 16 del PDF.",
+        "Per 4 persone. Il quaderno riporta gli ingredienti. Il procedimento è stato integrato in revisione prendendo come base il risotto al nero di seppia della stessa pagina."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 g riso Carnaroli",
+            "150 g code di gamberi pulite",
+            "250 g seppie pulite",
+            "1 bustina di nero di seppia",
+            "1 cipolla",
+            "70 g olio",
+            "60 ml vino bianco o brandy",
+            "brodo di pesce",
+            "prezzemolo",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Soffriggere la cipolla tritata nell’olio, poi aggiungere le seppie pulite a pezzetti.",
+            "Unire il riso, tostarlo e sfumare con vino bianco o brandy. Portare a cottura aggiungendo brodo di pesce poco per volta.",
+            "Verso fine cottura unire il nero di seppia. Aggiungere i gamberi negli ultimi 2–3 minuti e cuocerli fino a quando sono opachi. Regolare di sale e pepe e aggiungere il prezzemolo a fuoco spento."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--risotto-con-zucca-e-funghi",
+      "sourceId": "famiglia-anelli",
+      "title": "Risotto con zucca e funghi",
+      "category": "Primi",
+      "subcategory": "Risotti e orzotti",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 16 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "280 g riso Carnaroli",
+            "400 funghi",
+            "250 polpa di zucca",
+            "120 scamorza affumicata",
+            "100 vino bianco",
+            "½ cipolla",
+            "1 spicchio d’aglio",
+            "1 l brodo",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Far stufare la cipolla tritata con poca acqua e olio. Unire riso, tostare e sfumare col vino.",
+            "Aggiungere la zucca e cuocere versando brodo poco per volta. A parte saltare i funghi con olio, aglio e timo per 5 minuti.",
+            "Mantecare con scamorza e servire con i funghi."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--riso-venere-con-gamberi-e-zucchine",
+      "sourceId": "famiglia-anelli",
+      "title": "Riso Venere con gamberi e zucchine",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 17 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g riso Venere",
+            "300 g zucchine",
+            "4 cucchiai olio d’oliva",
+            "200 g gamberi",
+            "1 scalogno",
+            "50 ml vino bianco",
+            "erba cipollina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lessare il riso per 18–20 minuti. In padella scaldare olio e scalogno per 1 minuto, poi saltare le zucchine a pezzetti per 2 minuti.",
+            "Unire i gamberi e saltarli per 2 minuti, poi sfumare con il vino bianco e lasciare sul fuoco per 5–10 minuti. Saltare il riso e completare con erba cipollina."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--riso-venere-con-asparagi-e-fragole",
+      "sourceId": "famiglia-anelli",
+      "title": "Riso Venere con asparagi e fragole",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 17 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 g riso Venere",
+            "asparagi",
+            "200 g fragole",
+            "1 cipolla",
+            "50 ml vino bianco",
+            "20 g burro",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lessare riso e asparagi separatamente. Tagliare asparagi e fragole a pezzi.",
+            "Soffriggere la cipolla tritata nel burro per 1 minuto. Unire gli asparagi a pezzi e saltarli per 2 minuti. Aggiungere le fragole, il sale e il pepe, poi versare i 50 ml di vino bianco. Saltare tutto in padella con il riso."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--riso-venere-con-gamberi-in-salsa",
+      "sourceId": "famiglia-anelli",
+      "title": "Riso Venere con gamberi in salsa",
+      "category": "Primi",
+      "subcategory": "Riso e paelle",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 17 del PDF.",
+        "Per 4 persone."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g riso Venere",
+            "20 g burro",
+            "30 g olio",
+            "1 cipolla",
+            "erba cipollina",
+            "800 g brodo vegetale",
+            "1 cipolla per la salsa",
+            "prezzemolo",
+            "40 g olio per la salsa",
+            "1 peperoncino",
+            "40 g brandy",
+            "200 g gamberetti sgusciati",
+            "40 g vino bianco",
+            "1 bustina zafferano",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tritare la cipolla e soffriggerla con olio, tostare il riso, aggiungere il brodo bollente e cuocere 18 minuti. Finire con burro ed erba cipollina.",
+            "Per la salsa insaporire per 3 minuti olio, cipolla, prezzemolo e peperoncino. Unire il brandy e far evaporare. Aggiungere i gamberetti per 3 minuti, poi vino, zafferano, sale e pepe.",
+            "Servire il riso con il condimento e nastri di zucchina marinati in olio ed erba cipollina."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--spaghetti-all-assassina",
+      "sourceId": "famiglia-anelli",
+      "title": "Spaghetti all’assassina",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 18 del PDF.",
+        "L’appunto della prima versione si ferma all’aggiunta del vino rosso. La cottura degli spaghetti in padella è stata integrata in revisione prendendo come base la seconda versione della stessa pagina."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g spaghetti",
+                "10 pomodorini",
+                "2 peperoncini",
+                "250 ml vino rosso",
+                "aglio",
+                "olio",
+                "acqua calda al bisogno"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "In padella scaldare olio, aglio, peperoncini e pomodorini, poi aggiungere il vino.",
+                "Unire gli spaghetti crudi e cuocerli direttamente in padella, aggiungendo poca acqua calda per volta quando il fondo si asciuga. Girare gli spaghetti durante la cottura e proseguire finché sono al dente."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Seconda variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "400 spaghetti",
+                "150 passata di pomodoro",
+                "1 tubetto di concentrato di pomodoro",
+                "150 ml di olio",
+                "3 spicchi d’aglio",
+                "peperoncini",
+                "sale",
+                "1 pizzico di zucchero",
+                "acqua"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "In padella a fiamma viva far colorire aglio e peperoncino nei 150 ml di olio. Unire concentrato e zucchero, poi gli spaghetti crudi. Girarli quando cominciano ad attaccarsi.",
+                "A parte portare a bollore acqua, concentrato e sale. Aggiungere il liquido agli spaghetti un mestolo per volta, lasciandoli attaccare e girandoli tra un’aggiunta e l’altra fino a cottura."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--calamari-ripieni",
+      "sourceId": "famiglia-anelli",
+      "title": "Calamari ripieni",
+      "category": "Secondi",
+      "subcategory": "Molluschi e crostacei",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 19 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "calamari",
+            "olio",
+            "aglio",
+            "vino bianco",
+            "mollica di pane",
+            "prezzemolo",
+            "sale",
+            "pepe",
+            "1 uovo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tagliare i tentacoli a pezzetti, rosolarli con olio e aglio e sfumare con vino bianco. Unire mollica ammollata e strizzata, prezzemolo, aglio tritato, sale, pepe e uovo.",
+            "Riempire i calamari e chiudere con stuzzicadenti.",
+            "Cuocere in padella con olio, aglio, vino bianco e prezzemolo. Bucherellare la sacca prima di terminare la cottura."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--gamberoni-al-forno",
+      "sourceId": "famiglia-anelli",
+      "title": "Gamberoni al forno",
+      "category": "Secondi",
+      "subcategory": "Molluschi e crostacei",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 20 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "gamberoni",
+                "sale",
+                "pepe",
+                "olio",
+                "vino bianco",
+                "aglio intero",
+                "prezzemolo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Condire i gamberoni con sale, pepe, olio, vino bianco, aglio e prezzemolo. Cuocere a 220 °C per 15 minuti, girarli e cuocere altri 5 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Seconda variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "gamberoni",
+                "50 ml di olio",
+                "succo di limone",
+                "1 spicchio d’aglio",
+                "prezzemolo",
+                "sale",
+                "3 bicchierini d’acqua",
+                "1 bicchierino di vino bianco"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Preparare l’emulsione con olio, limone, aglio, prezzemolo, sale, acqua e vino. Mettere 4 gamberoni in ogni cartoccio con 1 cucchiaio di emulsione e infornare.",
+                "A cottura ultimata togliere dal cartoccio e aggiungere un’altra emulsione."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--gulash",
+      "sourceId": "famiglia-anelli",
+      "title": "Gulash",
+      "category": "Secondi",
+      "subcategory": "Manzo",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 21 del PDF.",
+        "La variante al cumino è annotata a margine con le dosi. Il procedimento è stato integrato in revisione prendendo come base la prima versione della stessa pagina. Nel quaderno si suggerisce di accompagnare il gulash con polenta o purè."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "800 g manzo a pezzi",
+                "400 g cipolle",
+                "500 g di patate",
+                "50 g di paprika dolce",
+                "10 g di concentrato di pomodoro",
+                "1,5 l brodo",
+                "50 ml vino rosso",
+                "olio",
+                "sale",
+                "pepe",
+                "2 foglie d’alloro"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Stufare le cipolle nell’olio a fuoco lento. Unire la carne a pezzetti e rosolare un paio di minuti.",
+                "Sfumare con vino rosso, abbassare la fiamma e aggiungere paprika, concentrato e brodo. Cuocere 30 minuti.",
+                "Unire patate a pezzi, sale, pepe e alloro e cuocere altri 20 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Seconda variante",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g carne di vitello",
+                "1 peperone verde",
+                "1 pomodoro",
+                "1 cucchiaio paprika dolce",
+                "250 g patate",
+                "½ carota",
+                "750 ml brodo",
+                "400 g cipolla bianca",
+                "1 cucchiaio cumino",
+                "olio",
+                "sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Far appassire la cipolla nell’olio, poi aggiungere carota e cumino. Rosolare la carne e unire paprika e brodo. Cuocere 30 minuti.",
+                "Aggiungere peperone a pezzi e pomodoro, cuocere 30 minuti. Aggiungere patate e sale e cuocere altri 30 minuti.",
+                "I tempi indicati sono per la cottura con coperchio."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante al cumino",
+          "type": "text",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "600 g di manzo",
+                "400 g di cipolla bianca",
+                "40 ml di vino rosso",
+                "3 cucchiai di olio d’oliva",
+                "2 cucchiai di concentrato di pomodoro",
+                "2 cucchiai di paprika dolce",
+                "1 cucchiaio di aceto bianco",
+                "1 spicchio d’aglio",
+                "1 cucchiaino di maggiorana",
+                "1 l d’acqua calda",
+                "2–3 bacche di ginepro",
+                "1 cucchiaino di cumino"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Stufare la cipolla nell’olio a fuoco lento. Unire il manzo a pezzi, rosolarlo e sfumare con il vino rosso.",
+                "Unire concentrato, paprika, aceto, aglio, maggiorana, ginepro, cumino e acqua calda. Cuocere a fuoco lento finché la carne è tenera."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--patate-a-sfincione",
+      "sourceId": "famiglia-anelli",
+      "title": "Patate a sfincione",
+      "category": "Contorni",
+      "subcategory": "Patate",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 22 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 kg patate",
+            "2 cipolle",
+            "300 pomodori pelati",
+            "5 filetti d’acciuga",
+            "200 scamorza",
+            "50 pangrattato",
+            "origano",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere in olio le cipolle a fette per 10 minuti. Unire le acciughe per 3 minuti, poi pomodori, sale e pepe per altri 10 minuti.",
+            "A fuoco spento aggiungere la scamorza a pezzi. A parte pelare e affettare le patate, quindi passarle al microonde per 10 minuti.",
+            "Spolverare la tortiera di pangrattato, alternare patate e sugo di cipolle e finire con pangrattato e olio. Cuocere a 200 °C per 20 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Contorni",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pollo-coi-peperoni",
+      "sourceId": "famiglia-anelli",
+      "title": "Pollo coi peperoni",
+      "category": "Secondi",
+      "subcategory": "Pollame",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 23 del PDF.",
+        "Nel quaderno l’indicazione di 1 ora di cottura è accompagnata da un punto interrogativo. L’aggiunta del brodo prima di coprire è ricostruita per confronto con ricette pubblicate."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1,2 kg pollo a pezzi",
+            "2 peperoni verdi",
+            "6 cucchiai polpa di pomodoro",
+            "1 cipolla",
+            "½ bicchiere vino bianco",
+            "1 spicchio d’aglio",
+            "½ tazza brodo vegetale",
+            "olive",
+            "maggiorana",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Rosolare il pollo nell’olio e sfumare col vino bianco. Unire cipolla, aglio e peperoni e far cuocere 10 minuti.",
+            "Aggiungere la polpa di pomodoro, le olive e la maggiorana. Bagnare con ½ tazza di brodo vegetale, coprire e cuocere a fuoco basso per circa 1 ora."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pollo-alla-birra",
+      "sourceId": "famiglia-anelli",
+      "title": "Pollo alla birra",
+      "category": "Secondi",
+      "subcategory": "Pollame",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 23 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 pollo",
+            "1 bottiglia di birra da 33 cl",
+            "rosmarino",
+            "salvia",
+            "sale",
+            "pepe",
+            "olio",
+            "3 spicchi d’aglio",
+            "3 cipolle",
+            "burro"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tagliare il pollo a pezzi e marinarlo in ciotola con sale, pepe, aglio, erbe e birra per 2 ore in frigo.",
+            "Cuocere in tegame con olio, cipolle, aglio e burro per 30 minuti, bagnando man mano con la marinata."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--pollo-al-curry-con-riso",
+      "sourceId": "famiglia-anelli",
+      "title": "Pollo al curry con riso",
+      "category": "Secondi",
+      "subcategory": "Pollame",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 23 del PDF.",
+        "Il procedimento cita un cucchiaino di curry per il soffritto."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "700 g petto di pollo a pezzi",
+            "400 ml latte o yogurt",
+            "1 cipolla",
+            "2 cucchiai curry",
+            "3 cucchiai farina",
+            "sale",
+            "pepe",
+            "olio",
+            "250 g riso"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Soffriggere la cipolla tritata in olio con una parte del curry. Aggiungere il pollo infarinato e saltare 2 minuti.",
+            "Unire latte o yogurt, sale e pepe e cuocere 10 minuti. Completare con il resto del curry e servire con riso lessato."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--polpettone-di-tonno-e-patate",
+      "sourceId": "famiglia-anelli",
+      "title": "Polpettone di tonno e patate",
+      "category": "Secondi",
+      "subcategory": "Pesce",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 24 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 g patate lesse",
+            "1 uovo",
+            "250 g tonno",
+            "olive nere",
+            "sale",
+            "pepe",
+            "noce moscata",
+            "scorza di limone grattugiata",
+            "pangrattato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Schiacciare le patate e amalgamare con tonno, uovo, aromi e olive a rondelle.",
+            "Formare il polpettone sulla carta da forno, coprire di pangrattato e cuocere a 180 °C per 30 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--polpo-alla-luciana",
+      "sourceId": "famiglia-anelli",
+      "title": "Polpo alla Luciana",
+      "category": "Secondi",
+      "subcategory": "Molluschi e crostacei",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 24 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 kg polpo",
+            "400 g pomodorini",
+            "1 cipolla (tra parentesi)",
+            "1 spicchio d’aglio",
+            "peperoncino",
+            "prezzemolo",
+            "sale",
+            "olio",
+            "olive nere",
+            "capperi"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Riempire la testa con olive, aglio, prezzemolo e capperi e chiudere con stuzzicadenti.",
+            "Cuocere il polpo in tegame con olio, peperoncino e aglio tritato per 30 minuti. A parte cuocere in olio e aglio i pomodorini tagliati a metà per 20 minuti.",
+            "Unire pomodori, polpo, prezzemolo, olive e capperi rimasti e cuocere 20 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--salmone-al-forno",
+      "sourceId": "famiglia-anelli",
+      "title": "Salmone al forno",
+      "category": "Secondi",
+      "subcategory": "Pesce",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 25 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "salmone",
+            "olio",
+            "aglio a fettine",
+            "limone",
+            "½ bicchiere di vino bianco",
+            "prezzemolo tritato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Preparare un’emulsione con olio, aglio, limone, ½ bicchiere di vino bianco e prezzemolo. Su carta da forno versarne metà sotto il salmone e metà sopra.",
+            "Cuocere in forno a 180 °C per 20 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--sgombro-al-cartoccio",
+      "sourceId": "famiglia-anelli",
+      "title": "Sgombro al cartoccio",
+      "category": "Secondi",
+      "subcategory": "Pesce",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 26 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "sgombro",
+            "patate",
+            "pangrattato",
+            "prezzemolo",
+            "pomodori secchi",
+            "olio",
+            "2 spicchi d’aglio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare aglio, pomodori secchi, prezzemolo, pangrattato, sale e pepe e farcire lo sgombro.",
+            "Fare uno strato di patate a fette sottili su carta da forno, unire pangrattato, prezzemolo e lo sgombro farcito. Condire con olio, sale e pepe e chiudere il cartoccio.",
+            "Cuocere a 180 °C per circa 45 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Secondi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--risotto-zucca-e-speck",
+      "sourceId": "famiglia-anelli",
+      "title": "Risotto zucca e speck",
+      "category": "Primi",
+      "subcategory": "Risotti e orzotti",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 27 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 riso Carnaroli",
+            "400 zucca arrostita e frullata",
+            "1 cipolla",
+            "150 speck",
+            "600 brodo vegetale",
+            "erbe aromatiche (timo o rosmarino)",
+            "1 bicchiere vino bianco",
+            "olio",
+            "sale",
+            "pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tritare la cipolla e soffriggerla con lo speck. Aggiungere il riso, tostarlo e sfumare con vino bianco.",
+            "Unire la crema di zucca, le erbe e il brodo e portare a cottura."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--crema-di-zucca",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema di zucca",
+      "category": "Primi",
+      "subcategory": "Minestre e zuppe",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 27 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "olio",
+            "cipolla",
+            "zucca",
+            "sale",
+            "pepe",
+            "noce moscata",
+            "brodo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere in olio la cipolla e la zucca a pezzi. Unire sale, pepe, noce moscata e brodo, poi frullare.",
+            "In alternativa arrostire la zucca e frullarla con un po’ di brodo."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--vellutata-di-zucca",
+      "sourceId": "famiglia-anelli",
+      "title": "Vellutata di zucca",
+      "category": "Primi",
+      "subcategory": "Minestre e zuppe",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 27 del PDF.",
+        "Per il brodo l’appunto cita cipolla, sedano e carota in 1,5 l d’acqua. Compare anche l’abbinamento con guanciale e caciocavallo."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "500 g zucca",
+            "300 patate",
+            "50 porro a rondelle",
+            "4 cucchiai olio",
+            "750 ml brodo vegetale",
+            "sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere zucca e porro in olio a fiamma bassa per 5 minuti. Unire brodo o acqua e cuocere per 45 minuti, aggiungendo le patate dopo 25 minuti, quando ne mancano 20. Salare e frullare."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
+    },
+    {
+      "id": "famiglia-anelli--crema-di-zucca-con-ceci",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema di zucca con ceci",
+      "category": "Primi",
+      "subcategory": "Minestre e zuppe",
+      "tags": [],
+      "notes": [
+        "Seconda parte del ricettario salato, pagina 28 del PDF."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 pizzico di sale",
+            "1 cipolla a pezzi",
+            "350 ml acqua",
+            "500 polpa di zucca",
+            "olio d’oliva",
+            "rosmarino",
+            "300 g ceci cotti",
+            "1 cucchiaino di dado vegetale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere zucca e cipolla a pezzi con acqua, sale, dado e olio per circa 30 minuti.",
+            "Frullare, aggiungere ceci e rosmarino e riscaldare. Servire con un filo d’olio e scaglie di parmigiano."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceClassification": {
+        "category": "Primi",
+        "subcategory": ""
+      }
     }
   ]
 }

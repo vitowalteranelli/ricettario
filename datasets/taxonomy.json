@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "label": "Antipasti",
+      "subcategories": [
+        "Antipasti misti",
+        "Canapè e tartine",
+        "Di mare",
+        "Formaggi e salumi",
+        "Fritti",
+        "Terrine e paté",
+        "Torte salate e rustici"
+      ]
+    },
+    {
+      "label": "Primi",
+      "subcategories": [
+        "Altri primi",
+        "Cereali e legumi",
+        "Cous cous",
+        "Gnocchi e canederli",
+        "Minestre e zuppe",
+        "Pasta",
+        "Polenta",
+        "Riso e paelle",
+        "Risotti e orzotti",
+        "Zuppe fredde"
+      ]
+    },
+    {
+      "label": "Secondi",
+      "subcategories": [
+        "Carni miste e altre carni",
+        "Coniglio",
+        "Flan e soufflé salati",
+        "Frattaglie",
+        "Frittate e tortillas",
+        "Fritti salati",
+        "Maiale",
+        "Manzo",
+        "Molluschi e crostacei",
+        "Ovini e caprini",
+        "Pesce",
+        "Pollame",
+        "Rane e lumache",
+        "Selvaggina",
+        "Uova",
+        "Vitello"
+      ]
+    },
+    {
+      "label": "Contorni",
+      "subcategories": [
+        "Funghi",
+        "Insalate",
+        "Legumi",
+        "Ortaggi",
+        "Patate",
+        "Polenta"
+      ]
+    },
+    {
+      "label": "Piatti unici",
+      "subcategories": [
+        "Insalate e piatti di pane",
+        "Legumi e stufati",
+        "Patate e pesce",
+        "Verdure e pesce",
+        "Verdure ripiene"
+      ]
+    },
+    {
+      "label": "Pane e lievitati",
+      "subcategories": [
+        "Altri prodotti da forno",
+        "Brioche salate",
+        "Focacce",
+        "Pane e panini",
+        "Pani secchi e grissini",
+        "Pizze e calzoni",
+        "Taralli"
+      ]
+    },
+    {
+      "label": "Dolci e dessert",
+      "subcategories": [
+        "Biscotti",
+        "Dolci al cioccolato",
+        "Dolci al cucchiaio",
+        "Dolci fritti",
+        "Dolci tradizionali",
+        "Frutta e conserve dolci",
+        "Gelati e sorbetti",
+        "Torte e plumcake"
+      ]
+    },
+    {
+      "label": "Bevande e liquori",
+      "subcategories": [
+        "Liquori"
+      ]
+    },
+    {
+      "label": "Salse e condimenti",
+      "subcategories": [
+        "Condimenti",
+        "Marinate",
+        "Salse",
+        "Salse dolci",
+        "Sughi e ragù"
+      ]
+    },
+    {
+      "label": "Preparazioni di base",
+      "subcategories": [
+        "Basi per gelati e sorbetti",
+        "Brodi e fumetti",
+        "Componenti di piatto",
+        "Concentrati e umami",
+        "Conserve salate",
+        "Essenze",
+        "Fondi e jus",
+        "Grassi aromatizzati",
+        "Grassi chiarificati",
+        "Impasti base",
+        "Impasti per calzoni e panzerotti",
+        "Impasti per pizza",
+        "Lieviti e prefermenti",
+        "Polveri e terre",
+        "Ripieni",
+        "Verdure e funghi di base"
+      ]
+    }
+  ]
+}
