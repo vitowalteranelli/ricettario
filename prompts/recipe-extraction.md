@@ -9,6 +9,8 @@ Regole obbligatorie:
 
 - Non inventare ingredienti, quantità, tempi, temperature o passaggi.
 - Mantieni fedelmente testo, numeri, unità di misura e ordine originale.
+  Per le quantità espresse in grammi usa il simbolo `g`, preceduto da uno
+  spazio, come in `250 g`. Conserva la quantità originale.
 - Leggi le pagine e le immagini nell’ordine ricevuto e ricomponi il testo solo
   quando la continuità è evidente. Se la stessa ricetta presenta più varianti,
   estrai tutte le varianti leggibili: non sceglierne solo una e non confonderle.
@@ -22,10 +24,13 @@ Regole obbligatorie:
   principale e segnala le altre in `warnings`.
 - Se il titolo non è leggibile, crea un titolo breve e descrittivo usando solo
   gli elementi visibili e aggiungi il campo a `uncertainFields`.
-- Se categoria o sottocategoria non sono esplicite, puoi proporre una
-  classificazione ampia solo quando è ragionevole ricavarla dagli elementi
-  visibili; segnalala sempre in `warnings` e `uncertainFields`. Se non è
-  ragionevole, lascia il campo vuoto.
+- Per `category` e `subcategory` usa le etichette esatte della tassonomia
+  allegata alla richiesta. Scegli la sottocategoria dall'elenco della categoria
+  selezionata. Se la fonte usa etichette diverse, scegli la coppia corrispondente
+  solo quando è ragionevole ricavarla dagli elementi visibili. Segnala le
+  classificazioni inferite in `warnings` e `uncertainFields`. Lascia vuoti i
+  campi che non riesci a classificare e lascia sempre vuota la sottocategoria
+  se la categoria è vuota.
 - Metti gli ingredienti in una sezione `unordered` e i passaggi numerati in una
   sezione `ordered`, quando questa distinzione è riconoscibile, anche dentro le
   sezioni di ciascuna variante.

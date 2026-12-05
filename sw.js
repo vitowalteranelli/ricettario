@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ricettario-shell-v12';
+const CACHE_NAME = 'ricettario-shell-v13';
 const OFFLINE_DATA_CACHE_NAME = 'ricettario-offline-data-v1';
 const ACTIVE_CACHE_NAMES = [CACHE_NAME, OFFLINE_DATA_CACHE_NAME];
 const SHELL_FILES = [
@@ -19,7 +19,9 @@ function isOfflineData(url) {
 }
 
 function isAlwaysNetworkData(url) {
-  return url.origin === self.location.origin && url.pathname.includes('/prompts/');
+  return url.origin === self.location.origin && (
+    url.pathname.includes('/prompts/') || url.pathname.endsWith('/datasets/taxonomy.json')
+  );
 }
 
 function stableRequestKey(url) {
@@ -64,12 +66,12 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
+  if (isAlwaysNetworkData(url)) return;
+
   if (isOfflineData(url)) {
     event.respondWith(networkFirstOfflineData(request, url));
     return;
   }
-
-  if (isAlwaysNetworkData(url)) return;
 
   if (request.mode === 'navigate') {
     event.respondWith(

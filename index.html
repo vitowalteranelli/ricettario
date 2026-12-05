@@ -1367,6 +1367,7 @@
     const RECIPE_MEDIA_PATH = 'datasets/recipe-media.json';
     const AI_PROMPT_PATH = 'prompts/recipe-extraction.md';
     const AI_SCHEMA_PATH = 'prompts/recipe-schema.json';
+    const RECIPE_TAXONOMY_PATH = 'datasets/taxonomy.json';
     const AI_INGREDIENT_PROMPT_PATH = 'prompts/ingredient-detection.md';
     const AI_INGREDIENT_SCHEMA_PATH = 'prompts/ingredient-detection-schema.json';
     const AI_MODELS_PATH = 'https://generativelanguage.googleapis.com/v1beta/models';
@@ -2049,6 +2050,10 @@
       return Array.isArray(value) ? value.map((item) => String(item || '').trim()).filter(Boolean) : [];
     }
 
+    function normalizeGramUnits(text) {
+      return text.replace(/([\d¼½¾⅐-⅞])[ \t\u00a0]*(?:gr\.?(?![\p{L}\p{N}_])|g(?![\p{L}\p{N}_]))/giu, '$1 g');
+    }
+
     function normalizeRecipeSection(section, path = 'sections') {
       if (!section || typeof section !== 'object') throw new Error(`${path}: sezione non valida.`);
       const title = String(section.title || '').trim();
@@ -2059,20 +2064,35 @@
       const children = Array.isArray(section.sections)
         ? section.sections.map((child, index) => normalizeRecipeSection(child, `${path}.${index}`))
         : [];
-      return { title, type, items: stringArray(section.items), sections: children };
+      return { title, type, items: stringArray(section.items).map(normalizeGramUnits), sections: children };
     }
 
-    function normalizeRecipeDraft(data) {
+    function normalizeRecipeDraft(data, taxonomy) {
       const source = data?.recipe && typeof data.recipe === 'object'
         ? { ...data.recipe, warnings: data.warnings ?? data.recipe.warnings, uncertainFields: data.uncertainFields ?? data.recipe.uncertainFields }
         : data;
       if (!source || typeof source !== 'object') throw new Error('La risposta AI non contiene un oggetto ricetta.');
       const title = String(source.title || '').trim();
-      const category = String(source.category || '').trim();
+      const suggestedCategory = String(source.category || '').trim();
+      const suggestedSubcategory = String(source.subcategory || '').trim();
+      const categoryEntry = taxonomy.categories.find(({ label }) => label === suggestedCategory);
+      const category = categoryEntry?.label || '';
+      const subcategory = categoryEntry?.subcategories.includes(suggestedSubcategory) ? suggestedSubcategory : '';
       const warnings = stringArray(source.warnings);
       const uncertainFields = stringArray(source.uncertainFields);
       if (!title) warnings.push('Titolo non riconosciuto: completalo manualmente.');
-      if (!category) warnings.push('Categoria non riconosciuta: completala manualmente.');
+      if (!category) {
+        warnings.push(suggestedCategory
+          ? `Categoria «${suggestedCategory}» fuori tassonomia: scegli una categoria valida.`
+          : 'Categoria non riconosciuta: completala manualmente.');
+        uncertainFields.push('category');
+      }
+      if (!subcategory && (category || suggestedSubcategory)) {
+        warnings.push(suggestedSubcategory
+          ? `Sottocategoria «${suggestedSubcategory}» non valida per la categoria: controllala manualmente.`
+          : 'Sottocategoria non riconosciuta: controllala manualmente.');
+        uncertainFields.push('subcategory');
+      }
       const sections = [];
       for (const [index, section] of (Array.isArray(source.sections) ? source.sections : []).entries()) {
         try {
@@ -2087,9 +2107,9 @@
           id: '',
           title,
           category,
-          subcategory: String(source.subcategory || '').trim(),
+          subcategory,
           tags: stringArray(source.tags),
-          notes: stringArray(source.notes),
+          notes: stringArray(source.notes).map(normalizeGramUnits),
           region: source.region === null ? null : (String(source.region || '').trim() || null),
           geographicReferences: stringArray(source.geographicReferences),
           sections
@@ -2167,12 +2187,26 @@
 
     async function loadAiExtractionAssets() {
       const version = encodeURIComponent(String(appConfig.version || Date.now()));
-      const [promptResponse, schemaResponse] = await Promise.all([
+      const [promptResponse, schemaResponse, taxonomyResponse] = await Promise.all([
         fetch(`${AI_PROMPT_PATH}?v=${version}`, { cache: 'no-store' }),
-        fetch(`${AI_SCHEMA_PATH}?v=${version}`, { cache: 'no-store' })
+        fetch(`${AI_SCHEMA_PATH}?v=${version}`, { cache: 'no-store' }),
+        fetch(`${RECIPE_TAXONOMY_PATH}?v=${Date.now()}`, { cache: 'no-store' })
       ]);
       if (!promptResponse.ok || !schemaResponse.ok) throw new Error('Prompt o schema AI non disponibili.');
-      return { prompt: await promptResponse.text(), schema: await schemaResponse.json() };
+      if (!taxonomyResponse.ok) throw new Error('Tassonomia delle ricette non disponibile.');
+      const [prompt, schema, taxonomy] = await Promise.all([
+        promptResponse.text(),
+        schemaResponse.json(),
+        taxonomyResponse.json()
+      ]);
+      if (!taxonomy || !Array.isArray(taxonomy.categories) || !taxonomy.categories.length
+          || taxonomy.categories.some((entry) => !entry || typeof entry.label !== 'string' || !entry.label.trim()
+            || !Array.isArray(entry.subcategories) || !entry.subcategories.length
+            || entry.subcategories.some((label) => typeof label !== 'string' || !label.trim()))
+          || new Set(taxonomy.categories.map(({ label }) => label)).size !== taxonomy.categories.length) {
+        throw new Error('Tassonomia delle ricette non valida.');
+      }
+      return { prompt, schema, taxonomy };
     }
 
     async function extractRecipeFromFiles(files) {
@@ -2186,14 +2220,14 @@
       const sourceId = $('#recipe-import-source').value;
       if (!sourceById(sourceId)) throw new Error('Seleziona una fonte di destinazione.');
 
-      const { prompt, schema } = await loadAiExtractionAssets();
+      const { prompt, schema, taxonomy } = await loadAiExtractionAssets();
       const fileParts = await Promise.all(files.map(async (file) => ({
         inlineData: { mimeType: fileMimeType(file), data: bytesToBase64(new Uint8Array(await file.arrayBuffer())) }
       })));
       const model = aiModel || AI_DEFAULT_MODEL;
       const request = {
         contents: [{ parts: [
-          { text: `${prompt}\n\nSchema JSON obbligatorio:\n${JSON.stringify(schema, null, 2)}\n\nRestituisci esclusivamente un oggetto JSON valido.` },
+          { text: `${prompt}\n\nTassonomia delle ricette:\n${JSON.stringify(taxonomy.categories)}\n\nSchema JSON obbligatorio:\n${JSON.stringify(schema, null, 2)}\n\nRestituisci esclusivamente un oggetto JSON valido.` },
           ...fileParts
         ] }],
         generationConfig: { responseMimeType: 'application/json', maxOutputTokens: 8192 }
@@ -2202,7 +2236,7 @@
       const modelText = (result.candidates?.[0]?.content?.parts || []).map((part) => part.text || '').join('');
       let draft;
       try {
-        draft = normalizeRecipeDraft(parseModelJson(modelText));
+        draft = normalizeRecipeDraft(parseModelJson(modelText), taxonomy);
       } catch (error) {
         error.modelRequest = true;
         throw error;
