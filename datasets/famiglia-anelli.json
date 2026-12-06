@@ -1086,7 +1086,7 @@
       ],
       "notes": [
         "dose per 3 grandi.",
-        "La prima versione di Barbara riunisce due appunti dello stesso impasto, inclusa la ricetta di pagina 5 della seconda parte del ricettario salato. Anche la seconda versione di Barbara proviene da quella pagina.",
+        "La prima versione di Barbara riunisce due appunti dello stesso impasto.",
         "Accanto alla lievitazione di 3 ore del secondo impasto il quaderno riporta un punto interrogativo. La formatura e la cottura sono state integrate in revisione prendendo come base il primo impasto."
       ],
       "region": null,
@@ -1236,7 +1236,23 @@
       "sourceClassification": {
         "category": "Lievitati",
         "subcategory": "Salati"
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Barbara"
+        },
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Barbara (seconda versione)"
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--panificati-pane-pane-altamura",
@@ -1588,7 +1604,6 @@
       "subcategory": "Taralli",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 1 del PDF.",
         "Nella seconda variante, la colonna a matita indica una dose più grande per lo stesso procedimento. Le unità sono sottintese nel quaderno: grammi per farina, semola e sale, millilitri per olio e vino."
       ],
       "region": null,
@@ -1672,7 +1687,15 @@
       "sourceClassification": {
         "category": "Panificati",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--focaccia-sami",
@@ -1681,9 +1704,7 @@
       "category": "Pane e lievitati",
       "subcategory": "Focacce",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 2 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -1723,7 +1744,15 @@
       "sourceClassification": {
         "category": "Focacce",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--panini-sami-tipo-sandwich",
@@ -1733,7 +1762,6 @@
       "subcategory": "Pane e panini",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 3 del PDF.",
         "Dosi di zucchero e seconda lievitazione verificate per confronto con ricette pubblicate."
       ],
       "region": null,
@@ -1774,7 +1802,15 @@
       "sourceClassification": {
         "category": "Panificati",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--focaccia-mimmo",
@@ -1783,9 +1819,7 @@
       "category": "Pane e lievitati",
       "subcategory": "Focacce",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 4 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -1859,7 +1893,15 @@
       "sourceClassification": {
         "category": "Focacce",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pan-brioche-farcito-bimby",
@@ -1868,9 +1910,7 @@
       "category": "Pane e lievitati",
       "subcategory": "Brioche salate",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 5 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -1908,7 +1948,15 @@
       "sourceClassification": {
         "category": "Lievitati",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--calamarata",
@@ -1918,7 +1966,6 @@
       "subcategory": "Pasta",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 6 del PDF.",
         "Il quaderno annota anche una versione alla siciliana con melanzane a dadini, olive nere e calamari o pesce spada."
       ],
       "region": null,
@@ -1955,7 +2002,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pasta-al-salmone-fresco",
@@ -1964,9 +2019,7 @@
       "category": "Primi",
       "subcategory": "Pasta",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 6 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2005,7 +2058,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pasta-asparagi-e-gamberetti",
@@ -2014,9 +2075,7 @@
       "category": "Primi",
       "subcategory": "Pasta",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 6 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2050,7 +2109,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            6
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--cous-cous-al-pollo-piccante",
@@ -2060,7 +2127,6 @@
       "subcategory": "Cous cous",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 7 del PDF.",
         "Nel procedimento manoscritto la parola «brodo» è di lettura probabile. Il brodo non compare nell’elenco originale degli ingredienti. Tipo e quantità sono da confermare."
       ],
       "region": null,
@@ -2105,7 +2171,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--cous-cous-estivo",
@@ -2115,7 +2189,6 @@
       "subcategory": "Cous cous",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 7 del PDF.",
         "Il quaderno propone anche pollo e verdure grigliati, con una salsa frullata di basilico, prezzemolo, aglio, olio, succo di limone, sale e peperoncino."
       ],
       "region": null,
@@ -2156,7 +2229,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--cous-cous-al-curry",
@@ -2165,9 +2246,7 @@
       "category": "Primi",
       "subcategory": "Cous cous",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 8 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2207,7 +2286,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--cous-cous-con-ratatouille-di-verdure",
@@ -2216,9 +2303,7 @@
       "category": "Primi",
       "subcategory": "Cous cous",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 8 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2254,7 +2339,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--linguine-ai-pomodori-secchi",
@@ -2263,9 +2356,7 @@
       "category": "Primi",
       "subcategory": "Pasta",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 9 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2300,7 +2391,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--orzotto-al-radicchio",
@@ -2309,9 +2408,7 @@
       "category": "Primi",
       "subcategory": "Risotti e orzotti",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 10 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2347,7 +2444,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--paella-valenciana",
@@ -2357,7 +2462,6 @@
       "subcategory": "Riso e paelle",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 11 del PDF.",
         "Per 6 persone. La varietà della seconda dose di fagioli è da confermare. Appunti generali: cuocere il riso in uno strato sottile e uniforme, senza lavarlo, con calore uniforme. Il quaderno indica 100 g di riso a persona, acqua circa tripla e aggiunta del riso al brodo bollente."
       ],
       "region": null,
@@ -2397,7 +2501,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--paella-mista",
@@ -2406,9 +2518,7 @@
       "category": "Primi",
       "subcategory": "Riso e paelle",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 12 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2445,7 +2555,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--paella-alle-verdure",
@@ -2454,9 +2572,7 @@
       "category": "Primi",
       "subcategory": "Riso e paelle",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 12 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2494,7 +2610,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--paella-di-mare",
@@ -2504,7 +2628,6 @@
       "subcategory": "Riso e paelle",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 13 del PDF.",
         "Lo zafferano si può aggiungere al brodo a fine cottura."
       ],
       "region": null,
@@ -2553,7 +2676,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--paella-perol-cordobes",
@@ -2563,7 +2694,6 @@
       "subcategory": "Riso e paelle",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 14 del PDF.",
         "Piselli e favette sono annotati accanto a un punto interrogativo nel quaderno e sono riportati come facoltativi."
       ],
       "region": null,
@@ -2608,7 +2738,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--salsa-verde",
@@ -2618,7 +2756,6 @@
       "subcategory": "Salse",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 14 del PDF.",
         "Il quaderno elenca gli ingredienti sotto gli appunti sul churrasco cordobés. Il procedimento è stato integrato in revisione."
       ],
       "region": null,
@@ -2648,7 +2785,15 @@
       "sourceClassification": {
         "category": "Salse",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--salsa-aioli",
@@ -2657,9 +2802,7 @@
       "category": "Salse e condimenti",
       "subcategory": "Salse",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 14 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2689,7 +2832,15 @@
       "sourceClassification": {
         "category": "Salse",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--carciofi-alla-montillana",
@@ -2699,7 +2850,6 @@
       "subcategory": "Ortaggi",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 14 del PDF.",
         "A margine è annotato che all’inizio si può usare dado di carne."
       ],
       "region": null,
@@ -2740,7 +2890,15 @@
       "sourceClassification": {
         "category": "Contorni",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--carrillada",
@@ -2749,9 +2907,7 @@
       "category": "Secondi",
       "subcategory": "Maiale",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 14 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2787,7 +2943,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pasta-lunga-con-asparagi-e-gamberetti",
@@ -2797,7 +2961,6 @@
       "subcategory": "Pasta",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 15 del PDF.",
         "A margine compare l’abbinamento salsiccia e asparagi."
       ],
       "region": null,
@@ -2835,7 +2998,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pasta-funghi-e-salsiccia",
@@ -2844,9 +3015,7 @@
       "category": "Primi",
       "subcategory": "Pasta",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 15 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2881,7 +3050,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--risotto-asparagi-e-fragole",
@@ -2890,9 +3067,7 @@
       "category": "Primi",
       "subcategory": "Risotti e orzotti",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 16 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -2926,7 +3101,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--risotto-al-nero-di-seppia",
@@ -2936,7 +3119,6 @@
       "subcategory": "Risotti e orzotti",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 16 del PDF.",
         "Per 4 persone. La dose di 2 bustine segue l’elenco degli ingredienti. Nel procedimento manoscritto compare anche l’indicazione di 1 bustina ogni 100 g di riso."
       ],
       "region": null,
@@ -2972,7 +3154,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--risotto-con-gamberi-e-seppie",
@@ -2982,7 +3172,6 @@
       "subcategory": "Risotti e orzotti",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 16 del PDF.",
         "Per 4 persone. Il quaderno riporta gli ingredienti. Il procedimento è stato integrato in revisione prendendo come base il risotto al nero di seppia della stessa pagina."
       ],
       "region": null,
@@ -3022,7 +3211,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--risotto-con-zucca-e-funghi",
@@ -3031,9 +3228,7 @@
       "category": "Primi",
       "subcategory": "Risotti e orzotti",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 16 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3071,7 +3266,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            16
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--riso-venere-con-gamberi-e-zucchine",
@@ -3080,9 +3283,7 @@
       "category": "Primi",
       "subcategory": "Riso e paelle",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 17 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3115,7 +3316,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--riso-venere-con-asparagi-e-fragole",
@@ -3124,9 +3333,7 @@
       "category": "Primi",
       "subcategory": "Riso e paelle",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 17 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3160,7 +3367,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--riso-venere-con-gamberi-in-salsa",
@@ -3170,7 +3385,6 @@
       "subcategory": "Riso e paelle",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 17 del PDF.",
         "Per 4 persone."
       ],
       "region": null,
@@ -3215,7 +3429,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--spaghetti-all-assassina",
@@ -3225,7 +3447,6 @@
       "subcategory": "Pasta",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 18 del PDF.",
         "L’appunto della prima versione si ferma all’aggiunta del vino rosso. La cottura degli spaghetti in padella è stata integrata in revisione prendendo come base la seconda versione della stessa pagina."
       ],
       "region": null,
@@ -3299,7 +3520,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            18
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--calamari-ripieni",
@@ -3308,9 +3537,7 @@
       "category": "Secondi",
       "subcategory": "Molluschi e crostacei",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 19 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3346,7 +3573,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            19
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--gamberoni-al-forno",
@@ -3355,9 +3590,7 @@
       "category": "Secondi",
       "subcategory": "Molluschi e crostacei",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 20 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3427,7 +3660,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--gulash",
@@ -3437,7 +3678,6 @@
       "subcategory": "Manzo",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 21 del PDF.",
         "La variante al cumino è annotata a margine con le dosi. Il procedimento è stato integrato in revisione prendendo come base la prima versione della stessa pagina. Nel quaderno si suggerisce di accompagnare il gulash con polenta o purè."
       ],
       "region": null,
@@ -3554,7 +3794,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            21
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--patate-a-sfincione",
@@ -3563,9 +3811,7 @@
       "category": "Contorni",
       "subcategory": "Patate",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 22 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3602,7 +3848,15 @@
       "sourceClassification": {
         "category": "Contorni",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            22
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pollo-coi-peperoni",
@@ -3612,7 +3866,6 @@
       "subcategory": "Pollame",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 23 del PDF.",
         "Nel quaderno l’indicazione di 1 ora di cottura è accompagnata da un punto interrogativo. L’aggiunta del brodo prima di coprire è ricostruita per confronto con ricette pubblicate."
       ],
       "region": null,
@@ -3652,7 +3905,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            23
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pollo-alla-birra",
@@ -3661,9 +3922,7 @@
       "category": "Secondi",
       "subcategory": "Pollame",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 23 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3699,7 +3958,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            23
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--pollo-al-curry-con-riso",
@@ -3709,7 +3976,6 @@
       "subcategory": "Pollame",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 23 del PDF.",
         "Il procedimento cita un cucchiaino di curry per il soffritto."
       ],
       "region": null,
@@ -3746,7 +4012,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            23
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--polpettone-di-tonno-e-patate",
@@ -3755,9 +4029,7 @@
       "category": "Secondi",
       "subcategory": "Pesce",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 24 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3792,7 +4064,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            24
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--polpo-alla-luciana",
@@ -3801,9 +4081,7 @@
       "category": "Secondi",
       "subcategory": "Molluschi e crostacei",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 24 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3840,7 +4118,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            24
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--salmone-al-forno",
@@ -3849,9 +4135,7 @@
       "category": "Secondi",
       "subcategory": "Pesce",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 25 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3883,7 +4167,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            25
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--sgombro-al-cartoccio",
@@ -3892,9 +4184,7 @@
       "category": "Secondi",
       "subcategory": "Pesce",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 26 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3930,7 +4220,15 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            26
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--risotto-zucca-e-speck",
@@ -3939,9 +4237,7 @@
       "category": "Primi",
       "subcategory": "Risotti e orzotti",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 27 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3977,7 +4273,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            27
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--crema-di-zucca",
@@ -3986,9 +4290,7 @@
       "category": "Primi",
       "subcategory": "Minestre e zuppe",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 27 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -4021,7 +4323,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            27
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--vellutata-di-zucca",
@@ -4031,7 +4341,6 @@
       "subcategory": "Minestre e zuppe",
       "tags": [],
       "notes": [
-        "Seconda parte del ricettario salato, pagina 27 del PDF.",
         "Per il brodo l’appunto cita cipolla, sedano e carota in 1,5 l d’acqua. Compare anche l’abbinamento con guanciale e caciocavallo."
       ],
       "region": null,
@@ -4064,7 +4373,15 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            27
+          ]
+        }
+      ]
     },
     {
       "id": "famiglia-anelli--crema-di-zucca-con-ceci",
@@ -4073,9 +4390,7 @@
       "category": "Primi",
       "subcategory": "Minestre e zuppe",
       "tags": [],
-      "notes": [
-        "Seconda parte del ricettario salato, pagina 28 del PDF."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -4109,7 +4424,5057 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      }
+      },
+      "sourceReferences": [
+        {
+          "document": "secondapartericettariosalato.pdf",
+          "pages": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--biscotti-albero-di-natale",
+      "sourceId": "famiglia-anelli",
+      "title": "Biscotti albero di Natale",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Le dosi di maizena e miele sono state riscontrate anche in ricette pubblicate."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 g farina",
+            "100 g zucchero",
+            "100 g burro",
+            "1 uovo",
+            "50 g maizena",
+            "50 g miele",
+            "1 cucchiaino lievito per dolci",
+            "1 cucchiaino cannella",
+            "1 albume",
+            "150 g zucchero a velo",
+            "½ cucchiaino succo di limone",
+            "colorante alimentare verde",
+            "palline argentate"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare burro, zucchero, miele e uovo. Unire farina, maizena, cannella e lievito. Formare un panetto, avvolgere e tenere in frigo 30 minuti.",
+            "Cuocere i biscotti a 180 °C per 10–12 minuti.",
+            "Per la ghiaccia montare l’albume a neve, aggiungere succo di limone, zucchero a velo e colorante verde. Decorare con le palline argentate."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--paste-di-mamma",
+      "sourceId": "famiglia-anelli",
+      "title": "Paste di mamma",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Con ammoniaca per dolci",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1.200 g farina",
+                "400 g zucchero",
+                "4 uova",
+                "400 ml latte",
+                "200 ml olio",
+                "1 bustina ammoniaca per dolci",
+                "1 bustina vanillina"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mescolare le uova con lo zucchero, l’olio e la vanillina. Sciogliere l’ammoniaca in parte del latte previsto, unirla al composto e incorporare gradualmente la farina e il resto del latte.",
+                "Formare dei bastoncini oppure stendere l’impasto a circa 1 cm e ritagliare i biscotti. Disporli distanziati su una teglia rivestita di carta forno e cuocere a 170 °C per circa 20 minuti, fino a leggera doratura."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Prima variante. Il procedimento e la cottura sono indicativi."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con lievito per dolci",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg farina",
+                "200 ml olio",
+                "4 uova",
+                "400 g zucchero",
+                "2 bustine lievito",
+                "1 bustina vanillina",
+                "latte per impastare"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mescolare le uova con lo zucchero, l’olio e la vanillina. Unire la farina mescolata con il lievito e aggiungere il latte poco per volta, fino a ottenere un impasto modellabile.",
+                "Formare dei bastoncini oppure stendere l’impasto a circa 1 cm e ritagliare i biscotti. Disporli distanziati su una teglia rivestita di carta forno e cuocere a 170 °C per circa 20 minuti, fino a leggera doratura."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Seconda variante. La dose dell’olio compare due volte e vale 200 ml totali. Il procedimento e la cottura sono indicativi."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            2
+          ],
+          "variant": "Con ammoniaca per dolci"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            2
+          ],
+          "variant": "Con lievito per dolci"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--paste-suocera",
+      "sourceId": "famiglia-anelli",
+      "title": "Paste suocera",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono indicativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 kg farina",
+            "400 g zucchero",
+            "4 uova",
+            "1 bustina lievito per dolci",
+            "1 bustina vanillina",
+            "150 ml olio",
+            "un po’ di latte tiepido"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare le uova con lo zucchero, l’olio e la vanillina. Unire la farina mescolata con il lievito e aggiungere poco latte tiepido alla volta, fino a ottenere un impasto modellabile.",
+            "Formare dei bastoncini oppure stendere l’impasto a circa 1 cm e ritagliare i biscotti. Disporli distanziati su una teglia rivestita di carta forno e cuocere a 170 °C per circa 20 minuti, fino a leggera doratura."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--pasta-frolla",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta frolla",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti base",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "300 g farina",
+                "150 g burro",
+                "150 g zucchero",
+                "1 uovo intero",
+                "1 tuorlo",
+                "1 pizzico sale",
+                "scorza di limone grattugiata",
+                "½ bustina vanillina"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Avvolgere in pellicola e tenere in frigo 30 minuti.",
+                "Cuocere a 180 °C per 20 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Classica."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "320 g farina",
+                "80 olio d’oliva o di semi di girasole",
+                "100 g zucchero",
+                "2 uova",
+                "scorza di limone grattugiata",
+                "½ bustina lievito"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lavorare fino a quando l’impasto non si attacca più alle dita. Non occorre il riposo in frigo."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Senza burro, nome tra parentesi da verificare. Unità dell’olio sottintesa."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            2
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            2
+          ],
+          "variant": "Variante 2"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--biscotti-con-gocce-di-cioccolato",
+      "sourceId": "famiglia-anelli",
+      "title": "Biscotti con gocce di cioccolato",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Mancano tempi e temperatura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "2 uova",
+            "120 g zucchero",
+            "100 ml olio di semi di girasole",
+            "½ bustina lievito",
+            "150 g fecola di patate",
+            "300 g farina 00",
+            "vaniglia",
+            "1 pizzico sale",
+            "gocce di cioccolato",
+            "nocciole"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Aggiungere alla fine le gocce di cioccolato e le nocciole."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--cookies-di-sami",
+      "sourceId": "famiglia-anelli",
+      "title": "Cookies di Sami",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Le dosi di burro e gocce sono proposte di lettura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 g farina",
+            "100 g burro morbido",
+            "230 g gocce di cioccolato",
+            "100 g zucchero di canna",
+            "100 g zucchero semolato",
+            "1 cucchiaino bicarbonato",
+            "1 uovo",
+            "1 pizzico sale",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 160 °C per 20 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--dolcetti-al-burro",
+      "sourceId": "famiglia-anelli",
+      "title": "Dolcetti al burro",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "200 g zucchero",
+                "100 g burro",
+                "2 uova",
+                "½ bustina lievito"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Usare formine varie e decorare."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Zia Grazia, lettura del nome da verificare."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "250 g burro",
+                "1 cucchiaio zucchero",
+                "500 g farina",
+                "succo di ½ limone",
+                "1 pizzico bicarbonato",
+                "1 bicchierino cognac",
+                "1 bustina vanillina",
+                "zucchero a velo vanigliato"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Cuocere a fuoco lento, solo fino a leggera doratura."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Ninetta. I due appunti indicano dosi diverse di zucchero: un cucchiaino oppure un cucchiaio. Cannella facoltativa."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 3",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "100 g zucchero",
+                "200 g burro a pezzi",
+                "370 g farina 00",
+                "1 uovo",
+                "1 pizzico sale",
+                "vanillina"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Nel Bimby polverizzare lo zucchero 15 secondi a velocità 10. Riunire sul fondo, aggiungere gli altri ingredienti e lavorare 30 secondi a velocità 5.",
+                "Fare un panetto, avvolgere e tenere in frigo. Cuocere a 180 °C per 10–12 minuti per biscotti o 15–20 per crostate."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante Bimby. Durata del riposo ripassata."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            4
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            4,
+            6
+          ],
+          "variant": "Variante 2"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            4
+          ],
+          "variant": "Variante 3"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ferri-di-cavallo",
+      "sourceId": "famiglia-anelli",
+      "title": "Ferri di cavallo",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "250 g margarina",
+                "150 g zucchero",
+                "1 uovo",
+                "1 bustina vanillina"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Riposo in frigo 20 minuti. Forno a 180 °C per 10 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Mauro, lettura da verificare."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 pizzico sale",
+                "1 bustina vanillina",
+                "200 g zucchero a velo",
+                "300 g farina",
+                "200 g fecola",
+                "250 g burro",
+                "1 uovo",
+                "1 tuorlo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lavorare farina, fecola, zucchero a velo, sale, vanillina e burro fino a ottenere un composto sabbioso. Incorporare l’uovo e il tuorlo e formare un panetto.",
+                "Lasciare riposare in frigorifero per 30 minuti, poi formare i ferri di cavallo. Cuocere a 180 °C per circa 12 minuti, fino a leggera doratura."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Colonna a destra. Formatura e cottura indicative, ricostruite per confronto con una ricetta dalle stesse proporzioni."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 3",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "240 g farina",
+                "80 g fecola",
+                "200 g burro",
+                "1 bustina vanillina",
+                "1 pizzico sale",
+                "25 g brandy",
+                "80 g zucchero a velo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Amalgamare farina, fecola, vanillina, sale, burro, zucchero e brandy. Se non lega, il quaderno suggerisce acqua o albume. Avvolgere e tenere in frigo 30 minuti. Cuocere a 160 °C per 10 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Antonella, senza uova."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 4",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "300 g burro",
+                "1 uovo",
+                "1 bustina vanillina",
+                "150 g zucchero"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Frullare nel mixer gli ingredienti tranne l’uovo. Trasferire in una ciotola",
+                "il quaderno indica 2 minuti al microonde. Unire l’uovo, impastare e far riposare almeno 2 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Maria Teresa, nome da verificare. Accanto sono annotati anche 20 minuti in frigo e forno a 180 °C per 10 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 5",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "250 g burro",
+                "140 g zucchero",
+                "1 bustina vanillina",
+                "1 uovo",
+                "1 pizzico sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lavorare il burro morbido con lo zucchero. Unire l’uovo, il sale e la vanillina, poi incorporare la farina. Far rassodare in frigorifero.",
+                "Formare piccoli cordoncini, piegarli a ferro di cavallo e disporli distanziati sulla teglia. Cuocere a 180 °C per circa 10 minuti, fino a leggera doratura."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Suor Angelina, nome da verificare. Procedimento e cottura indicativi."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 6",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg farina",
+                "400 g burro",
+                "400 g zucchero",
+                "4 uova",
+                "scorza di limone grattugiata",
+                "½ bustina lievito per dolci"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Battere uova e zucchero, unire il burro ammorbidito, poi lievito e limone. Lavorare fino a quando l’impasto si stacca dalle pareti.",
+                "Stendere a circa 1 cm, formare e cuocere a 180 °C per circa 10 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Barbara. Annotata anche una mezza dose per farina, burro, zucchero e uova."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 7",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "250 g burro",
+                "175 g zucchero a velo",
+                "125 g fecola",
+                "2 uova intere",
+                "1 bustina lievito",
+                "2 bustine vanillina"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lavorare il burro morbido con lo zucchero. Unire le uova e la vanillina, poi incorporare la farina, la fecola e il lievito. Far rassodare in frigorifero.",
+                "Formare piccoli cordoncini, piegarli a ferro di cavallo e disporli distanziati sulla teglia. Cuocere a 170 °C, fino a leggera doratura."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Ezio. A lato possibile altra dose: 250 g farina, 125 g burro, 130 g zucchero, 6 g lievito, scorza di limone, 1 uovo e forno statico a 170 °C per 18 minuti. Procedimento e cottura indicativi."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Variante 2"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Variante 3"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Variante 4"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            5
+          ],
+          "variant": "Variante 5"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            6
+          ],
+          "variant": "Variante 6"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            6
+          ],
+          "variant": "Variante 7"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--biscotti-ai-fiocchi-davena",
+      "sourceId": "famiglia-anelli",
+      "title": "Biscotti ai fiocchi d’avena",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Con margarina e zucchero vanigliato",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "200 g zucchero",
+                "30 g margarina sciolta",
+                "2 uova",
+                "1 pizzico sale",
+                "250 g fiocchi d’avena",
+                "2 cucchiaini lievito",
+                "1 bustina zucchero vanigliato (facoltativa)"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lavorare i tuorli con lo zucchero, la margarina sciolta e il sale. Unire i fiocchi d’avena, il lievito e, se si desidera, lo zucchero vanigliato. Incorporare delicatamente gli albumi montati a neve.",
+                "Distribuire l’impasto a cucchiaiate distanziate su una teglia foderata con carta forno e cuocere a 180 °C per 10 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Prima variante. Indicazione sulla bustina con punto interrogativo."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con nocciole",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "50 g nocciole",
+                "300 g fiocchi d’avena",
+                "125 g zucchero",
+                "125 g burro",
+                "1 uovo",
+                "1 tuorlo",
+                "1 cucchiaino cannella",
+                "scorza di limone",
+                "8 g lievito"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Tritare metà dei fiocchi con le nocciole, unire il burro morbido, poi zucchero, lievito, uovo, tuorlo, scorza e cannella. Incorporare i fiocchi rimasti.",
+                "Formare un panetto, avvolgere e tenere in frigo 30 minuti. Formare palline e schiacciarle. Cuocere a 170 °C ventilato per 20 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Nel quaderno si legge «5 g». La dose di 50 g è stata concordata in revisione per confronto con una ricetta dalle stesse proporzioni. L’impasto si può congelare prima della cottura."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            6
+          ],
+          "variant": "Con margarina e zucchero vanigliato"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            39
+          ],
+          "variant": "Con nocciole"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--cartellate",
+      "sourceId": "famiglia-anelli",
+      "title": "Cartellate",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci fritti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Di mamma",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1.100 g farina",
+                "100 olio d’oliva",
+                "100 vino bianco",
+                "scorza di limone",
+                "acqua calda q.b.",
+                "olio d’oliva per friggere",
+                "miele o vin cotto"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Scaldare l’olio con la scorza di limone e poi il vino con la stessa scorza. Versare i liquidi a poco a poco sulla farina, lavorare con le mani e aggiungere acqua calda al bisogno.",
+                "Formare le cartellate, farle asciugare, friggerle e passare in miele o vin cotto."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Mamma. Unità di olio e vino sottintese."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Di Suor Angelica",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg semola",
+                "375 ml vino bianco",
+                "100 ml olio",
+                "1 cucchiaino zucchero",
+                "1 pizzico sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Impastare la semola con l’olio, il vino bianco tiepido, lo zucchero e il sale. Tirare una sfoglia sottile e tagliarla a strisce. Pizzicare i lembi a intervalli e arrotolare ogni striscia a rosa.",
+                "Lasciare asciugare le cartellate, friggerle fino a doratura e passarle nel miele o nel vincotto."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Suor Angelica. La finitura segue il procedimento della variante di mamma."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            7
+          ],
+          "variant": "Di mamma"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            7
+          ],
+          "variant": "Di Suor Angelica"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ripieno-per-cannoli-siciliani",
+      "sourceId": "famiglia-anelli",
+      "title": "Ripieno per cannoli siciliani",
+      "category": "Preparazioni di base",
+      "subcategory": "Ripieni",
+      "tags": [],
+      "notes": [
+        "L’appunto riporta le dosi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "750 g ricotta",
+            "200 g zucchero a velo",
+            "150 g gocce di cioccolato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Far scolare la ricotta in frigorifero, quindi passarla al setaccio e mescolarla con lo zucchero a velo.",
+            "Incorporare le gocce di cioccolato. Riempire le cialde poco prima di servire."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--cheesecake",
+      "sourceId": "famiglia-anelli",
+      "title": "Cheesecake",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Base di biscotti e burro. Finiture annotate: pesche sciroppate frullate (panna acida con dubbio), frutti di bosco, cioccolato liquido, crème caramel o marmellata al limone."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g biscotti secchi",
+            "200 g burro",
+            "100 g zucchero",
+            "2 uova",
+            "250 g ricotta",
+            "250 g mascarpone",
+            "2 cucchiai farina",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 180 °C per 25 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-alle-pere-di-maria-teresa",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta alle pere di Maria Teresa",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Con gocce di cioccolato",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "3 pere",
+                "3 uova",
+                "120 g zucchero",
+                "120 g farina",
+                "1 bustina vanillina",
+                "½ bustina lievito",
+                "50 g gocce di cioccolato",
+                "40 g cacao amaro per la variante al cacao"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Tagliare due pere a dadini e una a fettine da mettere sopra. Per la versione scura, sostituire parte della farina con il cacao. Cuocere a 180 °C per 35 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con mascarpone e cacao",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "3 pere",
+                "50 g gocce di cioccolato",
+                "3 uova",
+                "120 g zucchero",
+                "40 g cacao amaro",
+                "120 g farina",
+                "250 g mascarpone",
+                "1 bustina vanillina",
+                "½ bustina lievito"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Tagliare due pere a cubetti e una a fettine da mettere sopra."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Il quaderno indica come tagliare le pere. La cottura di questa variante non è indicata."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            8
+          ],
+          "variant": "Con gocce di cioccolato"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            38
+          ],
+          "variant": "Con mascarpone e cacao"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--chiacchiere",
+      "sourceId": "famiglia-anelli",
+      "title": "Chiacchiere",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci fritti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "200 g farina",
+                "2 uova",
+                "3 cucchiaini zucchero",
+                "3 cucchiaini burro",
+                "1 bicchierino cognac",
+                "olio di semi per friggere",
+                "zucchero a velo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lavorare zucchero e burro. Aggiungere uova, cognac e farina. Stendere sottile con la macchina per la pasta e tagliare a strisce con la rotella dentellata.",
+                "Friggere in olio di semi e spolverare di zucchero a velo."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Versione stampata. La pagina contiene anche appunti separati attribuiti a Barbara, Lisa e altri, da distinguere."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "3 uova",
+                "70 g zucchero",
+                "50 g burro",
+                "30 g grappa o cognac",
+                "cannella",
+                "zucchero a velo",
+                "olio di semi per friggere",
+                "6 g lievito per dolci (facoltativo)",
+                "1 baccello di vaniglia o 1 bustina di vanillina (facoltativo)",
+                "scorza di limone grattugiata (facoltativa)",
+                "1 pizzico di sale (facoltativo)"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Impastare la farina con le uova, lo zucchero, il burro morbido e il liquore, aggiungendo a piacere gli ingredienti facoltativi. Lasciare riposare l’impasto coperto, poi tirarlo in sfoglia sottile e tagliarlo a strisce.",
+                "Friggere poche strisce alla volta fino a leggera doratura e scolarle su carta assorbente. Spolverare con zucchero a velo e cannella."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Versione manoscritta in alto a sinistra. Le aggiunte facoltative sono annotate a lato con un punto interrogativo."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 3",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "250 g farina",
+                "2 uova",
+                "25 g zucchero",
+                "25 g burro morbido",
+                "25 brandy"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Avvolgere in pellicola e far riposare in frigo 1 ora."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Barbara. Unità del brandy omessa."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 4",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "300 g farina",
+                "40 g zucchero",
+                "2 uova",
+                "60 latte",
+                "30 g burro fuso",
+                "2 cucchiai rum",
+                "scorza grattugiata di 1 limone",
+                "1 pizzico sale",
+                "1 l olio di semi di girasole",
+                "zucchero a velo vanigliato"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Far riposare l’impasto 20 minuti a temperatura ambiente."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Terzo appunto a destra, attribuzione da verificare."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 5",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "70 olio o margarina sciolta",
+                "1 bicchiere vino bianco caldo",
+                "1 pizzico sale",
+                "zucchero a velo",
+                "cannella"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Spolverare con zucchero a velo e cannella."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Lisa, cognome da verificare."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 6",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina",
+                "3 uova",
+                "2 cucchiai zucchero",
+                "100 g burro morbido",
+                "1 bicchiere brandy",
+                "1 presa sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Impastare gli ingredienti fino a ottenere un composto liscio e lasciare riposare coperto. Tirare una sfoglia sottile e tagliarla a strisce.",
+                "Friggere poche strisce alla volta fino a leggera doratura e scolarle su carta assorbente."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Lia, lettura del nome da verificare."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            9
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            9
+          ],
+          "variant": "Variante 2"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            9
+          ],
+          "variant": "Variante 3"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            9
+          ],
+          "variant": "Variante 4"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            9
+          ],
+          "variant": "Variante 5"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            9
+          ],
+          "variant": "Variante 6"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-al-cognac",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella al cognac",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Temperatura e durata della cottura assenti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "180 g farina",
+            "3 uova",
+            "150 g burro",
+            "1 cucchiaino zucchero",
+            "¼ cubetto lievito di birra fresco (6,25 g)",
+            "100 g uvetta",
+            "1 bicchiere cognac",
+            "½ bicchiere acqua",
+            "6 cucchiaini zucchero"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Far riposare l’impasto 30 minuti. Unire l’uvetta bagnata e infarinata, riposare altri 20 minuti e infornare a calore moderato.",
+            "Far bollire cognac, acqua e 6 cucchiaini di zucchero per 5 minuti. Spruzzare sulla ciambella dopo la cottura."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-marmorizzata-senza-latte",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella marmorizzata senza latte",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono ricostruiti per confronto con ricette di ciambellone marmorizzato all’acqua."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "250 g farina",
+            "200 g zucchero",
+            "3 uova",
+            "1 bustina vanillina",
+            "1 bustina lievito per dolci",
+            "1 pizzico sale",
+            "100 ml olio di semi",
+            "130 ml acqua",
+            "30 g cacao"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare le uova con lo zucchero. Unire l’olio a filo e l’acqua, poi incorporare la farina setacciata con il lievito, la vanillina e il sale.",
+            "Dividere il composto a metà e incorporare il cacao setacciato a una delle due parti. Versare i due impasti in uno stampo da ciambella unto e infarinato e passare una forchetta tra i due colori per creare la marmorizzatura.",
+            "Cuocere in forno statico preriscaldato a 180 °C e controllare con uno stecchino dopo circa 35 minuti. Se serve, proseguire la cottura per qualche minuto."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-casalinga",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella casalinga",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono indicativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "250 g farina",
+            "50 g fecola",
+            "3 uova",
+            "100 ml latte",
+            "200 g zucchero",
+            "70 ml olio di semi o di oliva",
+            "vanillina",
+            "1 bustina lievito",
+            "cioccolato a pezzi"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare le uova con lo zucchero. Unire il latte e l’olio, poi incorporare la farina, la fecola, il lievito e la vanillina.",
+            "Unire il cioccolato a pezzi e versare in uno stampo da ciambella unto e infarinato. Cuocere in forno statico preriscaldato a 180 °C e controllare la cottura con uno stecchino dopo circa 35 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-ricotta-e-cioccolato",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella ricotta e cioccolato",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono indicativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "2 uova",
+            "200 g zucchero",
+            "200 g ricotta",
+            "200 g farina",
+            "50 g burro",
+            "100 g cioccolato",
+            "1 bustina lievito",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare le uova con lo zucchero, quindi incorporare il burro fuso tiepido e la ricotta. Unire la farina setacciata con il lievito e la vanillina.",
+            "Incorporare il cioccolato tritato e versare in uno stampo da ciambella imburrato e infarinato. Cuocere in forno preriscaldato a 180 °C per circa 45 minuti, verificando la cottura con uno stecchino."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-alle-carote",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella alle carote",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "La somma della variante con fecola è 190 g: conservata come scritta."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "375 g carote",
+            "195 g farina (oppure 145 g farina e 45 g fecola)",
+            "195 g zucchero",
+            "120 olio di semi di girasole",
+            "3 uova",
+            "scorza d’arancia grattugiata",
+            "1 bustina lievito",
+            "1 pizzico sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Frullare le carote con la scorza d’arancia per 5 minuti, poi unire le uova e frullare.",
+            "Mescolare a parte le polveri e unirle al frullato. Cuocere a 175 °C per 35 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-zucca-e-noci",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella zucca e noci",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g polpa di zucca",
+            "300 g farina",
+            "200 g zucchero",
+            "2 uova",
+            "100 latte o 1 vasetto di yogurt",
+            "100 olio di semi",
+            "1 pizzico sale",
+            "1 bustina vanillina",
+            "1 bustina lievito",
+            "1 cucchiaino cannella",
+            "50 g gocce di cioccolato",
+            "100 g noci macinate",
+            "zucchero a velo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Frullare latte, zucchero, uova, olio, vanillina, cannella e zucca. A parte unire farina, lievito, gocce e noci, poi aggiungere il frullato.",
+            "Cuocere a 180 °C per 40 minuti e spolverare di zucchero a velo."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crema-al-cioccolato",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema al cioccolato",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cucchiaio",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "3 tuorli",
+            "90 g zucchero",
+            "3 cucchiai farina",
+            "½ l latte",
+            "100 g cioccolato fondente",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Unire tuorli e zucchero, poi farina, vanillina e latte bollente. Far bollire 3–4 minuti e aggiungere il cioccolato fuso a bagnomaria."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crema-al-cacao",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema al cacao",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cucchiaio",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "3 tuorli",
+            "100 g zucchero",
+            "50 g farina",
+            "½ l latte",
+            "40 g cacao amaro",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare zucchero e tuorli, aggiungere farina, cacao e vanillina setacciati, poi latte freddo a filo.",
+            "Portare a bollore a fuoco basso, mescolando, e bollire 3–4 minuti. Raffreddare con pellicola a contatto."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crema-senza-uova",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema senza uova",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cucchiaio",
+      "tags": [],
+      "notes": [
+        "Il procedimento è stato ricostruito per confronto con una ricetta dalle stesse dosi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "500 ml latte",
+            "scorza di limone",
+            "150 g zucchero",
+            "60 g fecola di patate",
+            "colorante o curcuma",
+            "vaniglia facoltativa"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare zucchero e fecola in un pentolino. Versare il latte a filo mescolando con una frusta, quindi aggiungere la scorza di limone e, se si desidera, la vaniglia.",
+            "Cuocere a fuoco dolce, mescolando fino a quando la crema si addensa. Togliere dal fuoco, eliminare la scorza e aggiungere un po’ di curcuma o di colorante. Lasciare raffreddare."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crostata-di-mele-di-maria-callotte",
+      "sourceId": "famiglia-anelli",
+      "title": "Crostata di mele di Maria Callotte",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Cognome da verificare. Mancano montaggio e cottura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "500 g farina",
+            "4 tuorli",
+            "250 g burro",
+            "100 g zucchero a velo",
+            "mele",
+            "succo di limone",
+            "pangrattato saltato nel burro",
+            "pinoli",
+            "uvetta",
+            "cannella",
+            "zucchero di canna",
+            "panna montata senza zucchero"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Ripieno di mele a pezzetti con gli altri ingredienti. Servire con panna montata senza zucchero."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crostata-di-marmellata",
+      "sourceId": "famiglia-anelli",
+      "title": "Crostata di marmellata",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "330 g farina",
+            "165 g burro o 100 olio di semi",
+            "2 tuorli",
+            "1 uovo intero",
+            "1 bustina vanillina",
+            "1 pizzico sale",
+            "scorza di limone",
+            "½ cucchiaino lievito o bicarbonato",
+            "130 g zucchero",
+            "500 g marmellata"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare burro, zucchero e uova, poi aggiungere farina. Farcire con la marmellata."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crostata-di-ricotta",
+      "sourceId": "famiglia-anelli",
+      "title": "Crostata di ricotta",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "La frolla rimanda alla ricetta precedente."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "frolla della crostata di marmellata",
+            "600 g ricotta",
+            "80 g zucchero a velo",
+            "1 bustina vanillina",
+            "1 pizzico cannella",
+            "scorza d’arancia",
+            "80 g gocce di cioccolato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Far scolare la ricotta in frigorifero. Lavorarla con lo zucchero a velo, la vanillina, la cannella e la scorza d’arancia, quindi incorporare le gocce di cioccolato.",
+            "Stendere la frolla della crostata di marmellata nello stampo e tenere da parte un po’ di impasto per le strisce. Distribuire il ripieno e completare con le strisce di frolla.",
+            "Cuocere in forno statico preriscaldato a 180 °C, controllando la doratura dopo circa 35 minuti. Lasciare raffreddare prima di sformare."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--panettone-economico-di-mamma",
+      "sourceId": "famiglia-anelli",
+      "title": "Panettone economico di mamma",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il quaderno annota solo questo passaggio."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 g farina",
+            "100 olio",
+            "200 g zucchero",
+            "3 uova",
+            "1 bustina lievito",
+            "latte tiepido"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Sciogliere il lievito in latte tiepido."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--pizza-di-ricotta-di-mamma",
+      "sourceId": "famiglia-anelli",
+      "title": "Pizza di ricotta di mamma",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono indicativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "frolla: 400 g farina, 150 g zucchero, 150 g burro, 4 tuorli, sale e scorza di limone",
+            "ripieno: 1 kg ricotta, 4 uova, 300 g zucchero, liquore al limone, canditi e cioccolato a pezzi"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare brevemente gli ingredienti della frolla, formare un panetto e lasciarlo riposare in frigorifero.",
+            "Far scolare la ricotta e lavorarla con lo zucchero. Incorporare le uova, il liquore al limone, i canditi e il cioccolato a pezzi.",
+            "Stendere la frolla nello stampo, tenendone da parte un po’ per le strisce. Versare il ripieno e completare con le strisce di frolla.",
+            "Cuocere in forno statico preriscaldato a 170 °C. Controllare dopo circa 45 minuti che la frolla sia dorata e il ripieno rassodato. Lasciare raffreddare prima di sformare."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crostata-di-ricotta-con-frolla-allolio",
+      "sourceId": "famiglia-anelli",
+      "title": "Crostata di ricotta con frolla all’olio",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "frolla: 300 g farina, 90 g zucchero, 1 tuorlo, 1 uovo intero, 100 olio di semi di girasole, scorza di limone, 1 cucchiaino di lievito per dolci",
+            "ripieno: 300 g ricotta, 60 g zucchero a velo, 2 tuorli e scorza di limone"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Se la frolla non è compatta, aggiungere albume. Avvolgere il panetto e riposare 30 minuti in frigo. Cuocere a 180 °C per 30 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--pie-americana-di-flora",
+      "sourceId": "famiglia-anelli",
+      "title": "Pie americana di Flora",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "270 g farina (2¼ tazze)",
+                "180 g strutto o margarina (¾ tazza)",
+                "2 cucchiaini zucchero",
+                "1 cucchiaino sale",
+                "1 uovo",
+                "2 cucchiaini aceto",
+                "40 ml acqua fredda",
+                "fragole",
+                "400 g zucchero (2 tazze)",
+                "6 cucchiai amido di mais",
+                "panna montata"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Far riposare la pasta 15 minuti in frigo, dividere in due teglie e cuocere a 180 °C per 15–20 minuti.",
+                "Mettere metà delle fragole a pezzi sulle basi. Portare a bollore le altre, unire zucchero e amido e spegnere appena bolle. Raffreddare, versare sulle crostate e finire con panna montata."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "In testa sono citati anche mirtilli, more e lamponi."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "800 g fragole (300 g per la base, 300 g per la salsa e 200 g per la panna)",
+                "1 cucchiaio fecola",
+                "30 g zucchero a velo",
+                "130 g zucchero semolato",
+                "4 cucchiaini zucchero per l’impasto",
+                "100 g burro",
+                "200 g farina",
+                "1 limone",
+                "200 ml panna fresca",
+                "1 cucchiaino sale",
+                "acqua fredda"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Nel mixer lavorare farina, burro a dadini, sale e 4 cucchiaini di zucchero, poi aggiungere acqua fredda. Avvolgere e tenere in frigo 30 minuti.",
+                "Cuocere la base con 300 g di fragole a pezzi a 180 °C per 25 minuti. Far raffreddare. Cuocere altri 300 g di fragole con 130 g di zucchero semolato e succo di limone per 10 minuti.",
+                "unire la fecola sciolta in acqua fredda e cuocere 3–4 minuti.",
+                "Montare la panna con lo zucchero a velo e incorporare 200 g di fragole frullate."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Appunto contrassegnato da asterisco."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            15
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            15
+          ],
+          "variant": "Variante 2"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--rose-del-deserto",
+      "sourceId": "famiglia-anelli",
+      "title": "Rose del deserto",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Mancano formatura e impasto."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g farina",
+            "200 g zucchero",
+            "150 g burro o margarina",
+            "2 uova",
+            "1 bustina lievito",
+            "200 g gocce di cioccolato",
+            "1 confezione corn flakes",
+            "zucchero a velo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 200 °C per 15 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--sporcamuss",
+      "sourceId": "famiglia-anelli",
+      "title": "Sporcamuss",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci tradizionali",
+      "tags": [],
+      "notes": [
+        "Mancano formatura e cottura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 rotolo pasta sfoglia",
+            "zucchero a velo",
+            "6 tuorli",
+            "150 g zucchero",
+            "50 g farina o maizena",
+            "500 ml latte",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Per la crema, lavorare i tuorli con lo zucchero, poi unire farina o maizena, latte e vanillina."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--rotolo-cioccolato-nutella-e-panna",
+      "sourceId": "famiglia-anelli",
+      "title": "Rotolo cioccolato, Nutella e panna",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "5 uova",
+                "90 g zucchero",
+                "70 g farina",
+                "45 g fecola di patate o maizena",
+                "20 g cacao amaro",
+                "15 g miele",
+                "1 bustina vanillina",
+                "Nutella",
+                "panna",
+                "zucchero semolato per la superficie"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Montare le uova con zucchero, vanillina e miele per 10 minuti. Incorporare dal basso verso l’alto farina, cacao e fecola setacciati.",
+                "Stendere su carta da forno in teglia da 30 × 40 cm. Cuocere a metà forno statico a 200 °C per 8 minuti. Se l’impasto non torna su quando si preme, cuocere 1 minuto in più.",
+                "Spolverare di zucchero, coprire con altra carta da forno, capovolgere e togliere la carta di cottura. Arrotolare dal lato corto e far raffreddare coperto per 15 minuti.",
+                "Srotolare, farcire con Nutella e panna, arrotolare di nuovo e tenere in frigo avvolto in carta da forno e pellicola."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "4 uova",
+                "150 g zucchero",
+                "1 cucchiaio acqua",
+                "1 cucchiaio colmo farina",
+                "1 cucchiaio colmo cacao amaro",
+                "½ cucchiaino lievito",
+                "1 pizzico sale",
+                "margarina",
+                "200 panna liquida",
+                "1 bustina zucchero vanigliato",
+                "Nutella"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mescolare tuorli, zucchero e acqua. Unire farina, lievito, cacao e vanillina setacciati, poi gli albumi montati a neve.",
+                "Disporre su carta da forno unta e cuocere a 180 °C per 15–18 minuti. Farcire con Nutella e panna e arrotolare. Coprire con panna montata dolcificata con zucchero a velo e mettere in frigo."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "La pagina contiene altri due appunti con dosi diverse e un dubbio su zucchero e pellicola all’uscita dal forno."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 3",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "200 g zucchero (10 cucchiai)",
+                "6 tuorli",
+                "6 albumi a neve",
+                "vanillina",
+                "30 g cacao (6 cucchiai)"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Montare gli albumi con lo zucchero, incorporare delicatamente i tuorli e la vanillina, poi il cacao setacciato.",
+                "Stendere in uno strato sottile e uniforme su una teglia foderata di carta forno. Cuocere a 190 °C e controllare da 10 minuti che la superficie sia elastica al tatto.",
+                "Arrotolare la base ancora tiepida con la carta forno. Lasciarla raffreddare, poi srotolarla, farcire con Nutella e panna come nella variante principale e arrotolare di nuovo."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Appunto centrale. Il procedimento e la cottura sono indicativi, ricostruiti per confronto con un biscuit al cacao senza farina."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 4",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "100 g zucchero",
+                "3 uova",
+                "30 g cacao",
+                "70 g farina",
+                "1 bustina vanillina",
+                "panna (200 g + 200)",
+                "200 g Nutella",
+                "zucchero a velo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Forno statico preriscaldato a 180 °C. Cuocere 7 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Colonna di destra. Ripartizione della panna tra ripieno e copertura da confermare."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            18
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            19
+          ],
+          "variant": "Variante 2"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            19
+          ],
+          "variant": "Variante 3"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            19
+          ],
+          "variant": "Variante 4"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--scarcella",
+      "sourceId": "famiglia-anelli",
+      "title": "Scarcella",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci tradizionali",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima versione",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "500 g farina 00",
+                "200 g zucchero",
+                "2 uova",
+                "100 ml olio",
+                "20 ml latte",
+                "1 pizzico sale",
+                "uova sode",
+                "1 tuorlo per spennellare",
+                "codette colorate",
+                "scorza di limone"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Lessare le uova da decorazione per 7–10 minuti dal bollore. Spennellare col tuorlo, decorare e cuocere in forno preriscaldato a 180 °C per 20 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Prima variante."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Della nonna (Ezio)",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg farina",
+                "300 g zucchero",
+                "4 uova",
+                "1 bustina lievito",
+                "10 g ammoniaca",
+                "200 ml olio",
+                "1 pizzico sale",
+                "latte q.b.",
+                "scorza di limone"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mescolare la farina con il lievito. Unire zucchero, uova, olio, sale e scorza di limone. Sciogliere l’ammoniaca in poco latte tiepido, incorporarla e aggiungere latte poco alla volta fino a ottenere un impasto modellabile.",
+                "Dare forma alle scarcelle, adagiare su ognuna un uovo sodo con il guscio e fissarlo incrociando sopra due strisce di pasta.",
+                "Cuocere in forno preriscaldato a 180 °C e controllare la doratura a partire da 20 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante della nonna (Ezio). La riga isolata «200 g» è interpretata come un appunto ripetuto relativo all’olio. Per l’impasto si usa la dose esplicita di 200 ml di olio e latte quanto basta."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            20
+          ],
+          "variant": "Prima versione"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            20
+          ],
+          "variant": "Della nonna (Ezio)"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--sbriciolata-arancia-e-mascarpone",
+      "sourceId": "famiglia-anelli",
+      "title": "Sbriciolata arancia e mascarpone",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il mascarpone si può sostituire con ricotta o usare metà panna montata."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 g biscotti",
+            "100 g burro",
+            "320 g mascarpone",
+            "100 g marmellata d’arance",
+            "100 g zucchero",
+            "50 ml succo d’arancia"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "L’appunto distingue la base di biscotti e burro dalla crema. Lasciare in frigo 4 ore."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--scorzette-darancia-candite-al-cioccolato",
+      "sourceId": "famiglia-anelli",
+      "title": "Scorzette d’arancia candite al cioccolato",
+      "category": "Dolci e dessert",
+      "subcategory": "Frutta e conserve dolci",
+      "tags": [],
+      "notes": [
+        "Il quaderno annota «20′??» per la prima asciugatura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "150 g scorze di arance non trattate",
+            "150 g zucchero",
+            "150 acqua",
+            "200 g cioccolato fondente"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Togliere la buccia con la parte bianca, tagliarla a listarelle e tenerla in acqua per 3 giorni.",
+            "Scolare e bollire con acqua e zucchero fino a caramellare. Stendere separate su carta da forno e far asciugare.",
+            "Passare nel cioccolato fondente sciolto a bagnomaria e far asciugare."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--tiramisu",
+      "sourceId": "famiglia-anelli",
+      "title": "Tiramisù",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cucchiaio",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Di Barbara",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "4 uova",
+                "100 g zucchero",
+                "500 g mascarpone",
+                "300 g savoiardi",
+                "8 tazzine di caffè",
+                "cacao amaro"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Montare i tuorli con lo zucchero, unire il mascarpone e incorporare delicatamente gli albumi montati a neve.",
+                "Passare rapidamente i savoiardi nel caffè freddo e alternarli a strati di crema. Lasciare in frigorifero per almeno 2 ore e spolverare di cacao amaro prima di servire."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Barbara. L’appunto riporta le dosi."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Al brandy",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "400 g savoiardi",
+                "4 uova",
+                "400 g mascarpone",
+                "150 g zucchero",
+                "caffè",
+                "1 cucchiaio brandy",
+                "cacao amaro"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Montare i tuorli con lo zucchero, unire il mascarpone e incorporare delicatamente gli albumi montati a neve.",
+                "Unire il brandy al caffè freddo. Passare rapidamente i savoiardi nella bagna e alternarli a strati di crema. Lasciare in frigorifero per almeno 2 ore e spolverare di cacao amaro prima di servire."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante al brandy."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            22
+          ],
+          "variant": "Di Barbara"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            31
+          ],
+          "variant": "Al brandy"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-del-nonno-senza-cottura",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta del nonno senza cottura",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "L’appunto elenca la panna come montata, ma indica di montarla dopo aver unito il caffè."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 g biscotti al cacao",
+            "100 g burro",
+            "500 g panna montata zuccherata",
+            "2 cucchiaini caffè solubile",
+            "Nutella",
+            "chicchi di caffè"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Preparare la base con biscotti sbriciolati e burro in uno stampo rivestito. Refrigerare 30 minuti.",
+            "Mescolare la panna con il caffè solubile e montarla. Disporre sulla base e aggiungere i biscotti sopra e ai bordi.",
+            "Refrigerare 3 ore e decorare con Nutella e chicchi di caffè."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-ciliegie",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di ciliegie",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "450 g ciliegie snocciolate",
+            "140 g farina",
+            "70 g fecola di patate",
+            "3 uova medie",
+            "150 g zucchero + 2 cucchiai",
+            "80 g burro fuso o 75 ml olio di semi di girasole",
+            "scorza d’arancia",
+            "1 bustina vanillina",
+            "½ bustina lievito per dolci"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare le uova con lo zucchero, poi unire scorza e vanillina. Aggiungere burro fuso o olio a filo e incorporare farina, fecola e lievito setacciati.",
+            "Imburrare e infarinare la teglia, distribuire i due cucchiai di zucchero e uno strato di ciliegie a metà con la cupola sul fondo. Versare il composto e aggiungere le ciliegie rimaste in superficie.",
+            "Cuocere in forno statico a 180 °C per 40 minuti. Dopo 2 minuti capovolgere."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-al-cioccolato-di-francesca",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta al cioccolato di Francesca",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono indicativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "3 uova",
+            "200 g zucchero",
+            "75 g farina",
+            "75 g fecola",
+            "75 g cacao amaro",
+            "1 bustina lievito",
+            "1 bicchiere latte",
+            "200 g burro",
+            "1 bustina zucchero vanigliato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare le uova con lo zucchero e lo zucchero vanigliato. Setacciare insieme farina, fecola, cacao e lievito e incorporarli alternandoli al latte. Unire il burro fuso tiepido.",
+            "Versare in una tortiera e cuocere in forno preriscaldato a 160 °C. Controllare la cottura con uno stecchino dopo circa 45 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-cookie",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta cookie",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 g farina",
+            "130 g burro",
+            "150 g zucchero",
+            "2 uova",
+            "½ bustina lievito",
+            "150 g cioccolato",
+            "1 pizzico sale",
+            "Nutella"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare burro fuso, zucchero, uova, farina e lievito. In una teglia da 24 cm disporre metà impasto, Nutella e seconda metà con cioccolato a pezzi.",
+            "Cuocere a 180 °C per 20–25 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-allo-yogurt",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta allo yogurt",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 vasetto yogurt",
+            "3 uova",
+            "2 vasetti zucchero",
+            "1 vasetto olio",
+            "3 vasetti farina",
+            "1 bustina lievito",
+            "1 pizzico sale",
+            "cacao a piacere"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 180 °C per 30 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-ricotta",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di ricotta",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Tempo di cottura assente."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 g ricotta",
+            "2 uova",
+            "120 g zucchero",
+            "scorza d’arancia",
+            "zucchero a velo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Rivestire uno stampo da 20 cm con carta da forno. Cuocere a 180 °C e coprire con zucchero a velo."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--sbriciolata",
+      "sourceId": "famiglia-anelli",
+      "title": "Sbriciolata",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "300 g farina",
+            "150 g zucchero",
+            "100 g burro",
+            "1 uovo",
+            "1 bustina lievito",
+            "Nutella, crema o marmellata"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare zucchero e burro, poi aggiungere uovo, farina e lievito.",
+            "Sbriciolare metà dell’impasto in teglia rivestita, livellare, farcire e ricoprire con l’impasto rimasto.",
+            "Cuocere a 180 °C per circa 30 minuti. Lasciare raffreddare prima del taglio."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-crepes-con-nutella-e-panna",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di crêpes con Nutella e panna",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Unità di alcune dosi della farcitura e copertura sottintese."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "2 uova",
+            "250 ml latte",
+            "150 g farina",
+            "burro q.b.",
+            "400 Nutella",
+            "400 panna",
+            "120 g cioccolato fondente",
+            "25 panna per copertura",
+            "zucchero a velo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Far riposare la pastella 20 minuti in frigo, poi cuocere le crêpes in padella.",
+            "Alternare le crêpes a strati di panna e Nutella.",
+            "Fondere il cioccolato a bagnomaria e unire panna e zucchero a velo per la glassa."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-mele",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di mele",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Di mamma",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "150 g zucchero",
+                "250 g farina",
+                "75 ml olio",
+                "3 uova",
+                "750 g mele",
+                "1 bicchiere latte tiepido",
+                "1 bustina lievito"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Montare le uova con lo zucchero, unire l’olio e il latte tiepido, poi incorporare la farina setacciata con il lievito. Aggiungere le mele a fettine.",
+                "Versare nella tortiera e cuocere in forno preriscaldato a 180 °C. Controllare con uno stecchino dopo circa 45 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante di mamma. Procedimento e cottura indicativi."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Di Daniela",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg mele bianche",
+                "100 g burro morbido",
+                "100 g farina",
+                "100 g zucchero",
+                "1 uovo",
+                "100 g latte",
+                "1 bustina lievito",
+                "1 bustina vanillina",
+                "1 pizzico sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Cuocere a 180 °C ventilato per 45 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Daniela. La stessa ricetta compare due volte sulla pagina."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Blitz di mele",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "900 g mele",
+                "succo e scorza di limone",
+                "3 cucchiai zucchero per le mele",
+                "2 uova",
+                "150 g zucchero",
+                "200 g farina",
+                "60 g burro",
+                "½ bustina lievito",
+                "1 tazzina latte tiepido",
+                "1 cucchiaio rum"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Tagliare le mele a spicchi e farle macerare per circa 30 minuti con il succo di limone e i 3 cucchiai di zucchero.",
+                "Lavorare il burro morbido con i 150 g di zucchero, unire i tuorli e la scorza di limone. Incorporare la farina e il lievito alternandoli al latte tiepido e al rum. Unire delicatamente gli albumi montati a neve.",
+                "Versare l’impasto nella tortiera e affondare leggermente gli spicchi di mela. Cuocere a 180 °C per circa 45 minuti e verificare la cottura con uno stecchino."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Procedimento ricostruito per confronto con ricette del Blitz di mele."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            27
+          ],
+          "variant": "Di mamma"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            27
+          ],
+          "variant": "Di Daniela"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            27
+          ],
+          "variant": "Blitz di mele"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-mele-e-mascarpone",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di mele e mascarpone",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 g mele Golden",
+            "250 g farina",
+            "250 g mascarpone",
+            "150 g zucchero",
+            "3 uova",
+            "1 pizzico sale",
+            "1 bustina lievito",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Unire uova, zucchero, sale, mascarpone, farina, vanillina, lievito e mele a pezzetti. Cuocere a 180 °C per 1 ora."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-mele-in-padella",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di mele in padella",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Annotazione facoltativa sulla cannella. Unità del latte sottintesa."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "2 mele grandi",
+            "140 g burro",
+            "150 g zucchero",
+            "150 latte",
+            "300 g farina",
+            "3 uova",
+            "16 g lievito",
+            "cannella facoltativa"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Lavorare burro morbido, zucchero, uova, latte, farina e lievito. Unire mele a cubetti.",
+            "Imburrare la padella e rivestire il fondo con un disco di carta da forno. Disporre mele a raggiera, versare l’impasto e coprire.",
+            "Cuocere a fuoco basso 25–40 minuti, capovolgere e cuocere altri 5 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--salsa-alla-vaniglia",
+      "sourceId": "famiglia-anelli",
+      "title": "Salsa alla vaniglia",
+      "category": "Salse e condimenti",
+      "subcategory": "Salse dolci",
+      "tags": [],
+      "notes": [
+        "Le unità di amido e zucchero sono sottintese."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "250 ml panna",
+            "20 amido di mais",
+            "30 zucchero di canna",
+            "vaniglia"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Scaldare in un pentolino fino ad addensamento."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-pasticciotto",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta pasticciotto",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "frolla: 500 g farina, 250 g zucchero, 250 g burro, 5 tuorli, scorza di limone, sale e 1 cucchiaino di lievito",
+            "crema: 6 cucchiai farina, 6 cucchiai zucchero, 5 tuorli, 1 l latte caldo e scorza di limone",
+            "amarene",
+            "zucchero a velo facoltativo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Formare una palla con la frolla e tenere in frigo per 30 minuti. Per la crema unire tuorli, zucchero, farina e latte e far raffreddare.",
+            "Foderare la teglia con la frolla, aggiungere crema e amarene e coprire con altra frolla. Cuocere a 170 °C per 45 minuti.",
+            "Lasciare raffreddare in forno, poi spolverare a piacere."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-alla-nutella",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta alla Nutella",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "3 uova",
+            "1 bicchiere latte",
+            "150 g zucchero",
+            "230 g farina 00",
+            "60 g cacao amaro",
+            "1 bustina lievito",
+            "100 ml olio di semi",
+            "120 g Nutella"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare le uova con lo zucchero. Incorporare farina e lievito setacciati, poi cacao setacciato, olio a filo e latte.",
+            "Versare metà impasto in teglia, distribuire parte della Nutella a cucchiaiate, poi l’impasto e la Nutella rimasti. Cuocere a 180 °C per 40 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-allacqua-e-arancia",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta all’acqua e arancia",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Con acqua e succo d’arancia",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "150 g carote",
+                "350 g farina",
+                "160 g zucchero",
+                "150 ml acqua",
+                "150 ml succo d’arancia",
+                "50 ml olio di semi",
+                "scorza grattugiata di 2 arance",
+                "1 bustina lievito"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Frullare le carote con scorza d’arancia e olio. Mescolare acqua, succo, zucchero, poi farina, lievito e carote frullate.",
+                "Il quaderno indica forno a 180 °C per 40 minuti e, a lato, microonde 15 minuti più 15 minuti di grill."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "La cottura al microonde con grill è annotata a margine."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con uova e arancia",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "250 g carote",
+                "200 g farina",
+                "200 g zucchero",
+                "3 uova",
+                "1 arancia",
+                "150 ml olio",
+                "1 pizzico sale"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Frullare le carote con l’olio. Montare bene le uova con lo zucchero e la scorza grattugiata dell’arancia, poi incorporare delicatamente le carote e il succo dell’arancia.",
+                "Setacciare la farina e incorporarla con il sale, mescolando delicatamente. Se si usa il lievito facoltativo, setacciarlo insieme alla farina.",
+                "Versare nello stampo e cuocere in forno preriscaldato a 180 °C. Controllare la cottura con uno stecchino dopo circa 40 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "La variante con uova non riporta lievito. Come suggerimento facoltativo, si può aggiungere 1 bustina di lievito per dolci per una consistenza più soffice. Procedimento e cottura indicativi."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            30
+          ],
+          "variant": "Con acqua e succo d’arancia"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            30
+          ],
+          "variant": "Con uova e arancia"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-noci-con-fiocchi-davena",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di noci con fiocchi d’avena",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "La parola «cottura» è priva di tempo e temperatura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "250 g farina",
+            "200 latte",
+            "120 olio di semi",
+            "100 g zucchero di canna",
+            "100 g fiocchi d’avena",
+            "60 g noci",
+            "16 g lievito",
+            "cioccolato a pezzi",
+            "1 uovo"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Unire farina, zucchero, avena, noci, lievito e cioccolato. Sbattere a parte olio, latte e uovo e unirli alle polveri."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--tronchetto",
+      "sourceId": "famiglia-anelli",
+      "title": "Tronchetto",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "L’appunto non indica la farcitura."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "3 uova",
+            "120 g farina",
+            "150 g zucchero",
+            "cacao amaro a piacere",
+            "1 cucchiaino lievito"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 200 °C per 15 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--zeppole",
+      "sourceId": "famiglia-anelli",
+      "title": "Zeppole",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci fritti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Prima versione",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "250 ml acqua",
+                "250 g margarina",
+                "250 g farina",
+                "7 uova",
+                "1 pizzico sale",
+                "crema: 1 l latte, 5 uova, 400 g zucchero, 90 g farina, vaniglia e scorza di limone"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Far sciogliere l’acqua con la margarina sul fuoco. Togliere dal fuoco, unire la farina e rimettere sul fuoco finché la pasta si stacca dalle pareti.",
+                "Intiepidire, unire le uova e il sale. Formare le zeppole con la tasca e friggerle o cuocerle in forno."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Nel quaderno «margarina» sostituisce «farina» barrato nella prima riga dell’impasto. Per la crema, la dose di farina riprende la proporzione della Crema di Maria. Il quaderno non riporta il procedimento della crema."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante «povera»",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "250 ml acqua",
+                "100 g margarina",
+                "400 g farina",
+                "4 uova",
+                "1 pizzico sale",
+                "1 cucchiaio zucchero"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Portare a bollore l’acqua con la margarina, il sale e lo zucchero. Togliere dal fuoco e unire tutta la farina. Rimettere sul fuoco e mescolare fino a quando l’impasto si stacca dalle pareti.",
+                "Lasciare intiepidire e incorporare le uova una alla volta. Formare piccole ciambelle con la sac à poche.",
+                "Friggere prima una zeppola piccola e aprirla per controllare che sia cotta al centro. Friggere le altre fino a doratura e scolarle su carta assorbente."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante «povera» a margine. Il procedimento è stato ricostruito per confronto con una ricetta di zeppole bignè dall’impasto sodo."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Di Maria Teresa",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "150 acqua",
+                "100 g burro",
+                "1 pizzico sale",
+                "150 g farina",
+                "4 uova"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Scaldare acqua, burro e sale. Aggiungere la farina in un colpo e mescolare fino a quando si stacca dalla pentola.",
+                "Fare raffreddare, aggiungere le uova una alla volta, formare con la tasca su carta da forno e friggere o infornare."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Maria Teresa."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante al forno",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "150 acqua",
+                "100 g burro",
+                "1 pizzico sale",
+                "150 g farina",
+                "3 uova"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Aggiungere la farina tutta insieme e le uova una alla volta. Cuocere in forno a 200 °C per 15 minuti e a 190 °C per altri 10."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Benedetta, nome da verificare. La dose iniziale del quaderno è di 5 uova. Una nota a margine precisa che potrebbero essere troppe e che forse ne bastano 3."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con crema al limone",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "250 ml acqua",
+                "60 g burro",
+                "1 pizzico sale",
+                "40 g zucchero",
+                "scorza di limone",
+                "1 bustina vanillina",
+                "150 g farina",
+                "3 uova",
+                "crema: 2 tuorli, 400 ml latte, scorza di limone, 50 g amido di mais, 100 g zucchero"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Per la crema, montare tuorli e zucchero."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            32
+          ],
+          "variant": "Prima versione"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            32
+          ],
+          "variant": "Variante «povera»"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            32
+          ],
+          "variant": "Di Maria Teresa"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            33
+          ],
+          "variant": "Variante al forno"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            33
+          ],
+          "variant": "Con crema al limone"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--zeppolone-o-paris-brest-con-crema-mousseline",
+      "sourceId": "famiglia-anelli",
+      "title": "Zeppolone o Paris-Brest con crema mousseline",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "L’appunto menziona panna e zucchero a velo, ma il montaggio finale non è riportato per intero."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "250 g farina 00",
+            "250 acqua",
+            "200 g burro",
+            "6 uova medie",
+            "5 g sale",
+            "1 uovo e 1 cucchiaio latte per spennellare",
+            "panna fresca",
+            "zucchero a velo",
+            "crema: 250 g burro morbido, 500 ml latte, 4 tuorli, 150 g zucchero, 50 g maizena, vaniglia"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Portare a bollore acqua, burro e sale, unire la farina fuori dal fuoco tutta in una volta, poi rimettere sul fuoco e lavorare finché la pasta si stacca. Incorporare le uova una alla volta.",
+            "Formare tre anelli con la tasca a bocchetta stellata, i primi due affiancati e il terzo sopra. Spennellare con uovo e latte. Cuocere in forno statico a 210 °C per circa 20 minuti e poi a 175 °C per 25 minuti. Lasciare raffreddare in forno spento.",
+            "Per la mousseline scaldare il latte con vaniglia, lasciare in infusione 10 minuti. Sbattere i tuorli con zucchero e maizena. Versare parte del latte caldo sulle uova, riunire tutto e cuocere fino ad addensare.",
+            "Dopo 10 minuti unire metà burro alla crema calda e incorporare l’altra metà quando è a temperatura ambiente."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crema-di-maria",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema di Maria",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cucchiaio",
+      "tags": [],
+      "notes": [
+        "L’appunto non descrive la cottura della crema."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 l latte",
+            "250 g zucchero",
+            "90 g farina",
+            "2 uova intere + 2 tuorli",
+            "scorza di limone",
+            "1 bustina vanillina",
+            "½ l panna montata"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "A crema fredda, unire la panna montata."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--pasta-choux-di-eva",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta choux di Eva",
+      "category": "Preparazioni di base",
+      "subcategory": "Impasti base",
+      "tags": [],
+      "notes": [
+        "Il quaderno aggiunge «Chantilly» sotto il procedimento."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "365 acqua",
+            "225 g farina",
+            "150 g burro",
+            "5 uova",
+            "1 pizzico sale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Fare bollire acqua, burro e sale, poi aggiungere la farina tutta insieme."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--zeppolone-di-san-giuseppe",
+      "sourceId": "famiglia-anelli",
+      "title": "Zeppolone di San Giuseppe",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "180 ml acqua",
+            "45 g burro",
+            "120 g farina 00",
+            "3 uova",
+            "1 cucchiaino scorza di limone",
+            "1 pizzico sale",
+            "300 ml panna fresca",
+            "3 cucchiai zucchero a velo",
+            "crema o fragole per farcire"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Portare a bollore acqua, burro e sale e aggiungere la farina tutta in una volta. Mescolare, togliere dal fuoco, cambiare recipiente e far raffreddare.",
+            "Aggiungere scorza di limone e uova una alla volta. Formare una ciambella con la tasca su carta da forno.",
+            "Cuocere a 200 °C per 20 minuti e a 160 °C per altri 20. Una volta freddo, aprire e farcire con panna o crema e fragole."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--strudel-di-mele",
+      "sourceId": "famiglia-anelli",
+      "title": "Strudel di mele",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "A margine «microonde combi 10′?» da verificare."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "4 mele",
+            "15 g burro",
+            "60 g pinoli",
+            "1 rotolo rettangolare pasta sfoglia",
+            "60 g uvetta",
+            "80 g zucchero di canna",
+            "marmellata d’arance",
+            "1 tuorlo o latte",
+            "pangrattato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 180 °C per 30–35 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-al-cioccolato-al-microonde",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta al cioccolato al microonde",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il quaderno indica 7–10 minuti. La modalità a piena potenza e il diametro della pirofila riprendono la ricetta di Chez Bibia, che ha le stesse dosi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "170 g zucchero",
+            "2 uova",
+            "40 ml olio di semi",
+            "100 ml acqua",
+            "130 g farina",
+            "1 cucchiaino lievito",
+            "20 g cacao amaro",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Usare una pirofila da circa 20 cm adatta al microonde, imburrata e infarinata oppure spolverata di pangrattato. Cuocere in modalità microonde alla massima potenza per 7–10 minuti, controllando la cottura con uno stecchino a partire da 7 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-di-mele-al-microonde",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta di mele al microonde",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Il quaderno indica 8–13 minuti al microonde senza precisare la potenza."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "80 g zucchero",
+            "2 uova",
+            "50 ml latte",
+            "200 g panna da cucina",
+            "250 g farina",
+            "½ bicchierino di liquore o succo d’arancia",
+            "8 g lievito",
+            "1 pizzico sale",
+            "300 g mele"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Usare uno stampo unto con burro e spolverato di farina. Cuocere al microonde 8–13 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--torta-al-limone-al-microonde",
+      "sourceId": "famiglia-anelli",
+      "title": "Torta al limone al microonde",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [
+        "Potenza assente."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "180 g zucchero",
+            "3 uova",
+            "2 vasetti yogurt al limone",
+            "90 g burro fuso",
+            "125 g farina",
+            "125 g semola",
+            "10 g succo di limone",
+            "1 bustina lievito"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere al microonde 15 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--ciambella-al-cacao",
+      "sourceId": "famiglia-anelli",
+      "title": "Ciambella al cacao",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "3 uova",
+            "200 ml latte",
+            "300 g farina 00",
+            "100 g zucchero",
+            "180 olio di semi di mais",
+            "1 bustina lievito",
+            "100 g cacao dolce o Nesquik"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Montare uova e zucchero con le fruste per 10 minuti. Versare latte a filo, unire farina e lievito setacciati, poi olio a filo e cacao.",
+            "Cuocere a 180 °C per 35–40 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--maxi-biscotto-avena-e-banane",
+      "sourceId": "famiglia-anelli",
+      "title": "Maxi biscotto avena e banane",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Quaderno: «senza zucchero». Tra gli ingredienti è presente lo sciroppo d’agave."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "2 banane mature",
+            "100 g fiocchi d’avena",
+            "30 ml sciroppo d’agave",
+            "50 g nocciole",
+            "cioccolato a pezzi"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Schiacciare le banane con una forchetta. Unire avena e sciroppo d’agave, poi le nocciole a pezzetti. Stendere su carta da forno e decorare con cioccolato.",
+            "Cuocere a 180 °C ventilato per 20 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--biscotti-avena-e-cioccolato",
+      "sourceId": "famiglia-anelli",
+      "title": "Biscotti avena e cioccolato",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "100 g fiocchi d’avena",
+            "50 g gocce di cioccolato",
+            "50 g nocciole",
+            "150 g farina integrale",
+            "1 uovo",
+            "60 g zucchero",
+            "40 g miele",
+            "60 ml olio di semi",
+            "8 g lievito"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare farina, avena, lievito, nocciole tritate e gocce. A parte sbattere miele, zucchero e uovo e unire l’olio poco per volta.",
+            "Unire liquidi e solidi, formare un panetto e riposare 30 minuti a temperatura ambiente. Formare palline su carta da forno e cuocere a 180 °C per 15 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--dolcetti-noci-e-cioccolato",
+      "sourceId": "famiglia-anelli",
+      "title": "Dolcetti noci e cioccolato",
+      "category": "Dolci e dessert",
+      "subcategory": "Biscotti",
+      "tags": [],
+      "notes": [
+        "Il procedimento e la cottura sono indicativi."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "2 uova",
+            "225 g zucchero",
+            "150 ml olio di semi",
+            "300 g farina",
+            "1 cucchiaio lievito per dolci",
+            "75 g gocce di cioccolato",
+            "75 g noci a pezzi",
+            "1 bustina vanillina"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Mescolare uova, zucchero e olio. Incorporare farina, lievito e vanillina, poi unire le noci e le gocce di cioccolato.",
+            "Distribuire l’impasto a cucchiaiate ben distanziate su una teglia rivestita di carta forno. Cuocere a 170 °C per circa 12 minuti, fino a leggera doratura ai bordi."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crostata-di-ricotta-e-limone",
+      "sourceId": "famiglia-anelli",
+      "title": "Crostata di ricotta e limone",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "frolla: 220 g farina 00, 70 g zucchero a velo, 3 g lievito, 100 g burro, 1 tuorlo, scorza di limone, poco latte se serve",
+                "ripieno: 350 g ricotta, 100 g zucchero, succo di ½ limone, 2 uova e scorza di limone"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Avvolgere la frolla in pellicola e lasciare in frigo 1 ora. Cuocere in forno preriscaldato a 180 °C per 40 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante con frolla al burro."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "frolla: 350 g farina 00, 80 g olio di semi, 120 g zucchero, 2 uova, 7 g lievito",
+                "ripieno: 600 g ricotta, 140 g zucchero, 40 g fecola, 1 limone, 2 uova, aroma di limone (facoltativo), zucchero a velo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mescolare uova, olio, lievito e zucchero, poi farina poco a poco. Stendere tre quarti di frolla su carta da forno in teglia da 26 cm.",
+                "Unire ricotta, scorza, uova e aroma, poi fecola. Versare sulla frolla e decorare con quella tenuta da parte. Cuocere a 180 °C per 40 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Variante con frolla all’olio. L’appunto indica una fiala di aroma con un punto interrogativo."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            41
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            41
+          ],
+          "variant": "Variante 2"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crostata-al-limone-di-maria-teresa",
+      "sourceId": "famiglia-anelli",
+      "title": "Crostata al limone di Maria Teresa",
+      "category": "Dolci e dessert",
+      "subcategory": "Torte e plumcake",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Variante 1",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "frolla: 340 g farina, 100 g zucchero, 1 uovo, 1 tuorlo, 100 ml olio d’oliva o 80 g olio di semi di girasole, scorza di limone, 1 cucchiaino lievito",
+                "crema: 2 uova, 100 g zucchero, 1 limone, 500 g latte, 30 g amido di mais, ½ fiala aroma al limone"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Far riposare la frolla in frigo 30 minuti. Scaldare latte e scorza. Mescolare a parte uova, zucchero e amido. Togliere la scorza dal latte e versarlo sulle uova.",
+                "Rimettere sul fuoco e mescolare fino ad addensamento. Spegnere e aggiungere succo di limone e aroma. Versare sulla base e cuocere a 180 °C per 40 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "L’appunto a destra propone una finitura alternativa con mousse al limone."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Variante 2",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "2 limoni",
+                "120 g zucchero",
+                "3 uova",
+                "6 g gelatina in fogli",
+                "200 ml panna zuccherata",
+                "100 ml acqua per lo sciroppo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Ammollare la gelatina. Separare le uova. Lavorare i tuorli con 60 g di zucchero, succo e scorza e scaldare a fiamma bassa finché addensa. Sciogliere la gelatina strizzata nella crema.",
+                "Montare gli albumi e incorporare a filo uno sciroppo di 60 g di zucchero e 100 ml d’acqua, bollito 8 minuti. Unire alla crema e alla panna. Disporre sulla base cotta a parte e refrigerare."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Versione con mousse."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            42
+          ],
+          "variant": "Variante 1"
+        },
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            42
+          ],
+          "variant": "Variante 2"
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--crema-al-limone-per-crostata",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema al limone per crostata",
+      "category": "Preparazioni di base",
+      "subcategory": "Ripieni",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "200 latte",
+            "100 g zucchero",
+            "40 g farina",
+            "30 g fecola di patate",
+            "2 uova",
+            "1 pizzico sale",
+            "scorza di limone",
+            "50 g burro",
+            "succo di 1 limone",
+            "pasta frolla"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Cuocere la crema fino ad addensamento, poi aggiungere burro e succo di limone. Versare sulla frolla e cuocere a 170 °C per 35 minuti."
+          ],
+          "sections": []
+        }
+      ],
+      "sourceReferences": [
+        {
+          "document": "ricettariodolce.pdf",
+          "pages": [
+            43
+          ]
+        }
+      ]
     }
   ]
 }
