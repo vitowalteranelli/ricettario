@@ -8886,6 +8886,18 @@
       "geographicReferences": [],
       "sections": [
         {
+          "title": "Cotture CBT a confronto",
+          "type": "text",
+          "items": [
+            "| Preparazione | Temperatura | Durata |",
+            "| --- | --- | --- |",
+            "| Alla piastra con riduzione del fondo | 72 °C | 9 ore |",
+            "| Tentacoli · Ricetta.it | 72 °C | 7 ore |",
+            "| Metodo Thomas Keller · Under Pressure | 77 °C | 5 ore |"
+          ],
+          "sections": []
+        },
+        {
           "title": "Alla piastra con riduzione del fondo",
           "type": "group",
           "items": [],
@@ -9053,11 +9065,13 @@
         },
         {
           "title": "Altre cotture CBT",
-          "type": "unordered",
+          "type": "text",
           "items": [
-            "72 °C per 3 ore — Con strisce di papaya verde tra le coppie di tentacoli. Jim Kelly",
-            "75 °C per 8 ore — Anova.",
-            "82 °C per 4 ore — Hoferman."
+            "| Temperatura | Durata | Metodo e riferimento |",
+            "| --- | --- | --- |",
+            "| 72 °C | 3 ore | Con strisce di papaya verde tra le coppie di tentacoli. Jim Kelly |",
+            "| 75 °C | 8 ore | Anova. |",
+            "| 82 °C | 4 ore | Hoferman. |"
           ],
           "sections": []
         },
@@ -9123,10 +9137,12 @@
         },
         {
           "title": "Tempi di salatura",
-          "type": "unordered",
+          "type": "text",
           "items": [
-            "Spessore di 2–3 cm: almeno 40 minuti, preferibilmente 1–2 ore.",
-            "Spessore di 4 cm o più: prevedere 4–24 ore, preferibilmente una notte (8–12 ore)."
+            "| Spessore | Tempo minimo | Tempo consigliato |",
+            "| --- | --- | --- |",
+            "| 2–3 cm | 40 minuti | 1–2 ore |",
+            "| 4 cm o più | 4 ore | Una notte (8–12 ore), fino a 24 ore |"
           ],
           "sections": []
         },
@@ -9139,14 +9155,17 @@
           "sections": []
         },
         {
-          "title": "Punti di cottura CBT e temperatura al cuore a fine bagno",
-          "type": "unordered",
+          "title": "Punti di cottura CBT",
+          "type": "text",
           "items": [
-            "Al sangue · rare, Walter — bagno CBT 50 °C, 1 ora, cuore a 49,5 °C",
-            "Medio al sangue · medium rare — bagno CBT 55 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 54,5 °C",
-            "Media · medium — bagno CBT 58 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 57,5 °C",
-            "Medio ben cotta · medium well — bagno CBT 65 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 64,5 °C",
-            "Ben cotta · well done — bagno CBT 70 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 69,5 °C"
+            "| Punto di cottura | Bagno CBT | Tempo (spessore) | Cuore prima della rosolatura | Cuore finale dopo la rosolatura |",
+            "| --- | --- | --- | --- | --- |",
+            "| Al sangue · rare (Walter) | 50 °C | 1 ora | 49,5 °C | — |",
+            "| Al sangue · rare (ThermoWorks) | — | — | — | Circa 48,9–54,4 °C |",
+            "| Medio al sangue · medium rare | 55 °C | Circa 1 ora e 15 min (2,5 cm) | Circa 54,5 °C | — |",
+            "| Media · medium | 58 °C | Circa 1 ora e 15 min (2,5 cm) | Circa 57,5 °C | — |",
+            "| Medio ben cotta · medium well | 65 °C | Circa 1 ora e 15 min (2,5 cm) | Circa 64,5 °C | — |",
+            "| Ben cotta · well done | 70 °C | Circa 1 ora e 15 min (2,5 cm) | Circa 69,5 °C | — |"
           ],
           "sections": []
         },
@@ -9154,8 +9173,7 @@
           "title": "Temperatura finale dopo la rosolatura",
           "type": "text",
           "items": [
-            "Durante il riscaldamento di una bistecca inizialmente più fredda del bagno, il cuore si avvicina alla temperatura dell’acqua senza superarla. La successiva rosolatura in padella può far salire ancora la temperatura al cuore.",
-            "Al sangue · ThermoWorks — La scala ThermoWorks indica per rare una temperatura finale al cuore di 120–130 °F (circa 48,9–54,4 °C). I 49,5 °C di Walter sono l’obiettivo prima della rosolatura."
+            "Durante il riscaldamento di una bistecca inizialmente più fredda del bagno, il cuore si avvicina alla temperatura dell’acqua senza superarla. La successiva rosolatura in padella può far salire ancora la temperatura al cuore."
           ],
           "sections": []
         },
@@ -9169,13 +9187,15 @@
         },
         {
           "title": "Come adeguare il tempo allo spessore",
-          "type": "unordered",
+          "type": "text",
           "items": [
-            "2 cm — tempo indicativo di riscaldamento 50 min",
-            "2,5 cm — tempo indicativo di riscaldamento 1 ora e 15 min",
-            "3 cm — tempo indicativo di riscaldamento 1 ora e 30 min",
-            "3,5 cm — tempo indicativo di riscaldamento 2 ore",
-            "4 cm — tempo indicativo di riscaldamento 2 ore e 30 min"
+            "| Spessore | Tempo indicativo di riscaldamento |",
+            "| --- | --- |",
+            "| 2 cm | 50 min |",
+            "| 2,5 cm | 1 ora e 15 min |",
+            "| 3 cm | 1 ora e 30 min |",
+            "| 3,5 cm | 2 ore |",
+            "| 4 cm | 2 ore e 30 min |"
           ],
           "sections": []
         },
@@ -9520,13 +9540,15 @@
         },
         {
           "title": "Scelta del taglio",
-          "type": "unordered",
+          "type": "text",
           "items": [
-            "Guancia — Consistenza setosa, da servire intera in monoporzioni. Si presta a entrambe le cotture da 24 ore.",
-            "Cappello del prete o copertina di spalla — Fette morbide e compatte.",
-            "Reale di manzo (chuck roll) — Carne marezzata, succosa e saporita.",
-            "Muscolo di grano o campanello — Sapore intenso, consistenza più sfilacciata.",
-            "Piccione, pesce o gallinella di manzo — Taglio più magro del reale."
+            "| Taglio | Caratteristiche |",
+            "| --- | --- |",
+            "| Guancia | Consistenza setosa, da servire intera in monoporzioni. Si presta a entrambe le cotture da 24 ore. |",
+            "| Cappello del prete o copertina di spalla | Fette morbide e compatte. |",
+            "| Reale di manzo (chuck roll) | Carne marezzata, succosa e saporita. |",
+            "| Muscolo di grano o campanello | Sapore intenso, consistenza più sfilacciata. |",
+            "| Piccione, pesce o gallinella di manzo | Taglio più magro del reale. |"
           ],
           "sections": []
         },
@@ -9554,11 +9576,13 @@
         },
         {
           "title": "Cottura sottovuoto (CBT)",
-          "type": "unordered",
+          "type": "text",
           "items": [
-            "Carne da sfilacciare — 74 °C per 24 ore",
-            "Carne tenera ma compatta — 68 °C per 24 ore",
-            "Cottura più breve per guancia o pezzi piccoli — 80 °C per 8–10 ore"
+            "| Risultato o taglio | Temperatura | Durata |",
+            "| --- | --- | --- |",
+            "| Carne da sfilacciare | 74 °C | 24 ore |",
+            "| Carne tenera ma compatta | 68 °C | 24 ore |",
+            "| Cottura più breve per guancia o pezzi piccoli | 80 °C | 8–10 ore |"
           ],
           "sections": []
         },
@@ -9598,6 +9622,17 @@
       "regionSource": null,
       "geographicReferences": [],
       "sections": [
+        {
+          "title": "Cotture CBT a confronto",
+          "type": "text",
+          "items": [
+            "| Preparazione | Temperatura | Durata |",
+            "| --- | --- | --- |",
+            "| Alla senape e al pepe verde | 55 °C | 3 ore |",
+            "| All’aglio e pepe | 58 °C | 2 ore |"
+          ],
+          "sections": []
+        },
         {
           "title": "Alla senape e al pepe verde",
           "type": "group",
@@ -9848,6 +9883,17 @@
       "regionSource": null,
       "geographicReferences": [],
       "sections": [
+        {
+          "title": "Cotture CBT a confronto",
+          "type": "text",
+          "items": [
+            "| Preparazione | Temperatura | Durata |",
+            "| --- | --- | --- |",
+            "| Con pesto di rucola | 54 °C | 35 minuti |",
+            "| All’arancia | 58 °C | 50–60 minuti |"
+          ],
+          "sections": []
+        },
         {
           "title": "Con pesto di rucola",
           "type": "group",
