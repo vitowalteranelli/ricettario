@@ -560,7 +560,7 @@
         "Ricetta manoscritta"
       ],
       "notes": [
-        "La pagina contiene più versioni della ricetta di diverse persone (Barbara, Zia Maria)."
+        "Varianti di Barbara e zia Maria."
       ],
       "region": null,
       "sourceRegion": null,
@@ -656,9 +656,7 @@
       "category": "Preparazioni di base",
       "subcategory": "Impasti per pizza",
       "tags": [],
-      "notes": [
-        "La pagina contiene due ricette distinte: 'Massa per pizze' (principale in alto) e 'Massa per pizze 2' (in basso). È stata estratta la ricetta principale in alto."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -1236,23 +1234,7 @@
       "sourceClassification": {
         "category": "Lievitati",
         "subcategory": "Salati"
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Barbara"
-        },
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Barbara (seconda versione)"
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--panificati-pane-pane-altamura",
@@ -1687,15 +1669,7 @@
       "sourceClassification": {
         "category": "Panificati",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            1
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--focaccia-sami",
@@ -1744,15 +1718,7 @@
       "sourceClassification": {
         "category": "Focacce",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            2
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--panini-sami-tipo-sandwich",
@@ -1802,15 +1768,7 @@
       "sourceClassification": {
         "category": "Panificati",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            3
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--focaccia-mimmo",
@@ -1893,15 +1851,7 @@
       "sourceClassification": {
         "category": "Focacce",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            4
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pan-brioche-farcito-bimby",
@@ -1948,15 +1898,7 @@
       "sourceClassification": {
         "category": "Lievitati",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            5
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--calamarata",
@@ -2002,15 +1944,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            6
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pasta-al-salmone-fresco",
@@ -2058,15 +1992,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            6
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pasta-asparagi-e-gamberetti",
@@ -2109,15 +2035,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            6
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--cous-cous-al-pollo-piccante",
@@ -2171,15 +2089,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            7
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--cous-cous-estivo",
@@ -2229,15 +2139,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            7
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--cous-cous-al-curry",
@@ -2286,15 +2188,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            8
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--cous-cous-con-ratatouille-di-verdure",
@@ -2339,15 +2233,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            8
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--linguine-ai-pomodori-secchi",
@@ -2391,15 +2277,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            9
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--orzotto-al-radicchio",
@@ -2444,15 +2322,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            10
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--paella-valenciana",
@@ -2501,15 +2371,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            11
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--paella-mista",
@@ -2555,15 +2417,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            12
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--paella-alle-verdure",
@@ -2610,15 +2464,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            12
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--paella-di-mare",
@@ -2676,15 +2522,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            13
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--paella-perol-cordobes",
@@ -2738,15 +2576,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            14
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--salsa-verde",
@@ -2785,15 +2615,7 @@
       "sourceClassification": {
         "category": "Salse",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            14
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--salsa-aioli",
@@ -2832,15 +2654,7 @@
       "sourceClassification": {
         "category": "Salse",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            14
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--carciofi-alla-montillana",
@@ -2890,15 +2704,7 @@
       "sourceClassification": {
         "category": "Contorni",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            14
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--carrillada",
@@ -2943,15 +2749,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            14
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pasta-lunga-con-asparagi-e-gamberetti",
@@ -2998,15 +2796,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            15
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pasta-funghi-e-salsiccia",
@@ -3050,15 +2840,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            15
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--risotto-asparagi-e-fragole",
@@ -3101,15 +2883,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            16
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--risotto-al-nero-di-seppia",
@@ -3154,15 +2928,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            16
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--risotto-con-gamberi-e-seppie",
@@ -3172,7 +2938,7 @@
       "subcategory": "Risotti e orzotti",
       "tags": [],
       "notes": [
-        "Per 4 persone. Il quaderno riporta gli ingredienti. Il procedimento è stato integrato in revisione prendendo come base il risotto al nero di seppia della stessa pagina."
+        "Per 4 persone."
       ],
       "region": null,
       "sourceRegion": null,
@@ -3211,15 +2977,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            16
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--risotto-con-zucca-e-funghi",
@@ -3266,15 +3024,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            16
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--riso-venere-con-gamberi-e-zucchine",
@@ -3316,15 +3066,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            17
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--riso-venere-con-asparagi-e-fragole",
@@ -3367,15 +3109,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            17
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--riso-venere-con-gamberi-in-salsa",
@@ -3429,15 +3163,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            17
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--spaghetti-all-assassina",
@@ -3446,9 +3172,7 @@
       "category": "Primi",
       "subcategory": "Pasta",
       "tags": [],
-      "notes": [
-        "L’appunto della prima versione si ferma all’aggiunta del vino rosso. La cottura degli spaghetti in padella è stata integrata in revisione prendendo come base la seconda versione della stessa pagina."
-      ],
+      "notes": [],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
@@ -3520,15 +3244,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            18
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--calamari-ripieni",
@@ -3573,15 +3289,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            19
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--gamberoni-al-forno",
@@ -3660,15 +3368,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            20
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--gulash",
@@ -3678,7 +3378,7 @@
       "subcategory": "Manzo",
       "tags": [],
       "notes": [
-        "La variante al cumino è annotata a margine con le dosi. Il procedimento è stato integrato in revisione prendendo come base la prima versione della stessa pagina. Nel quaderno si suggerisce di accompagnare il gulash con polenta o purè."
+        "Accompagnare il gulash con polenta o purè."
       ],
       "region": null,
       "sourceRegion": null,
@@ -3794,15 +3494,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            21
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--patate-a-sfincione",
@@ -3848,15 +3540,7 @@
       "sourceClassification": {
         "category": "Contorni",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            22
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pollo-coi-peperoni",
@@ -3905,15 +3589,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            23
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pollo-alla-birra",
@@ -3958,15 +3634,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            23
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--pollo-al-curry-con-riso",
@@ -4012,15 +3680,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            23
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--polpettone-di-tonno-e-patate",
@@ -4064,15 +3724,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            24
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--polpo-alla-luciana",
@@ -4118,15 +3770,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            24
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--salmone-al-forno",
@@ -4167,15 +3811,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            25
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--sgombro-al-cartoccio",
@@ -4220,15 +3856,7 @@
       "sourceClassification": {
         "category": "Secondi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            26
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--risotto-zucca-e-speck",
@@ -4273,15 +3901,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            27
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--crema-di-zucca",
@@ -4323,15 +3943,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            27
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--vellutata-di-zucca",
@@ -4373,15 +3985,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            27
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--crema-di-zucca-con-ceci",
@@ -4424,15 +4028,7 @@
       "sourceClassification": {
         "category": "Primi",
         "subcategory": ""
-      },
-      "sourceReferences": [
-        {
-          "document": "secondapartericettariosalato.pdf",
-          "pages": [
-            28
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "famiglia-anelli--biscotti-albero-di-natale",
@@ -4478,14 +4074,6 @@
             "Per la ghiaccia montare l’albume a neve, aggiungere succo di limone, zucchero a velo e colorante verde. Decorare con le palline argentate."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            1
-          ]
         }
       ]
     },
@@ -4578,22 +4166,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            2
-          ],
-          "variant": "Con ammoniaca per dolci"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            2
-          ],
-          "variant": "Con lievito per dolci"
-        }
       ]
     },
     {
@@ -4633,14 +4205,6 @@
             "Formare dei bastoncini oppure stendere l’impasto a circa 1 cm e ritagliare i biscotti. Disporli distanziati su una teglia rivestita di carta forno e cuocere a 170 °C per circa 20 minuti, fino a leggera doratura."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            2
-          ]
         }
       ]
     },
@@ -4732,22 +4296,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            2
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            2
-          ],
-          "variant": "Variante 2"
-        }
       ]
     },
     {
@@ -4790,14 +4338,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            3
-          ]
-        }
       ]
     },
     {
@@ -4838,14 +4378,6 @@
             "Cuocere a 160 °C per 20 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            3
-          ]
         }
       ]
     },
@@ -4971,30 +4503,6 @@
               "sections": []
             }
           ]
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            4
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            4,
-            6
-          ],
-          "variant": "Variante 2"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            4
-          ],
-          "variant": "Variante 3"
         }
       ]
     },
@@ -5270,57 +4778,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Variante 2"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Variante 3"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Variante 4"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            5
-          ],
-          "variant": "Variante 5"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            6
-          ],
-          "variant": "Variante 6"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            6
-          ],
-          "variant": "Variante 7"
-        }
       ]
     },
     {
@@ -5414,22 +4871,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            6
-          ],
-          "variant": "Con margarina e zucchero vanigliato"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            39
-          ],
-          "variant": "Con nocciole"
-        }
       ]
     },
     {
@@ -5519,22 +4960,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            7
-          ],
-          "variant": "Di mamma"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            7
-          ],
-          "variant": "Di Suor Angelica"
-        }
       ]
     },
     {
@@ -5570,14 +4995,6 @@
             "Incorporare le gocce di cioccolato. Riempire le cialde poco prima di servire."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            7
-          ]
         }
       ]
     },
@@ -5618,14 +5035,6 @@
             "Cuocere a 180 °C per 25 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            8
-          ]
         }
       ]
     },
@@ -5711,22 +5120,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            8
-          ],
-          "variant": "Con gocce di cioccolato"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            38
-          ],
-          "variant": "Con mascarpone e cacao"
-        }
       ]
     },
     {
@@ -5767,14 +5160,6 @@
               "items": [
                 "Lavorare zucchero e burro. Aggiungere uova, cognac e farina. Stendere sottile con la macchina per la pasta e tagliare a strisce con la rotella dentellata.",
                 "Friggere in olio di semi e spolverare di zucchero a velo."
-              ],
-              "sections": []
-            },
-            {
-              "title": "Note",
-              "type": "text",
-              "items": [
-                "Versione stampata. La pagina contiene anche appunti separati attribuiti a Barbara, Lisa e altri, da distinguere."
               ],
               "sections": []
             }
@@ -5971,50 +5356,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            9
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            9
-          ],
-          "variant": "Variante 2"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            9
-          ],
-          "variant": "Variante 3"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            9
-          ],
-          "variant": "Variante 4"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            9
-          ],
-          "variant": "Variante 5"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            9
-          ],
-          "variant": "Variante 6"
-        }
       ]
     },
     {
@@ -6056,14 +5397,6 @@
             "Far bollire cognac, acqua e 6 cucchiaini di zucchero per 5 minuti. Spruzzare sulla ciambella dopo la cottura."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            10
-          ]
         }
       ]
     },
@@ -6108,14 +5441,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            10
-          ]
-        }
       ]
     },
     {
@@ -6158,14 +5483,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            11
-          ]
-        }
       ]
     },
     {
@@ -6207,14 +5524,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            11
-          ]
-        }
       ]
     },
     {
@@ -6255,14 +5564,6 @@
             "Mescolare a parte le polveri e unirle al frullato. Cuocere a 175 °C per 35 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            11
-          ]
         }
       ]
     },
@@ -6308,14 +5609,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            11
-          ]
-        }
       ]
     },
     {
@@ -6351,14 +5644,6 @@
             "Unire tuorli e zucchero, poi farina, vanillina e latte bollente. Far bollire 3–4 minuti e aggiungere il cioccolato fuso a bagnomaria."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            12
-          ]
         }
       ]
     },
@@ -6396,14 +5681,6 @@
             "Portare a bollore a fuoco basso, mescolando, e bollire 3–4 minuti. Raffreddare con pellicola a contatto."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            12
-          ]
         }
       ]
     },
@@ -6443,14 +5720,6 @@
             "Cuocere a fuoco dolce, mescolando fino a quando la crema si addensa. Togliere dal fuoco, eliminare la scorza e aggiungere un po’ di curcuma o di colorante. Lasciare raffreddare."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            12
-          ]
         }
       ]
     },
@@ -6496,14 +5765,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            13
-          ]
-        }
       ]
     },
     {
@@ -6543,14 +5804,6 @@
             "Lavorare burro, zucchero e uova, poi aggiungere farina. Farcire con la marmellata."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            13
-          ]
         }
       ]
     },
@@ -6593,14 +5846,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            13
-          ]
-        }
       ]
     },
     {
@@ -6639,14 +5884,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            14
-          ]
-        }
       ]
     },
     {
@@ -6684,14 +5921,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            14
-          ]
-        }
       ]
     },
     {
@@ -6723,14 +5952,6 @@
             "Se la frolla non è compatta, aggiungere albume. Avvolgere il panetto e riposare 30 minuti in frigo. Cuocere a 180 °C per 30 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            14
-          ]
         }
       ]
     },
@@ -6833,22 +6054,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            15
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            15
-          ],
-          "variant": "Variante 2"
-        }
       ]
     },
     {
@@ -6889,14 +6094,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            17
-          ]
-        }
       ]
     },
     {
@@ -6935,14 +6132,6 @@
             "Per la crema, lavorare i tuorli con lo zucchero, poi unire farina o maizena, latte e vanillina."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            17
-          ]
         }
       ]
     },
@@ -7025,14 +6214,6 @@
                 "Disporre su carta da forno unta e cuocere a 180 °C per 15–18 minuti. Farcire con Nutella e panna e arrotolare. Coprire con panna montata dolcificata con zucchero a velo e mettere in frigo."
               ],
               "sections": []
-            },
-            {
-              "title": "Note",
-              "type": "text",
-              "items": [
-                "La pagina contiene altri due appunti con dosi diverse e un dubbio su zucchero e pellicola all’uscita dal forno."
-              ],
-              "sections": []
             }
           ]
         },
@@ -7110,36 +6291,6 @@
               "sections": []
             }
           ]
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            18
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            19
-          ],
-          "variant": "Variante 2"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            19
-          ],
-          "variant": "Variante 3"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            19
-          ],
-          "variant": "Variante 4"
         }
       ]
     },
@@ -7237,22 +6388,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            20
-          ],
-          "variant": "Prima versione"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            20
-          ],
-          "variant": "Della nonna (Ezio)"
-        }
       ]
     },
     {
@@ -7290,14 +6425,6 @@
             "L’appunto distingue la base di biscotti e burro dalla crema. Lasciare in frigo 4 ore."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            20
-          ]
         }
       ]
     },
@@ -7337,14 +6464,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            21
-          ]
-        }
       ]
     },
     {
@@ -7354,17 +6473,68 @@
       "category": "Dolci e dessert",
       "subcategory": "Dolci al cucchiaio",
       "tags": [],
-      "notes": [],
+      "notes": [
+        "Per tutte le varianti usare uova pastorizzate, perché la crema non viene cotta.",
+        "Conservare in frigorifero fino al servizio."
+      ],
       "region": null,
       "sourceRegion": null,
       "regionSource": null,
       "geographicReferences": [],
       "sections": [
         {
+          "title": "Di Leo · Consigliata",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 confezione da 400 g di savoiardi Di Leo",
+                "3 uova",
+                "300 g di mascarpone",
+                "6 cucchiai di zucchero",
+                "6 tazze di caffè amaro o leggermente zuccherato",
+                "Sale",
+                "Cacao amaro"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mescolare i tuorli con lo zucchero fino a ottenere una crema morbida.",
+                "Unire gli albumi montati a neve, salare e incorporare poco alla volta il mascarpone, continuando a mescolare.",
+                "Inzuppare i savoiardi nel caffè, disporli sul piatto da portata e coprirli con metà della crema.",
+                "Formare un secondo strato di savoiardi e crema e spolverare con il cacao."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Il caffè può essere sostituito con Marsala o vermouth."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
           "title": "Di Barbara",
           "type": "group",
           "items": [],
           "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Riposo in frigorifero: almeno 2 ore."
+              ],
+              "sections": []
+            },
             {
               "title": "Ingredienti",
               "type": "unordered",
@@ -7386,33 +6556,35 @@
                 "Passare rapidamente i savoiardi nel caffè freddo e alternarli a strati di crema. Lasciare in frigorifero per almeno 2 ore e spolverare di cacao amaro prima di servire."
               ],
               "sections": []
-            },
-            {
-              "title": "Note",
-              "type": "text",
-              "items": [
-                "Barbara. L’appunto riporta le dosi."
-              ],
-              "sections": []
             }
           ]
         },
         {
-          "title": "Al brandy",
+          "title": "Di Lisa Biondi",
           "type": "group",
           "items": [],
           "sections": [
             {
+              "title": "Dosi e tempi",
+              "type": "text",
+              "items": [
+                "Per 4 persone.",
+                "Riposo in frigorifero: almeno 2 ore."
+              ],
+              "sections": []
+            },
+            {
               "title": "Ingredienti",
               "type": "unordered",
               "items": [
-                "400 g savoiardi",
-                "4 uova",
-                "400 g mascarpone",
-                "150 g zucchero",
-                "caffè",
-                "1 cucchiaio brandy",
-                "cacao amaro"
+                "1 confezione di savoiardi",
+                "250 g di mascarpone",
+                "2 uova",
+                "100 g di zucchero",
+                "1 bicchierino di cognac",
+                "1 bicchierino di caffè",
+                "1 bicchierino di latte",
+                "Cacao in polvere"
               ],
               "sections": []
             },
@@ -7420,36 +6592,64 @@
               "title": "Preparazione",
               "type": "ordered",
               "items": [
-                "Montare i tuorli con lo zucchero, unire il mascarpone e incorporare delicatamente gli albumi montati a neve.",
-                "Unire il brandy al caffè freddo. Passare rapidamente i savoiardi nella bagna e alternarli a strati di crema. Lasciare in frigorifero per almeno 2 ore e spolverare di cacao amaro prima di servire."
-              ],
-              "sections": []
-            },
-            {
-              "title": "Note",
-              "type": "text",
-              "items": [
-                "Variante al brandy."
+                "Mescolare il latte con il caffè e un poco del cognac. Inzuppare i savoiardi e usarne una parte per foderare una coppa da macedonia.",
+                "Sbattere i tuorli con lo zucchero finché diventano chiari. Incorporare il mascarpone, il cognac rimasto e gli albumi montati a neve.",
+                "Versare metà della crema sui savoiardi. Aggiungere un secondo strato di biscotti inzuppati e coprire con la crema rimasta.",
+                "Spolverare con il cacao e tenere in frigorifero per almeno 2 ore prima di servire."
               ],
               "sections": []
             }
           ]
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            22
-          ],
-          "variant": "Di Barbara"
         },
         {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            31
-          ],
-          "variant": "Al brandy"
+          "title": "Coop",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Dosi e tempi",
+              "type": "text",
+              "items": [
+                "Per 6 persone.",
+                "Riposo in frigorifero: almeno 2 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "400 g di savoiardi Coop",
+                "4 uova",
+                "400 g di mascarpone",
+                "150 g di zucchero",
+                "1 bicchiere di caffè zuccherato",
+                "1 cucchiaio di brandy, facoltativo",
+                "Cacao amaro in polvere"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Montare i tuorli con lo zucchero fino a ottenere un composto spumoso. Incorporare il mascarpone.",
+                "Montare gli albumi a neve ferma e amalgamarli delicatamente alla crema.",
+                "Bagnare i savoiardi nel caffè e disporne un primo strato in uno stampo. Coprire con metà della crema.",
+                "Bagnare gli altri savoiardi nel caffè rimasto, formare un secondo strato e distribuirvi la crema restante.",
+                "Spolverare con il cacao amaro e conservare in frigorifero per almeno 2 ore, fino al servizio."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Variante al brandy",
+              "type": "text",
+              "items": [
+                "Aggiungere 1 cucchiaio di brandy ai tuorli mentre si montano con lo zucchero, oppure unirlo al caffè freddo prima di bagnare i savoiardi. Usare il brandy una sola volta."
+              ],
+              "sections": []
+            }
+          ]
         }
       ]
     },
@@ -7491,14 +6691,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            22
-          ]
-        }
       ]
     },
     {
@@ -7539,14 +6731,6 @@
             "Cuocere in forno statico a 180 °C per 40 minuti. Dopo 2 minuti capovolgere."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            23
-          ]
         }
       ]
     },
@@ -7590,14 +6774,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            24
-          ]
-        }
       ]
     },
     {
@@ -7637,14 +6813,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            25
-          ]
-        }
       ]
     },
     {
@@ -7683,14 +6851,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            25
-          ]
-        }
       ]
     },
     {
@@ -7727,14 +6887,6 @@
             "Rivestire uno stampo da 20 cm con carta da forno. Cuocere a 180 °C e coprire con zucchero a velo."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            25
-          ]
         }
       ]
     },
@@ -7773,14 +6925,6 @@
             "Cuocere a 180 °C per circa 30 minuti. Lasciare raffreddare prima del taglio."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            25
-          ]
         }
       ]
     },
@@ -7824,14 +6968,6 @@
             "Fondere il cioccolato a bagnomaria e unire panna e zucchero a velo per la glassa."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            26
-          ]
         }
       ]
     },
@@ -7919,7 +7055,7 @@
               "title": "Note",
               "type": "text",
               "items": [
-                "Daniela. La stessa ricetta compare due volte sulla pagina."
+                "Daniela."
               ],
               "sections": []
             }
@@ -7967,29 +7103,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            27
-          ],
-          "variant": "Di mamma"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            27
-          ],
-          "variant": "Di Daniela"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            27
-          ],
-          "variant": "Blitz di mele"
-        }
       ]
     },
     {
@@ -8027,14 +7140,6 @@
             "Unire uova, zucchero, sale, mascarpone, farina, vanillina, lievito e mele a pezzetti. Cuocere a 180 °C per 1 ora."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            27
-          ]
         }
       ]
     },
@@ -8078,14 +7183,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            28
-          ]
-        }
       ]
     },
     {
@@ -8122,14 +7219,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            28
-          ]
-        }
       ]
     },
     {
@@ -8165,14 +7254,6 @@
             "Lasciare raffreddare in forno, poi spolverare a piacere."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            29
-          ]
         }
       ]
     },
@@ -8212,14 +7293,6 @@
             "Versare metà impasto in teglia, distribuire parte della Nutella a cucchiaiate, poi l’impasto e la Nutella rimasti. Cuocere a 180 °C per 40 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            30
-          ]
         }
       ]
     },
@@ -8314,22 +7387,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            30
-          ],
-          "variant": "Con acqua e succo d’arancia"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            30
-          ],
-          "variant": "Con uova e arancia"
-        }
       ]
     },
     {
@@ -8371,14 +7428,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            30
-          ]
-        }
       ]
     },
     {
@@ -8415,14 +7464,6 @@
             "Cuocere a 200 °C per 15 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            31
-          ]
         }
       ]
     },
@@ -8616,43 +7657,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            32
-          ],
-          "variant": "Prima versione"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            32
-          ],
-          "variant": "Variante «povera»"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            32
-          ],
-          "variant": "Di Maria Teresa"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            33
-          ],
-          "variant": "Variante al forno"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            33
-          ],
-          "variant": "Con crema al limone"
-        }
       ]
     },
     {
@@ -8697,14 +7701,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            34
-          ]
-        }
       ]
     },
     {
@@ -8744,14 +7740,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            35
-          ]
-        }
       ]
     },
     {
@@ -8788,14 +7776,6 @@
             "Fare bollire acqua, burro e sale, poi aggiungere la farina tutta insieme."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            35
-          ]
         }
       ]
     },
@@ -8838,14 +7818,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            35
-          ]
-        }
       ]
     },
     {
@@ -8887,14 +7859,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            36
-          ]
-        }
       ]
     },
     {
@@ -8934,14 +7898,6 @@
             "Usare una pirofila da circa 20 cm adatta al microonde, imburrata e infarinata oppure spolverata di pangrattato. Cuocere in modalità microonde alla massima potenza per 7–10 minuti, controllando la cottura con uno stecchino a partire da 7 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            36
-          ]
         }
       ]
     },
@@ -8984,14 +7940,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            36
-          ]
-        }
       ]
     },
     {
@@ -9032,14 +7980,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            36
-          ]
-        }
       ]
     },
     {
@@ -9078,14 +8018,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            37
-          ]
-        }
       ]
     },
     {
@@ -9123,14 +8055,6 @@
             "Cuocere a 180 °C ventilato per 20 minuti."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            39
-          ]
         }
       ]
     },
@@ -9172,14 +8096,6 @@
           ],
           "sections": []
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            40
-          ]
-        }
       ]
     },
     {
@@ -9220,14 +8136,6 @@
             "Distribuire l’impasto a cucchiaiate ben distanziate su una teglia rivestita di carta forno. Cuocere a 170 °C per circa 12 minuti, fino a leggera doratura ai bordi."
           ],
           "sections": []
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            40
-          ]
         }
       ]
     },
@@ -9308,22 +8216,6 @@
               "sections": []
             }
           ]
-        }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            41
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            41
-          ],
-          "variant": "Variante 2"
         }
       ]
     },
@@ -9410,22 +8302,6 @@
             }
           ]
         }
-      ],
-      "sourceReferences": [
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            42
-          ],
-          "variant": "Variante 1"
-        },
-        {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            42
-          ],
-          "variant": "Variante 2"
-        }
       ]
     },
     {
@@ -9466,13 +8342,2041 @@
           ],
           "sections": []
         }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--antipasti-torte-salate-e-rustici-girelle-di-sfoglia-al-prosciutto-e-formaggio",
+      "sourceId": "famiglia-anelli",
+      "title": "Girelle di sfoglia al prosciutto e formaggio",
+      "category": "Antipasti",
+      "subcategory": "Torte salate e rustici",
+      "tags": [],
+      "notes": [
+        "Per 8 persone.",
+        "Preparazione: 10 minuti.",
+        "Cottura: 15 minuti.",
+        "Raffreddamento in congelatore: 30 minuti."
       ],
-      "sourceReferences": [
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
         {
-          "document": "ricettariodolce.pdf",
-          "pages": [
-            43
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "1 rotolo di sfoglia",
+            "10 fette di prosciutto cotto",
+            "50 g di Emmental"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Distribuire sulla sfoglia il prosciutto e il formaggio affettato sottile.",
+            "Arrotolare e rassodare in congelatore per circa 30 minuti.",
+            "Affettare il rotolo e infornare le girelle per 15 minuti a 200 °C. Servire calde."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--antipasti-fritti-croquetas-de-jamon",
+      "sourceId": "famiglia-anelli",
+      "title": "Croquetas de jamón",
+      "category": "Antipasti",
+      "subcategory": "Fritti",
+      "tags": [],
+      "notes": [
+        "Resa: 25 crocchette.",
+        "Preparazione: 90 minuti.",
+        "Riposo in frigorifero: da 4 ore a una notte.",
+        "Frittura: 1–2 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "800 ml di latte e 200 ml di panna da cucina",
+            "Ossa di prosciutto",
+            "90 ml di olio d’oliva o burro",
+            "90 g di farina di frumento",
+            "½ cipolla facoltativa",
+            "250 g di prosciutto tritato",
+            "½ cucchiaino di noce moscata",
+            "Sale e pepe bianco",
+            "3 uova e pangrattato",
+            "Olio per friggere"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Scaldare latte, panna, ossa e poco sale fino a sfiorare il bollore.",
+            "Se si usa la cipolla, appassirla nel grasso per 5 minuti. Cuocervi la farina. Aggiungere gradualmente il liquido caldo senza ossa, mescolando con una frusta.",
+            "Unire prosciutto, noce moscata e pepe. Regolare di sale e cuocere ancora 10 minuti a fuoco dolce mescolando spesso.",
+            "Lasciare intiepidire 30 minuti. Coprire e refrigerare da 4 ore a una notte.",
+            "Formare le crocchette, passarle nell’uovo sbattuto e nel pangrattato. Se si friggono subito, rassodarle per 10 minuti in congelatore.",
+            "Friggere per 1–2 minuti fino a doratura e scolare su carta assorbente."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--primi-zuppe-fredde-salmorejo",
+      "sourceId": "famiglia-anelli",
+      "title": "Salmorejo",
+      "category": "Primi",
+      "subcategory": "Zuppe fredde",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [
+        "cordobés"
+      ],
+      "sections": [
+        {
+          "title": "Di Sami",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "4–5 pomodori rossi maturi, non da insalata",
+                "1 spicchio d’aglio",
+                "Sale e olio",
+                "Pane, anche secco"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Frullare pomodori, aglio, sale e olio.",
+                "Aggiungere il pane. Continuare a frullare versando ancora un po’ d’olio fino alla consistenza desiderata."
+              ],
+              "sections": []
+            }
           ]
+        },
+        {
+          "title": "Cordobese di Alfonso López Alonso",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Dosi e tempi",
+              "type": "text",
+              "items": [
+                "Per 4 persone.",
+                "Ammollo del pane: 10 minuti.",
+                "Riposo in frigorifero: circa 2 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 kg di pomodori rossi maturi",
+                "200 g di pane bianco di uno o due giorni, preferibilmente telera",
+                "150 ml di olio extravergine",
+                "1 spicchio d’aglio",
+                "10 g di sale, da regolare a piacere",
+                "Uovo sodo e prosciutto spagnolo facoltativi"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Frullare e passare i pomodori. Immergervi il pane a pezzi per 10 minuti.",
+                "Unire aglio e sale, frullare ed emulsionare con l’olio.",
+                "Refrigerare coperto circa 2 ore. Servire a piacere con prosciutto, uovo tritato e olio."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--primi-pasta-carbonara-con-pancetta-e-parmigiano",
+      "sourceId": "famiglia-anelli",
+      "title": "Carbonara con pancetta e parmigiano",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "Pasta",
+            "Pancetta",
+            "2 uova",
+            "Parmigiano",
+            "Pepe",
+            "Acqua di cottura della pasta"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tostare il pepe in padella e toglierlo.",
+            "Cuocere la pancetta nella stessa padella a fiamma bassissima. Spegnere e togliere la pancetta lasciando il grasso.",
+            "Sbattere le 2 uova con il parmigiano in una ciotola.",
+            "A 4 minuti dalla fine della cottura della pasta trasferire in padella almeno 2 mestolate intere di acqua di cottura e poi la pasta.",
+            "Aggiungere il pepe e risottare. Dopo un po’ unire la pancetta.",
+            "Spegnere il fuoco e attendere che la temperatura della pasta scenda sotto i 60 °C.",
+            "A fuoco spento, unire le uova sbattute con il parmigiano e mescolare fino a ottenere una crema."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "Se le uova restano crude o poco cotte, usare uova pastorizzate."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--primi-pasta-tortellini-con-crema-di-spinaci-e-pancetta-croccante",
+      "sourceId": "famiglia-anelli",
+      "title": "Tortellini con crema di spinaci e pancetta croccante",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Per 4 persone.",
+        "Preparazione: 10 minuti.",
+        "Cottura: 15 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "400 g di tortellini al prosciutto crudo",
+            "80 g di burro o margarina",
+            "200 g di spinaci",
+            "200 ml di panna da cucina",
+            "200 g di pancetta affumicata",
+            "1 pizzico di paprika affumicata",
+            "Noce moscata, sale e pepe nero q.b.",
+            "Poca acqua e ½ dado vegetale"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Stufare gli spinaci con burro, acqua, dado, sale e noce moscata.",
+            "Quando sono teneri aggiungere la panna. Al bollore frullare, lasciare addensare a fuoco basso per qualche minuto e pepare.",
+            "Rosolare a parte la pancetta con paprika e pepe.",
+            "Lessare i tortellini in acqua salata per metà del tempo previsto. Finire in padella incorporando la crema a mestoli e guarnire con la pancetta."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--primi-pasta-pasta-con-crema-di-peperoni",
+      "sourceId": "famiglia-anelli",
+      "title": "Pasta con crema di peperoni",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Per 4 persone.",
+        "Preparazione: 5 minuti.",
+        "Cottura: 15 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 g di penne rigate",
+            "400 g di peperoni rossi",
+            "250 g di pomodori ramati",
+            "2 spicchi d’aglio",
+            "Basilico, olio extravergine, sale e pepe nero q.b."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Privare i peperoni dei semi e tagliarli a dadini. Spezzettare i pomodori.",
+            "Soffriggere l’aglio nell’olio e aggiungere le verdure, il basilico, il sale e il pepe. Cuocere per circa 15 minuti a fiamma medio-alta.",
+            "Lessare la pasta. Intanto scartare l’aglio, frullare le verdure e riportarle in padella a fuoco dolce.",
+            "Diluire con un mestolo d’acqua della pasta e amalgamare con le penne al dente."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--primi-pasta-spaghetti-con-zucchine-pomodorini-e-pinoli",
+      "sourceId": "famiglia-anelli",
+      "title": "Spaghetti con zucchine, pomodorini e pinoli",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Per 4 persone.",
+        "Preparazione: 10 minuti.",
+        "Cottura: 15 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 g di spaghetti n. 5 o spaghettoni",
+            "3 zucchine medie",
+            "12 pomodorini",
+            "1 spicchio d’aglio",
+            "4 cucchiai d’olio extravergine",
+            "2 cucchiai di pinoli",
+            "Sale e pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Tagliare i pomodorini a metà e le zucchine a rondelle fini. Rosolarli con aglio, olio, sale e pepe per un minuto.",
+            "Aggiungere due cucchiai d’acqua e cuocere coperto a fuoco basso. Tostare i pinoli a parte e lessare gli spaghetti.",
+            "Eliminare l’aglio. Riservare qualche verdura e frullare il resto con metà dei pinoli e acqua della pasta.",
+            "Mantecare gli spaghetti nella crema per un minuto. Completare con verdure e pinoli tenuti da parte. Facoltativa la ricotta salata."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--primi-pasta-farfalle-con-zucchine-e-salsiccia",
+      "sourceId": "famiglia-anelli",
+      "title": "Farfalle con zucchine e salsiccia",
+      "category": "Primi",
+      "subcategory": "Pasta",
+      "tags": [],
+      "notes": [
+        "Per 4 persone.",
+        "Preparazione: 20 minuti.",
+        "Cottura: 20 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "320 g di farfalle",
+            "350 g di luganega",
+            "270 g di zucchine",
+            "40 g di scalogno",
+            "1 spicchio d’aglio",
+            "220 g di pomodorini ciliegino",
+            "50 g di vino bianco",
+            "2 cucchiai di olio extravergine",
+            "Rosmarino, sale e pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Preparare le verdure e sgranare la luganega. Appassire lo scalogno nell’olio, aggiungere aglio e rosolare la carne con rosmarino.",
+            "Sfumare con il vino. Quando evapora aggiungere zucchine e pomodorini. Regolare sale e pepe e cuocere 10–15 minuti.",
+            "Lessare le farfalle e saltarle al dente nel condimento."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-manzo-straccetti-di-manzo",
+      "sourceId": "famiglia-anelli",
+      "title": "Straccetti di manzo",
+      "category": "Secondi",
+      "subcategory": "Manzo",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Al vino bianco",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Fettine di manzo",
+                "100 ml di vino bianco",
+                "1 spicchio d'aglio",
+                "Rosmarino",
+                "Olio extravergine d'oliva",
+                "Sale e pepe"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Tagliare il manzo a listarelle.",
+                "Scaldare l’olio in una padella larga e farvi insaporire l’aglio.",
+                "Aggiungere gli straccetti e cuocerli per 1 minuto.",
+                "Sfumare con il vino bianco a fuoco vivo, mescolando.",
+                "Regolare di sale e pepe e proseguire per circa 5 minuti, finché il vino sarà evaporato."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con vino e salsa di soia",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Tempo totale: circa 15 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Straccetti di manzo",
+                "Vino q.b.",
+                "Salsa di soia q.b."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Ungere leggermente una padella antiaderente e rosolarvi il manzo a fuoco vivo per 2–3 minuti.",
+                "Versare il vino e la salsa di soia e cuocere per altri 2–3 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Con funghi champignon",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "400 g di straccetti di manzo (o fettine di vitello tagliate a listarelle)",
+                "400 g di funghi champignon freschi",
+                "1–2 spicchi d'aglio",
+                "Mezzo bicchiere di vino bianco",
+                "Farina q.b. (facoltativo, per un sughetto più cremoso)",
+                "Olio extravergine d'oliva",
+                "Prezzemolo fresco tritato",
+                "Sale e pepe q.b."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Eliminare la parte terrosa dei gambi, pulire gli champignon con un panno umido e affettarli senza assottigliarli troppo.",
+                "Soffriggere l’aglio nell’olio, aggiungere i funghi, salare e pepare. Cuocere per 10–15 minuti e completare con il prezzemolo tritato.",
+                "Per un fondo più cremoso, infarinare leggermente la carne.",
+                "Rosolare gli straccetti su tutti i lati in un’altra padella con poco olio, a fuoco vivo per pochi minuti.",
+                "Sfumare con il vino bianco e lasciarlo evaporare. Unire i funghi.",
+                "Saltare a fuoco medio per circa 2 minuti e servire subito."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Consigli",
+          "type": "text",
+          "items": [
+            "Per un fondo più cremoso, infarinare leggermente la carne prima di rosolarla.",
+            "Cuocere gli straccetti brevemente a fuoco vivo per mantenerli teneri.",
+            "Profumare a piacere con rosmarino o timo. Accompagnare con verdure di stagione, patate al forno o insalata."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-molluschi-e-crostacei-polpo-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Polpo CBT",
+      "category": "Secondi",
+      "subcategory": "Molluschi e crostacei",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Alla piastra con riduzione del fondo",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Scongelamento: 24–48 ore.",
+                "Cottura CBT: 9 ore a 72 °C.",
+                "Riposo in frigorifero dopo il raffreddamento: 12–24 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Polpo intero congelato",
+                "Un pugno di sale grosso e 4–5 cubetti di ghiaccio",
+                "Acqua e ghiaccio per il raffreddamento",
+                "Un filo d'olio extravergine di oliva o un pezzetto di burro di cacao.",
+                "Aromi (alloro, scorza di limone, un grano di pepe).",
+                "Olio per la piastra"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Scongelamento",
+              "type": "ordered",
+              "items": [
+                "Lasciare scongelare il polpo in frigorifero a 0–4 °C per 24–48 ore, su una griglia posta sopra un recipiente per raccogliere il liquido.",
+                "Sciacquare sotto acqua corrente fredda."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Pulizia e massaggio",
+              "type": "ordered",
+              "items": [
+                "Eliminare gli occhi e il becco. Svuotare la testa senza staccarla.",
+                "Mettere il polpo in una bacinella con un pugno di sale grosso e 4–5 cubetti di ghiaccio.",
+                "Massaggiare e battere il polpo contro le pareti per 10 minuti, fino a ottenere una schiuma bianca e densa.",
+                "Sciacquare bene per eliminare sale e schiuma."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Arricciatura dei tentacoli",
+              "type": "ordered",
+              "items": [
+                "Portare a bollore una pentola di acqua senza sale.",
+                "Tenere il polpo per la testa, immergere i tentacoli per 3 secondi e sollevarli per 2 secondi. Ripetere 3 o 4 volte, finché si arricciano.",
+                "Tamponare accuratamente con carta da cucina."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Confezionamento e cottura CBT",
+              "type": "ordered",
+              "items": [
+                "Disporre il polpo intero nella busta con poco olio o burro di cacao, alloro, scorza di limone e un grano di pepe. Salare appena o non aggiungere sale.",
+                "Sigillare sottovuoto al 90–95% con la macchina a campana, oppure al massimo consentito da quella ad aspirazione esterna.",
+                "Cuocere nel bagno termostatato a 72 °C per 9 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Raffreddamento e riposo",
+              "type": "ordered",
+              "items": [
+                "Immergere subito la busta chiusa in acqua e abbondante ghiaccio per almeno 30 minuti. Verificare che il centro sia freddo prima di trasferire in frigorifero. Il tempo necessario dipende dallo spessore.",
+                "Lasciare riposare in frigorifero per 12–24 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Riduzione del fondo e finitura",
+              "type": "ordered",
+              "items": [
+                "Aprire la busta e raccogliere tutto il liquido. Separare i tentacoli e tagliare la testa a striscioline.",
+                "Far bollire il fondo in un pentolino fino a ottenere una glassa densa.",
+                "Scaldare bene una piastra o una griglia. Ungere leggermente i tentacoli e rosolarli per 60–90 secondi per lato.",
+                "Spennellare i tentacoli con la riduzione durante la rosolatura."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Tentacoli · Ricetta.it",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Cottura CBT: 7 ore a 72 °C."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "434 g di tentacoli"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Cuocere in busta (CBT) a 72 °C per 7 ore."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Metodo Thomas Keller · Under Pressure",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Cottura CBT: 5 ore a 77 °C."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Tentacoli di polpo",
+                "1 rametto di rosmarino",
+                "Limone a fette",
+                "Aglio a fettine",
+                "Olio"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Tempi e temperatura di Thomas Keller."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Pulire il polpo e tagliare i tentacoli.",
+                "Condire con un rametto di rosmarino, limone a fette, aglio a fettine e olio.",
+                "Cuocere in CBT a 77 °C per 5 ore."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Altre cotture CBT",
+          "type": "unordered",
+          "items": [
+            "72 °C per 3 ore — Con strisce di papaya verde tra le coppie di tentacoli. Jim Kelly",
+            "75 °C per 8 ore — Anova.",
+            "82 °C per 4 ore — Hoferman."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "Per il raffreddamento rapido usare un bagno composto almeno per metà da ghiaccio. Il tempo dipende da forma e spessore del polpo. Non basarsi sul solo tempo di immersione."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-manzo-bistecca-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Bistecca CBT",
+      "category": "Secondi",
+      "subcategory": "Manzo",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Bistecca di manzo intera, non intenerita meccanicamente.",
+        "Al sangue, metodo di Walter: 1 ora a 50 °C, con obiettivo di 49,5 °C al cuore prima della rosolatura.",
+        "Dry brining: almeno 40 minuti. Per i tagli spessi prevedere una notte."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Controllo della temperatura",
+          "type": "text",
+          "items": [
+            "Controllare la temperatura al centro prima e dopo la rosolatura. Lo spessore e la temperatura iniziale della carne incidono sul tempo necessario."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "Bistecca di manzo",
+            "Sale per il dry brining, circa 1% del peso della carne senza osso (5 g per 500 g)",
+            "Pepe nero macinato fresco",
+            "Timo o rosmarino e aglio facoltativi",
+            "1–2 cucchiai di burro chiarificato oppure olio di avocado",
+            "Una noce di burro facoltativa"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Dry brining · Salatura a secco",
+          "type": "ordered",
+          "items": [
+            "Misurare lo spessore nel punto più spesso. Asciugare la carne e distribuire il sale pesato sulle due facce e sui bordi, senza aggiungere acqua.",
+            "Appoggiare su una griglia sopra un vassoio e lasciare scoperta in frigorifero a 4 °C o meno. Contare il tempo dalla salatura, separatamente dalla cottura CBT.",
+            "Prima di imbustare, tamponare l’eventuale umidità residua senza sciacquare e senza salare nuovamente. Aggiungere pepe e aromi a piacere."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Tempi di salatura",
+          "type": "unordered",
+          "items": [
+            "Spessore di 2–3 cm: almeno 40 minuti, preferibilmente 1–2 ore.",
+            "Spessore di 4 cm o più: prevedere 4–24 ore, preferibilmente una notte (8–12 ore)."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Durata del dry brining",
+          "type": "text",
+          "items": [
+            "Se si hanno meno di 40 minuti, saltare il riposo e salare subito prima di imbustare."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Punti di cottura CBT e temperatura al cuore a fine bagno",
+          "type": "unordered",
+          "items": [
+            "Al sangue · rare, Walter — bagno CBT 50 °C, 1 ora, cuore a 49,5 °C",
+            "Medio al sangue · medium rare — bagno CBT 55 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 54,5 °C",
+            "Media · medium — bagno CBT 58 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 57,5 °C",
+            "Medio ben cotta · medium well — bagno CBT 65 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 64,5 °C",
+            "Ben cotta · well done — bagno CBT 70 °C, per uno spessore di 2,5 cm circa 1 ora e 15 min, cuore a circa 69,5 °C"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Temperatura finale dopo la rosolatura",
+          "type": "text",
+          "items": [
+            "Durante il riscaldamento di una bistecca inizialmente più fredda del bagno, il cuore si avvicina alla temperatura dell’acqua senza superarla. La successiva rosolatura in padella può far salire ancora la temperatura al cuore.",
+            "Al sangue · ThermoWorks — La scala ThermoWorks indica per rare una temperatura finale al cuore di 120–130 °F (circa 48,9–54,4 °C). I 49,5 °C di Walter sono l’obiettivo prima della rosolatura."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Stima del riscaldamento",
+          "type": "text",
+          "items": [
+            "Per una bistecca piatta, scongelata, inizialmente a 5 °C, la tabella 2.2 di Douglas Baldwin stima il tempo necessario perché il centro arrivi a circa mezzo grado sotto il bagno."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Come adeguare il tempo allo spessore",
+          "type": "unordered",
+          "items": [
+            "2 cm — tempo indicativo di riscaldamento 50 min",
+            "2,5 cm — tempo indicativo di riscaldamento 1 ora e 15 min",
+            "3 cm — tempo indicativo di riscaldamento 1 ora e 30 min",
+            "3,5 cm — tempo indicativo di riscaldamento 2 ore",
+            "4 cm — tempo indicativo di riscaldamento 2 ore e 30 min"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Limiti dei tempi di riscaldamento",
+          "type": "text",
+          "items": [
+            "Queste stime riguardano il riscaldamento, non la pastorizzazione. A 50 °C, prolungare fino all’equilibrio porta il cuore verso 50 °C e può superare il bersaglio di Walter. Sotto 54,4 °C Anova indica un massimo di 2 ore e 30 minuti. Non prolungare automaticamente il bagno per compensare uno spessore maggiore."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "Per le bistecche di manzo FoodSafety.gov raccomanda almeno 63 °C al cuore e 3 minuti di riposo. Le cotture sotto questa soglia, inclusa quella di famiglia, non soddisfano tale raccomandazione. I tempi riportati non definiscono un ciclo di pastorizzazione."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Cottura e finitura",
+          "type": "ordered",
+          "items": [
+            "Preriscaldare il bagno alla temperatura scelta. Imbustare la bistecca in un solo strato, eliminare l’aria e sigillare.",
+            "Immergere completamente la busta e contare il tempo dall’immersione. Per il riferimento al sangue controllare il cuore al termine dell’ora.",
+            "Estrarre e tamponare con cura. Scaldare molto bene una padella di ghisa con il grasso scelto. Rosolare per 30–90 secondi per lato e scottare brevemente i bordi. Usare il tempo più breve sufficiente a formare la crosta, soprattutto per le bistecche sottili.",
+            "A piacere, irrorare alla fine con burro, aglio ed erbe. Verificare la temperatura inserendo una sonda pulita dal fianco fino al centro, lontano dall’osso. Lasciare riposare 3–5 minuti e affettare controfibra."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-maiale-salsiccia-di-maiale-a-punta-di-coltello-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Salsiccia di maiale a punta di coltello CBT",
+      "category": "Secondi",
+      "subcategory": "Maiale",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Cottura CBT: 60–90 minuti a 66 °C."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "Salsiccia di maiale a punta di coltello"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Cottura CBT",
+          "type": "ordered",
+          "items": [
+            "Cuocere in CBT a 66 °C per 60–90 minuti."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "Il bagno a 66 °C non raggiunge i 71 °C al cuore raccomandati da FoodSafety.gov per la salsiccia di maiale. In assenza di un ciclo di pastorizzazione validato per il diametro della salsiccia, completare la cottura fino a 71 °C al cuore."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-frittate-e-tortillas-tortilla-di-patate",
+      "sourceId": "famiglia-anelli",
+      "title": "Tortilla di patate",
+      "category": "Secondi",
+      "subcategory": "Frittate e tortillas",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Di Sami",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "6 uova",
+                "3 patate medie",
+                "Olio",
+                "Sale grosso",
+                "Cipolla facoltativa"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Affettare sottilmente le patate, lavarle più volte e salarle con sale grosso.",
+                "Friggerle e scolarle prima che scuriscano.",
+                "Mescolarle alle uova sbattute. A piacere unire la cipolla soffritta.",
+                "Usare poco olio per cuocere la tortilla a fuoco basso. Arrotondare i bordi e girare con attenzione."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Di Danny Salas",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "5 uova medie",
+                "3 patate grandi o 4 medie",
+                "1 cipolla piccola facoltativa"
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-molluschi-e-crostacei-polpo-cbt-con-patate-salsa-verde-chorizo-e-mandorle",
+      "sourceId": "famiglia-anelli",
+      "title": "Polpo CBT con patate, salsa verde, chorizo e mandorle",
+      "category": "Secondi",
+      "subcategory": "Molluschi e crostacei",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "20 porzioni.",
+        "Cottura CBT del polpo: 5 ore a 77 °C.",
+        "Cottura delle patate: circa 25 minuti.",
+        "Finitura alla griglia: circa 2 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Polpo",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "1 polpo (circa 1,15 kg), preferibilmente giapponese o mediterraneo",
+                "Sale kosher",
+                "20 g di olio extravergine di oliva, più altro per la grigliatura",
+                "Pepe nero macinato al momento",
+                "1 rametto di timo",
+                "1 piccolo rametto di rosmarino",
+                "2 foglie di alloro",
+                "1 g di semi di coriandolo",
+                "1 g di semi di cumino",
+                "2 peperoncini rossi secchi"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione e confezionamento",
+              "type": "ordered",
+              "items": [
+                "Separare la testa appena sopra gli occhi. Coprire i tentacoli con sale e strofinarli con una spazzola rigida per eliminare la patina superficiale. Sciacquare e lasciare scolare.",
+                "Disporre il polpo con le ventose rivolte verso il basso. Separare gli otto tentacoli, eliminare la membrana che li unisce e rifilare i bordi. Sciacquare in acqua fredda e asciugare su carta da cucina.",
+                "Condire con olio, sale e pepe e raffreddare.",
+                "Riunire timo, rosmarino, alloro, semi di coriandolo e cumino e peperoncini in un mazzetto aromatico. Disporre i tentacoli in un solo strato nella busta, unire gli aromi e sigillare sottovuoto a pressione media."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Cottura CBT e finitura",
+              "type": "ordered",
+              "items": [
+                "Cuocere a 77 °C per 5 ore. Lasciare intiepidire quanto basta per maneggiare i tentacoli.",
+                "Appoggiare i tentacoli con le ventose verso il basso. Con la punta di un coltellino rimuovere delicatamente le membrane e le ventose.",
+                "Scaldare una bistecchiera di ghisa a fuoco vivo. Condire i tentacoli con olio, sale e pepe e grigliarli per circa 2 minuti in tutto, girandoli una volta.",
+                "Tagliare a fette spesse 1 cm e tenere da parte."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Patate",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "20 patate medie di tipo fingerling",
+                "2 rametti di rosmarino",
+                "6 rametti di timo",
+                "3 spicchi d'aglio, pelati",
+                "3 foglie di alloro",
+                "Sale kosher q.b.",
+                "Olio extravergine di oliva"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Mettere le patate in una pentola con rosmarino, timo, aglio e alloro. Versare acqua fredda fino a superarle di 2,5 cm e salare.",
+                "Portare a bollore e cuocere a fuoco dolce per circa 25 minuti, finché le patate saranno tenere.",
+                "Scolare, pelare e tagliare a fette spesse 1 cm. Condire con poco olio."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Salsa verde · circa 150 g",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "50 g di foglie di basilico",
+                "15 g di foglie di dragoncello",
+                "40 g di foglie di coriandolo",
+                "45 g di foglie di prezzemolo a foglia piatta",
+                "Circa 145 g di olio extravergine di oliva",
+                "Sale kosher",
+                "Circa 0,2 g di semi di cumino",
+                "Circa 0,2 g di semi di coriandolo",
+                "Succo di limone",
+                "Capperi tritati"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Preparare la salsa il giorno del servizio. Sbollentare separatamente le erbe in abbondante acqua salata per circa 3 minuti ciascuna. Raffreddarle subito in acqua e ghiaccio e strizzarle in un canovaccio.",
+                "Frullare le erbe con parte dell’olio. Filtrare con un colino fine in una ciotola di metallo appoggiata sul ghiaccio. Incorporare altro olio fino a ottenere una salsa liscia e leggermente densa. Regolare di sale e tenere sul ghiaccio.",
+                "Macinare insieme i semi di cumino e coriandolo. Poco prima del servizio unire alla salsa le spezie, qualche goccia di succo di limone e i capperi tritati."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Finitura",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "25 g di chorizo, tagliato a fette spesse 1 cm",
+                "24 mandorle verdi, pelate (vedi Nota), o mandorle Marcona, divise a metà",
+                "Germogli o foglie di coriandolo"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Servizio",
+              "type": "ordered",
+              "items": [
+                "Riunire il polpo, le patate, il chorizo e le mandorle. Condire con olio, sale e pepe.",
+                "Stendere la salsa verde sui piatti, disporre al centro l’insalata di polpo e guarnire con il coriandolo."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Come sgusciare le mandorle verdi",
+              "type": "text",
+              "items": [
+                "Incidere il guscio lungo la linea di giunzione. Ruotare la punta del coltellino nella fessura senza intaccare la mandorla. Estrarla e immergerla in acqua acidulata per evitare che annerisca."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-manzo-stracotto-di-manzo-al-primitivo-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Stracotto di manzo al Primitivo CBT",
+      "category": "Secondi",
+      "subcategory": "Manzo",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Per 4–6 persone (stima)."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [
+        "Modena"
+      ],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "Da 800 g a 1,2 kg di manzo in un pezzo intero, preferibilmente guancia o cappello del prete",
+            "1 bottiglia di Primitivo (750 ml)",
+            "1 carota",
+            "1 costa di sedano",
+            "1 cipolla rossa",
+            "2 foglie di alloro",
+            "1 stecca di cannella",
+            "3 chiodi di garofano",
+            "1 rametto di rosmarino",
+            "Sale, pepe nero e olio extravergine di oliva",
+            "1 noce di burro freddo oppure un pizzico di amido di mais sciolto in acqua fredda",
+            "Qualche goccia di aceto balsamico di Modena o una punta di concentrato di pomodoro, facoltativi"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Scelta del taglio",
+          "type": "unordered",
+          "items": [
+            "Guancia — Consistenza setosa, da servire intera in monoporzioni. Si presta a entrambe le cotture da 24 ore.",
+            "Cappello del prete o copertina di spalla — Fette morbide e compatte.",
+            "Reale di manzo (chuck roll) — Carne marezzata, succosa e saporita.",
+            "Muscolo di grano o campanello — Sapore intenso, consistenza più sfilacciata.",
+            "Piccione, pesce o gallinella di manzo — Taglio più magro del reale."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione e confezionamento",
+          "type": "ordered",
+          "items": [
+            "Portare a bollore il Primitivo con cannella, chiodi di garofano e alloro. Ridurre a fuoco dolce fino a metà del volume iniziale (circa 375 ml). Lasciare raffreddare completamente.",
+            "Asciugare la carne e massaggiarla con sale e pepe. Rosolarla su tutti i lati in una padella molto calda con un filo d’olio, fino a formare una crosta scura. Toglierla dalla padella.",
+            "Tagliare a cubetti carota, sedano e cipolla e farli appassire nella stessa padella.",
+            "Mettere in busta la carne, le verdure, il rametto di rosmarino e la riduzione fredda. Sigillare sottovuoto. Con una macchina ad aspirazione esterna, si può congelare parzialmente la riduzione o usare una busta con valvola per evitare di aspirare il liquido.",
+            "Scegliere una delle tre cotture."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Cottura sottovuoto (CBT)",
+          "type": "unordered",
+          "items": [
+            "Carne da sfilacciare — 74 °C per 24 ore",
+            "Carne tenera ma compatta — 68 °C per 24 ore",
+            "Cottura più breve per guancia o pezzi piccoli — 80 °C per 8–10 ore"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Salsa e servizio",
+          "type": "ordered",
+          "items": [
+            "Aprire la busta, recuperare il fondo e le verdure e filtrare il liquido. Se è troppo fluido, farlo restringere in un pentolino.",
+            "Se la salsa risulta troppo dolce, aggiungere durante la riduzione l’aceto balsamico o il concentrato di pomodoro.",
+            "Incorporare con una frusta il burro freddo oppure l’amido diluito.",
+            "Servire la carne a fette spesse o la guancia intera, coprendo con la salsa. Accompagnare con polenta morbida o purè molto burroso."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Note",
+          "type": "text",
+          "items": [
+            "Evitare filetto, controfiletto e scamone per le cotture di 24 ore."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-maiale-filetto-di-maiale-solomillo-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Filetto di maiale (Solomillo) CBT",
+      "category": "Secondi",
+      "subcategory": "Maiale",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Alla senape e al pepe verde",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Dosi e tempi",
+              "type": "text",
+              "items": [
+                "Per 3 persone.",
+                "Cottura CBT: 3 ore a 55 °C."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "600 g di filetto di maiale pulito",
+                "Senape all’antica e senape americana, 1 cucchiaino ciascuna",
+                "20 g di burro morbido",
+                "1 cucchiaino di pepe verde in grani",
+                "3 spicchi d’aglio",
+                "5–6 rametti di timo fresco",
+                "Succo di mezzo limone",
+                "¾ di cucchiaino di sale marino",
+                "1 cucchiaio d’olio d’oliva",
+                "Sale in fiocchi"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione e confezionamento",
+              "type": "ordered",
+              "items": [
+                "Pestare aglio, pepe e sale. Amalgamare le senapi, il burro e gradualmente il succo di limone.",
+                "Spalmare sul filetto e sigillare in busta con il timo."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Cottura CBT",
+              "type": "ordered",
+              "items": [
+                "Cuocere in CBT a 55 °C per 3 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Finitura e servizio",
+              "type": "ordered",
+              "items": [
+                "Asciugare il filetto e rosolarlo su tutti i lati in una padella con l’olio. Lasciare riposare almeno 3 minuti, tagliare a medaglioni e completare con il sale in fiocchi."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "All’aglio e pepe",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Cottura CBT: 2 ore a 58 °C."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Filetto di maiale",
+                "Sale",
+                "Pepe",
+                "Aglio in polvere"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Cottura CBT",
+              "type": "ordered",
+              "items": [
+                "Cuocere in CBT a 58 °C per 2 ore."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "I bagni a 55 °C e 58 °C non raggiungono i 63 °C al cuore con 3 minuti di riposo raccomandati da FoodSafety.gov per i tagli interi di maiale. Per temperature inferiori occorre un ciclo di pastorizzazione validato per lo spessore del filetto. La rosolatura da sola non garantisce la temperatura al centro."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-maiale-stinco-di-maiale-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Stinco di maiale CBT",
+      "category": "Secondi",
+      "subcategory": "Maiale",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Per 4 persone.",
+        "Marinatura in frigorifero: una notte.",
+        "Cottura CBT: 14 ore a 68 °C.",
+        "Finitura in forno: circa 10 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Al chimichurri",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "4 stinchi di maiale",
+                "100 g di olio extravergine",
+                "Chimichurri, sale e pepe q.b."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione e confezionamento",
+              "type": "ordered",
+              "items": [
+                "Eliminare le membrane e asciugare gli stinchi. Massaggiarli con olio e aromi e lasciarli coperti in frigorifero per una notte.",
+                "Sigillare ogni pezzo separatamente."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Cottura CBT",
+              "type": "ordered",
+              "items": [
+                "Cuocere in CBT a 68 °C per 14 ore."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Finitura e servizio",
+              "type": "ordered",
+              "items": [
+                "Per il servizio immediato, dorare in forno per circa 10 minuti. Far restringere il fondo in un pentolino e versarlo sulla carne."
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-maiale-pulled-pork-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Pulled pork CBT",
+      "category": "Secondi",
+      "subcategory": "Maiale",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Cottura CBT: 24 ore a 76,7 °C."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "Carne di maiale",
+            "Sale",
+            "Rub BBQ per maiale con paprika, curcuma e pepe di Cayenna",
+            "Olio",
+            "Succo di mela per la rigenerazione",
+            "Bun, salsa BBQ e coleslaw per il servizio"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione e confezionamento",
+          "type": "ordered",
+          "items": [
+            "Eliminare il grasso in eccesso e incidere la superficie della carne a griglia.",
+            "Salare, distribuire il rub su tutta la superficie e sigillare la carne sottovuoto."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Cottura CBT e raffreddamento",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 76,7 °C per 24 ore.",
+            "A fine cottura, abbattere rapidamente la temperatura della carne nella busta chiusa."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Finitura e servizio",
+          "type": "ordered",
+          "items": [
+            "Aprire la busta, raccogliere il fondo di cottura e farlo ridurre leggermente in un pentolino.",
+            "Asciugare la carne, distribuire un secondo strato di rub e spennellare con olio.",
+            "Passare in forno ventilato già caldo con il grill acceso.",
+            "Sfilacciare la carne e farcire i bun con il pulled pork, la salsa BBQ e la coleslaw."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Rigenerazione",
+          "type": "text",
+          "items": [
+            "Per ridare morbidezza al pulled pork, aggiungere succo di mela quando si riscalda la carne."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-pesce-salmone-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Salmone CBT",
+      "category": "Secondi",
+      "subcategory": "Pesce",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Con pesto di rucola",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Dosi e tempi",
+              "type": "text",
+              "items": [
+                "Per 2 persone.",
+                "Cottura CBT: 35 minuti a 54 °C.",
+                "Rosolatura: 1 minuto per lato."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "2 tranci di salmone",
+                "Scorza di 1 limone",
+                "Olio extravergine, aneto, sale, pepe nero e pepe rosa in grani",
+                "100 g di rucola",
+                "40 g di pinoli",
+                "40 g di parmigiano grattugiato"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione e confezionamento",
+              "type": "ordered",
+              "items": [
+                "Ungere e condire entrambi i lati con sale e pepe nero. Aggiungere scorza senza parte bianca e aneto."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Cottura CBT",
+              "type": "ordered",
+              "items": [
+                "Cuocere sottovuoto (CBT) a 54 °C per 35 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Pesto e finitura",
+              "type": "ordered",
+              "items": [
+                "Frullare rucola, pinoli, parmigiano, olio, sale e pepe nero.",
+                "Rosolare i tranci in olio caldo con pepe rosa per un minuto per lato. Accompagnare con il pesto."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "All’arancia",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Tempi",
+              "type": "text",
+              "items": [
+                "Cottura CBT: 50–60 minuti a 58 °C."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Salmone",
+                "Poco sale",
+                "Poco succo d’arancia",
+                "Una spruzzata di olio",
+                "Scorza d’arancia"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Cottura CBT",
+              "type": "ordered",
+              "items": [
+                "Cuocere in CBT a 58 °C per 50–60 minuti."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "Le temperature del bagno sono inferiori ai 63 °C al cuore raccomandati da FoodSafety.gov per il salmone. Il tempo in busta da solo non garantisce la pastorizzazione. Controllare il centro con la sonda e proseguire la cottura fino a 63 °C se non si dispone di un ciclo validato."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--secondi-pollame-salsicce-di-pollo-e-zucchine-in-padella",
+      "sourceId": "famiglia-anelli",
+      "title": "Salsicce di pollo e zucchine in padella",
+      "category": "Secondi",
+      "subcategory": "Pollame",
+      "tags": [],
+      "notes": [
+        "Per 2 persone.",
+        "Preparazione: 10 minuti.",
+        "Cottura: 25 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "4 salsicce lunghe di pollo",
+            "2 zucchine medie",
+            "2 spicchi d’aglio",
+            "1 tazzina di vino bianco secco",
+            "Olio extravergine, prezzemolo tritato, sale e pepe"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Scaldare l’olio con aglio e dorare la salsiccia a pezzi da tutti i lati.",
+            "Sfumare a fuoco vivace con il vino. Tagliare le zucchine a mezze rondelle.",
+            "Quando il vino evapora aggiungere le zucchine, salare e pepare. Saltare circa 20 minuti mantenendole integre. Completare con prezzemolo."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Sicurezza alimentare",
+          "type": "text",
+          "items": [
+            "Controllare che la salsiccia di pollo raggiunga 74 °C al cuore."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--contorni-patate-patate-aromatiche-cbt",
+      "sourceId": "famiglia-anelli",
+      "title": "Patate aromatiche CBT",
+      "category": "Contorni",
+      "subcategory": "Patate",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Cottura CBT: 60 minuti a 88 °C.",
+        "Finitura facoltativa: 3–5 minuti in padella oppure 8–10 minuti sotto il grill."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "500 g di patate (varietà a pasta gialla o patate novelle)",
+            "30–40 g di burro a cubetti (oppure 2 cucchiai di olio extravergine di oliva)",
+            "1 spicchio d'aglio leggermente schiacciato",
+            "Un rametto di rosmarino e/o timo",
+            "Sale fino e pepe nero"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione e confezionamento",
+          "type": "ordered",
+          "items": [
+            "Lavare e asciugare le patate. Pelarle o conservare la buccia ben pulita. Tagliarle a spicchi o cubetti uniformi di 2–3 cm. Lasciare le novelle intere o dividerle a metà.",
+            "Disporle nella busta in un solo strato con burro o olio, aglio, erbe aromatiche e un pizzico di sale. Sigillare al massimo livello di vuoto consentito dalla macchina."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Cottura CBT",
+          "type": "ordered",
+          "items": [
+            "Immergere la busta nel bagno preriscaldato a 88 °C per 60 minuti. Se tende a galleggiare, mantenerla immersa con una griglia o un peso adatto.",
+            "Per le patate da arrostire, in alternativa cuocere a 88 °C per 45–50 minuti."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Finitura croccante facoltativa",
+          "type": "ordered",
+          "items": [
+            "Scolare le patate e saltarle con il grasso di cottura in una padella antiaderente o di ghisa a fuoco vivo per 3–5 minuti, fino a doratura. In alternativa passarle sotto il grill a 220 °C per 8–10 minuti."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--contorni-patate-pure-di-patate-cbt-in-stile-robuchon",
+      "sourceId": "famiglia-anelli",
+      "title": "Purè di patate CBT in stile Robuchon",
+      "category": "Contorni",
+      "subcategory": "Patate",
+      "tags": [
+        "CBT"
+      ],
+      "notes": [
+        "Cottura CBT: 75 minuti a 90 °C."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "500 g di patate",
+            "150–200 g di burro",
+            "Sale e pepe",
+            "Latte o panna tiepida"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione e confezionamento",
+          "type": "ordered",
+          "items": [
+            "Tagliare le patate a fette o cubetti di circa 1,5 cm.",
+            "Metterle in busta con sale, pepe e burro freddo a cubetti. Sigillare sottovuoto."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Cottura CBT",
+          "type": "ordered",
+          "items": [
+            "Cuocere a 90 °C per 75 minuti."
+          ],
+          "sections": []
+        },
+        {
+          "title": "Finitura",
+          "type": "ordered",
+          "items": [
+            "Schiacciare le patate ancora calde con una forchetta o uno schiacciapatate. Incorporare a filo il latte o la panna tiepida fino a ottenere un purè vellutato."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--salse-e-condimenti-condimenti-rub-bbq",
+      "sourceId": "famiglia-anelli",
+      "title": "Rub BBQ",
+      "category": "Salse e condimenti",
+      "subcategory": "Condimenti",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Per manzo · Black Magic al carbone vegetale",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Note",
+              "type": "text",
+              "items": [
+                "Resa: circa ½ tazza (120 ml).",
+                "Riposo della carne prima della grigliatura: 15–20 minuti."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "3 cucchiai di sale marino grosso o sale kosher",
+                "3 cucchiai di pepe nero macinato grosso (16 mesh)",
+                "1 cucchiaio di aglio granulare",
+                "1 cucchiaio di cipolla granulare",
+                "1 cucchiaino di zucchero bianco",
+                "1 cucchiaino di chili delicato in polvere",
+                "½ cucchiaino di cumino, facoltativo",
+                "1–2 cucchiaini di carbone vegetale attivo in polvere per uso alimentare"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Riunire gli ingredienti in una ciotola o in un barattolo. Mescolare o agitare fino a distribuire uniformemente il carbone, sciogliendo eventuali grumi.",
+                "Conservare in un recipiente ermetico.",
+                "Tamponare la carne con carta da cucina. A piacere, stendere un velo di olio di oliva o senape per far aderire le spezie. Distribuire il rub su tutta la superficie.",
+                "Lasciare riposare 15–20 minuti prima di grigliare."
+              ],
+              "sections": []
+            },
+            {
+              "title": "Consigli e precauzioni",
+              "type": "text",
+              "items": [
+                "Per costata Tomahawk, brisket e costine di manzo. Iniziare con 1 cucchiaino di carbone per evitare una crosta sabbiosa.",
+                "Usare esclusivamente carbone vegetale per uso alimentare. Non usare bricchette o cenere.",
+                "Il carbone attivo può ridurre l’assorbimento di alcuni farmaci. Se si assumono medicinali, evitare la variante con carbone e chiedere consiglio al farmacista.",
+                "La crosta è scura fin dall’inizio. Controllare la cottura con un termometro anziché affidarsi al colore."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Per maiale · Paprika, curcuma e pepe di Cayenna",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "2 parti di zucchero",
+                "2 parti di zucchero di canna",
+                "2 parti di sale integrale",
+                "2 parti di pepe nero",
+                "1 parte di chili in polvere",
+                "1 parte di paprika",
+                "¾ di parte di curcuma",
+                "¼ di parte di pepe di Cayenna",
+                "¼ di parte di aglio",
+                "¼ di parte di cipolla"
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--preparazioni-di-base-brodi-e-fumetti-fumetto-di-pesce",
+      "sourceId": "famiglia-anelli",
+      "title": "Fumetto di pesce",
+      "category": "Preparazioni di base",
+      "subcategory": "Brodi e fumetti",
+      "tags": [],
+      "notes": [
+        "Preparazione: 20 minuti.",
+        "Cottura: 60–90 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "Teste e lische ricavate da circa 1 kg di pesce misto, senza interiora",
+            "2 l di acqua fredda, più altra se necessario",
+            "1 carota, 1 cipolla e 1 costa di sedano",
+            "Sale, pepe in grani, alloro e altre erbe a piacere"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Versare 2 l di acqua fredda sugli scarti di pesce. Se necessario, aggiungerne altra fino a coprirli. Unire le verdure e gli aromi.",
+            "Portare a bollore, poi far ridurre a fuoco dolce per 60–90 minuti.",
+            "Filtrare con un colino fine."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--contorni-insalate-coleslaw",
+      "sourceId": "famiglia-anelli",
+      "title": "Coleslaw",
+      "category": "Contorni",
+      "subcategory": "Insalate",
+      "tags": [],
+      "notes": [],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Coleslaw con verza e panna acida",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "½ cavolo verza",
+                "¼ di cipolla marrone",
+                "2 carote grandi",
+                "240 g di maionese",
+                "3 cucchiai di panna acida",
+                "Aceto",
+                "½ cucchiaino di sale",
+                "2 cucchiaini di zucchero",
+                "⅛ di cucchiaino di senape in polvere",
+                "Un pizzico di pepe bianco"
+              ],
+              "sections": []
+            },
+            {
+              "title": "Preparazione",
+              "type": "ordered",
+              "items": [
+                "Tagliare tutte le verdure a julienne."
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "title": "Di Lucio",
+          "type": "group",
+          "items": [],
+          "sections": [
+            {
+              "title": "Ingredienti",
+              "type": "unordered",
+              "items": [
+                "Carote, ⅔ del peso delle verdure",
+                "Cavolo cappuccio, ⅓ del peso delle verdure",
+                "500 g di yogurt greco",
+                "500 g di maionese",
+                "Aceto di mele, quanto basta per sciacquare il vasetto della maionese"
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--dolci-e-dessert-dolci-al-cucchiaio-crema-al-caffe-allacqua",
+      "sourceId": "famiglia-anelli",
+      "title": "Crema al caffè all’acqua",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci al cucchiaio",
+      "tags": [],
+      "notes": [
+        "Per 6 persone.",
+        "Preparazione: 10 minuti.",
+        "Raffreddamento dell’acqua in congelatore: 15 minuti."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "40 g di caffè solubile",
+            "250 ml di acqua",
+            "200 g di zucchero semolato"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Raffreddare l’acqua in congelatore per 15 minuti.",
+            "Unirla allo zucchero e al caffè. Montare con lo sbattitore per 5–10 minuti fino a ottenere una spuma soda. Servire in tazzine."
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "famiglia-anelli--dolci-e-dessert-dolci-tradizionali-grano-dei-morti",
+      "sourceId": "famiglia-anelli",
+      "title": "Grano dei morti",
+      "category": "Dolci e dessert",
+      "subcategory": "Dolci tradizionali",
+      "tags": [],
+      "notes": [
+        "Per 6 persone.",
+        "Ammollo iniziale: una notte.",
+        "Cottura del grano: circa 1 ora."
+      ],
+      "region": null,
+      "sourceRegion": null,
+      "regionSource": null,
+      "geographicReferences": [],
+      "sections": [
+        {
+          "title": "Ingredienti",
+          "type": "unordered",
+          "items": [
+            "500 g di grano tenero bianchetta",
+            "1 melagrana",
+            "1 stecca di cannella",
+            "Chiodi di garofano, canditi e mandorle",
+            "4 cucchiai di zucchero",
+            "Vincotto o cotto di fichi q.b.",
+            "150 g di gherigli di noce",
+            "100 g di cioccolato fondente"
+          ],
+          "sections": []
+        },
+        {
+          "title": "Preparazione",
+          "type": "ordered",
+          "items": [
+            "Ammollare il grano per una notte. Sciacquarlo, scolarlo e lessarlo per circa un’ora.",
+            "Una volta freddo, scolarlo, risciacquarlo più volte e rimetterlo brevemente a bagno.",
+            "Tostare le mandorle e tritarle con le spezie. Sgranare la melagrana e spezzettare il cioccolato.",
+            "Un’ora prima del servizio scolare il grano e condirlo con gli altri ingredienti. Versare il vincotto per ultimo e decorare con chicchi di melagrana."
+          ],
+          "sections": []
         }
       ]
     }
