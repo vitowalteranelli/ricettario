@@ -240,6 +240,11 @@
     .recipe-geography { margin:.35rem 0 1rem; color:var(--olive); font-size:var(--type-secondary); font-weight:700; }
     .recipe-note { padding:.75rem 1rem; border-left:3px solid var(--accent); background:var(--accent-soft); white-space:pre-wrap; }
     .recipe-section { margin-top:1rem; }
+    .recipe-table-scroll { max-width:100%; overflow-x:auto; }
+    .recipe-table-scroll table { width:100%; border-collapse:collapse; font-size:.94em; }
+    .recipe-table-scroll th,.recipe-table-scroll td { border:1px solid var(--line); padding:.55rem .65rem; text-align:left; vertical-align:top; min-width:7em; }
+    .recipe-table-scroll thead { background:var(--surface-muted); }
+    .recipe-table-scroll tbody th { background:var(--surface-soft); font-weight:600; }
     .recipe-section h4 { margin:0 0 .45rem; font-size:var(--type-subtitle); }
     .recipe-section p { margin:.35rem 0; white-space:pre-wrap; }
     .recipe-section ul,.recipe-section ol { margin:.35rem 0; padding-left:1.5rem; }
@@ -3537,6 +3542,37 @@
       return { query, matches };
     }
 
+    // Markdown tables keep one editable row per text item in the Admin form.
+    function renderRecipeTable(section) {
+      const items = section.items || [];
+      if (items.length < 3 || !items.every(item => item.startsWith('|') && item.endsWith('|'))) return null;
+      const rows = items.map(item => item.slice(1, -1).split('|').map(cell => cell.trim()));
+      const headers = rows[0];
+      if (headers.length < 2 || rows.some(row => row.length !== headers.length)
+          || !rows[1].every(cell => /^:?-{3,}:?$/.test(cell))) return null;
+
+      const scroll = document.createElement('div');
+      scroll.className = 'recipe-table-scroll';
+      scroll.tabIndex = 0;
+      const table = document.createElement('table');
+      table.setAttribute('aria-label', section.title);
+      const head = table.createTHead();
+      const body = table.createTBody();
+      rows.forEach((cells, index) => {
+        if (index === 1) return;
+        const row = (index === 0 ? head : body).insertRow();
+        cells.forEach((value, column) => {
+          const isHeader = index === 0 || column === 0;
+          const cell = document.createElement(isHeader ? 'th' : 'td');
+          if (isHeader) cell.scope = index === 0 ? 'col' : 'row';
+          cell.textContent = value;
+          row.appendChild(cell);
+        });
+      });
+      scroll.appendChild(table);
+      return scroll;
+    }
+
     function renderRecipeSection(section, parent) {
       const wrapper = document.createElement('section');
       wrapper.className = `recipe-section recipe-section-${section.type || 'text'}`;
@@ -3544,7 +3580,10 @@
       heading.textContent = section.title;
       wrapper.appendChild(heading);
 
-      if (section.type === 'ordered' || section.type === 'unordered') {
+      const table = section.type === 'text' && renderRecipeTable(section);
+      if (table) {
+        wrapper.appendChild(table);
+      } else if (section.type === 'ordered' || section.type === 'unordered') {
         const list = document.createElement(section.type === 'ordered' ? 'ol' : 'ul');
         (section.items || []).forEach((item) => {
           const listItem = document.createElement('li');
