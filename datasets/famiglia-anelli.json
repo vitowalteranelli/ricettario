@@ -9531,12 +9531,22 @@
           "sections": []
         },
         {
+          "title": "Marinatura",
+          "type": "ordered",
+          "items": [
+            "Tagliare a cubetti la carota, il sedano e la cipolla. Metterli in un recipiente stretto e profondo con la carne, l’alloro, la cannella e i chiodi di garofano.",
+            "Versare il Primitivo sulla carne, coprire e lasciare marinare in frigorifero per una notte (8–12 ore). Se la carne non è completamente immersa, girarla a metà marinatura."
+          ],
+          "sections": []
+        },
+        {
           "title": "Preparazione e confezionamento",
           "type": "ordered",
           "items": [
-            "Portare a bollore il Primitivo con cannella, chiodi di garofano e alloro. Ridurre a fuoco dolce fino a metà del volume iniziale (circa 375 ml). Lasciare raffreddare completamente.",
+            "Scolare la carne e filtrare la marinata. Tenere da parte le verdure ed eliminare l’alloro e le spezie.",
+            "Portare il vino della marinata a pieno bollore, poi farlo restringere a fuoco dolce fino a ottenere circa 375 ml. Lasciare raffreddare completamente.",
             "Asciugare la carne e massaggiarla con sale e pepe. Rosolarla su tutti i lati in una padella molto calda con un filo d’olio, fino a formare una crosta scura. Toglierla dalla padella.",
-            "Tagliare a cubetti carota, sedano e cipolla e farli appassire nella stessa padella.",
+            "Sgocciolare bene le verdure della marinata e farle appassire nella stessa padella.",
             "Mettere in busta la carne, le verdure, il rametto di rosmarino e la riduzione fredda. Sigillare sottovuoto. Con una macchina ad aspirazione esterna, si può congelare parzialmente la riduzione o usare una busta con valvola per evitare di aspirare il liquido.",
             "Scegliere una delle tre cotture."
           ],
